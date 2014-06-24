@@ -1,3 +1,4 @@
 == Sample Application
 
+The sample application is built on top of the https://github.com/oasp/oasp4js-app-template[application template] and https://github.com/oasp/oasp4js[oasp4js extensions] showing their usage scenarios.
 
