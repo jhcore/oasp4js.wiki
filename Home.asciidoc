@@ -10,4 +10,4 @@ The sample application is built on top of the https://github.com/oasp/oasp4js-ap
 ----
 grunt serve:dist
 ----
-starts a web server on port 9000, opens a start page of the template application in your default browser. For details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation].
+starts a web server on port 9000, opens a start page of the sample application in your default browser. For details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation].
