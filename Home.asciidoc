@@ -5,5 +5,5 @@ The sample application is built on top of the https://github.com/oasp/oasp4js-ap
 === Getting started
 
 . Clone https://github.com/oasp/oasp4js-sample[this GitHub repository].
-. Install http://gruntjs.com/[Grunt]'s modules and (http://bower.io/[Bower] components. https://github.com/oasp/oasp4js-app-template/wiki/Installation[This wiki page] describes how to do it.
+. Install http://gruntjs.com/[Grunt]'s modules and http://bower.io/[Bower] components. https://github.com/oasp/oasp4js-app-template/wiki/Installation[This wiki page] describes how to do it.
 
