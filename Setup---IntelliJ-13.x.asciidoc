@@ -27,4 +27,8 @@ The following table displays the required software versions and environment vari
 |Java SDK
 |7u55, 8u11
 |JAVA_HOME
+
+|Node.js
+|0.10.59+
+|
 |===
