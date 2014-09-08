@@ -1,4 +1,4 @@
-=== About this document
+=== About this document (under construction)
 
 This is a setup guide for the sample OASP4JS application in IntelliJ.
 
@@ -106,7 +106,7 @@ _From Ant Build tab_
 (_from the Terminal-Console_)
 
 1. Navigate to oasp4js-sample-project (where package.json resides)
-2. Install the following packages by hand
+2. Install the following packages by hand 
 ----
 npm install -g bower
 npm install -g grunt-cli
@@ -115,6 +115,8 @@ npm install -g grunt-cli
 ----
 npm install
 ----
+The above command runs bower install eventually which installs application’s dependencies (in app/bower_components as configured in .bowerrc).
+(see also http://gruntjs.com/[Grunt], http://bower.io/[Bower])
 
 === Start & test the js-client
 
@@ -122,7 +124,10 @@ npm install
 ----
 grunt serve
 ----
+(starts a web server on port 9000, opens a start page of the sample application in your default browser)
+
 2. Test the application at http://localhost:9000/oasp4j-example-application/
+(for details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation])
 
 === Typical setup problems
 
