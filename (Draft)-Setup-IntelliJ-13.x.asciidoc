@@ -60,14 +60,14 @@ Into js/:
 3. Import oasp4js-sample (create project from existing sources)
 _File->Import project.._
 
-=== Install projects
+=== Install the server
 
 1. Set up a maven task for oasp4j clean install
 2. Set up a maven task for oasp4j-sample clean install (with a prerequisite clean build of oasp4j)
 _Run->Edit configurations.._
 3. Run the oasp4j-sample clean install
 
-=== Start & test the war
+=== Start & test the server-war
 
 1. Configure a tomcat run configuration
 _Run->Edit configurations..->Tomcat Server_ 
@@ -87,9 +87,18 @@ _Deployment tab_
 *TODO! Provide the config file*
 
 2. Reload the application
-3. Try to login as <user>:<password>
-
+   (You should now be able to log  in using <user>:<password>)
 *TODO! Do we expose this?*
+
+=== Set up the datasource
+
+To set up a H2-datasource:
+1. Add an Ant-Build from oasp4j-sample/oasp4j-example-application/build.xml
+2. Run the loadData task
+_From Ant Build tab_
+3. Reload the application. 
+   (Once logged in you should now see the test data in the table view)
+
 
 === Install required node.js modules
 
@@ -105,4 +114,17 @@ npm install -g grunt-cli
 npm install
 ----
 
-=== 
+
+=== Typical setup problems
+
+ant: loadData does not work
+* missing M2_REPO variable
+* missing H2-Jar
+
+cannot login using the given user:password
+* make sure you are logging in using the exact given url
+   http://localhost:<port>/oasp4j-example-application/
+ not 
+  http://localhost:<port>/
+
+* clear your cookies for the site (e.g. from chrome debugger->resources tab)
