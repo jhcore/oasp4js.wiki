@@ -1,0 +1,23 @@
+
+=== Security setup
+
+1. replace the default tomcat_users.xml file with the project-specific
+----
+%TOMCAT_HOME%/conf/tomcat_users.xml
+----
+
+*TODO! Provide the config file*
+
+2. Reload the application
+   (You should now be able to log  in using <user>:<password>)
+*TODO! Do we expose this?*
+
+=== Set up the datasource
+
+To set up a H2-datasource:
+
+1. Add an Ant-Build from oasp4j-sample/oasp4j-example-application/build.xml
+2. Run the loadData task
+_From Ant Build tab_
+3. Reload the application. 
+   (Once logged in you should now see the test data in the table view)
