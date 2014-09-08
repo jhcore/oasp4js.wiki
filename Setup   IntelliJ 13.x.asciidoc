@@ -2,10 +2,16 @@
 
 This is a setup guide for the sample OASP4JS application in IntelliJ.
 
-=== Software versions & required env.variables
+=== Prerequisites
 
-[cols="3*"]
+The following table displays the required software versions and environment variables.
+
+[cols="3*" options="header"]
 |===
+|Software
+|Version
+|Env.vars
+
 |Idea IntelliJ
 |13.1.x
 |
