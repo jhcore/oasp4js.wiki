@@ -70,7 +70,7 @@ _Run->Edit configurations.._
 === Start & test the war
 
 1. Configure a tomcat run configuration
-_Run->Edit configurations..->Tomcat Server
+_Run->Edit configurations..->Tomcat Server_ 
 2. Add the exploded oasp3js-war to the artifacts 
 _Deployment tab_    
 3. Name the application context "oasp4j-example-application"
@@ -89,11 +89,11 @@ _Deployment tab_
 2. Reload the application
 3. Try to login as <user>:<password>
 
-*TODO! Do we expose this?
+*TODO! Do we expose this?*
 
 === Install required node.js modules
 
-_from the Terminal-Console_
+_from the Terminal-Console_ 
 1. Navigate to oasp4js-sample-project (where package.json resides)
 2. Install the following packages by hand
 ----
