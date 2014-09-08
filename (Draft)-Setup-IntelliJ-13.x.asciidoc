@@ -116,6 +116,13 @@ npm install -g grunt-cli
 npm install
 ----
 
+=== Start & test the js-client
+
+1. From oasp4js-console:
+----
+grunt serve
+----
+2. Test the application at http://localhost:9000/oasp4j-example-application/
 
 === Typical setup problems
 
