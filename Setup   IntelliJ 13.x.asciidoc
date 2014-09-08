@@ -83,10 +83,12 @@ _Deployment tab_
 ----
 %TOMCAT_HOME%/conf/tomcat_users.xml
 ----
+
 *TODO! Provide the config file*
 
 2. Reload the application
 3. Try to login as <user>:<password>
+
 *TODO! Do we expose this?
 
 === Install required node.js modules
