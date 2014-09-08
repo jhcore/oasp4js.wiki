@@ -1,0 +1,15 @@
+=== Typical setup problems
+
+ant: loadData does not work
+
+* missing M2_REPO variable
+* missing H2-Jar
+
+cannot login using the given user:password
+
+* make sure you are logging in using the exact given url
+   http://localhost:<port>/oasp4j-example-application/
+ not 
+  http://localhost:<port>/
+
+* clear your cookies for the site (e.g. from chrome debugger->resources tab)
