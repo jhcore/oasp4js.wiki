@@ -57,7 +57,7 @@ Into js/:
 
 1. Import oasp4j (as external model -> maven)
 2. Import oasp4j-sample (as external model -> maven)
-3. Import oasp4js-sample (create project from existing sources)
+3. Import oasp4js-sample (create project from existing sources): 
 _File->Import project.._
 
 === Install the server
@@ -93,6 +93,7 @@ _Deployment tab_
 === Set up the datasource
 
 To set up a H2-datasource:
+
 1. Add an Ant-Build from oasp4j-sample/oasp4j-example-application/build.xml
 2. Run the loadData task
 _From Ant Build tab_
@@ -103,6 +104,7 @@ _From Ant Build tab_
 === Install required node.js modules
 
 (_from the Terminal-Console_)
+
 1. Navigate to oasp4js-sample-project (where package.json resides)
 2. Install the following packages by hand
 ----
@@ -118,10 +120,12 @@ npm install
 === Typical setup problems
 
 ant: loadData does not work
+
 * missing M2_REPO variable
 * missing H2-Jar
 
 cannot login using the given user:password
+
 * make sure you are logging in using the exact given url
    http://localhost:<port>/oasp4j-example-application/
  not 
