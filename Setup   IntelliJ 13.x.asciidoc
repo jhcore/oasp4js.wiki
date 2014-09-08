@@ -44,13 +44,13 @@ Clone module repositories into workspace:
 
 Into java/:
 ----
-git clone https://github.com/oasp/oasp4j.git
-git clone https://github.com/oasp/oasp4j-sample.git
+> git clone https://github.com/oasp/oasp4j.git
+> git clone https://github.com/oasp/oasp4j-sample.git
 ----
 
 Into js/:
 ----
-git clone https://github.com/oasp/oasp4js-sample.git
+> git clone https://github.com/oasp/oasp4js-sample.git
 ----
 
 === Import projects into workspace
@@ -58,10 +58,25 @@ git clone https://github.com/oasp/oasp4js-sample.git
 1. Import oasp4j (as external model -> maven)
 2. Import oasp4j-sample (as external model -> maven)
 3. Import oasp4js-sample (create project from existing sources)
+(File->Import project..)
 
-=== Setup maven tasks
+=== Install projects
 
 1. Set up a maven task for oasp4j clean install
 2. Set up a maven task for oasp4j-sample clean install (with a prerequisite clean build of oasp4j)
+(Run->Edit configurations..)
+3. Run the oasp4j-sample clean install
 
+=== Install required node.js modules
 
+(from the Terminal-Console)
+1. Navigate to oasp4js-sample-project (where package.json resides)
+2. Install the following packages by hand
+----
+npm install -g bower
+npm install -g grunt-cli
+----
+3. Install package-dependencies defined in package.json
+----
+npm install
+----
