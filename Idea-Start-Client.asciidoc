@@ -1,0 +1,10 @@
+=== Start & test the js-client
+
+1. From oasp4js-console:
+----
+grunt serve
+----
+(starts a web server on port 9000, opens a start page of the sample application in your default browser)
+
+2. Test the application at http://localhost:9000/oasp4j-example-application/
+(for details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation])
