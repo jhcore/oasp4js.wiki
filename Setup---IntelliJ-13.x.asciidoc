@@ -1,0 +1,24 @@
+=== About this document
+
+This is a setup guide for the sample OASP4JS application in IntelliJ.
+
+=== Software versions & required env.variables
+
+[cols="3*"]
+|===
+|Idea IntelliJ
+|13.1.x
+|
+
+|Tomcat 
+|7.0.x
+|TOMCAT_HOME
+
+|Maven
+|3.2.x
+|M2_HOME, M2_REPO
+
+|Java SDK
+|7u55, 8u11
+|JAVA_HOME
+|===
