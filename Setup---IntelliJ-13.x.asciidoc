@@ -93,7 +93,7 @@ _Deployment tab_
 
 === Install required node.js modules
 
-_from the Terminal-Console_ 
+(_from the Terminal-Console_)
 1. Navigate to oasp4js-sample-project (where package.json resides)
 2. Install the following packages by hand
 ----
