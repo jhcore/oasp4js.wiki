@@ -5,6 +5,7 @@ This is a setup guide for the sample OASP4JS application in IntelliJ.
 === Prerequisites
 
 The following table displays the required software versions and environment variables.
+Please install the following software and set up the requested variables.
 
 [cols="3*" options="header"]
 |===
@@ -28,11 +29,11 @@ The following table displays the required software versions and environment vari
 |7u55, 8u11
 |JAVA_HOME
 
-|Node.js
+|node.js
 |0.10.59+
 |
 
-|git client
+|a git client
 |
 |
 |===
@@ -49,5 +50,18 @@ git clone https://github.com/oasp/oasp4j-sample.git
 
 Into js/:
 ----
-* git clone https://github.com/oasp/oasp4js-sample.git
+git clone https://github.com/oasp/oasp4js-sample.git
 ----
+
+=== Import projects into workspace
+
+1. Import oasp4j (as external model -> maven)
+2. Import oasp4j-sample (as external model -> maven)
+3. Import oasp4js-sample (create project from existing sources)
+
+=== Setup maven tasks
+
+1. Set up a maven task for oasp4j clean install
+2. Set up a maven task for oasp4j-sample clean install (with a prerequisite clean build of oasp4j)
+
+
