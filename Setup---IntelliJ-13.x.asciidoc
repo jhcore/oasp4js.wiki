@@ -58,18 +58,40 @@ Into js/:
 1. Import oasp4j (as external model -> maven)
 2. Import oasp4j-sample (as external model -> maven)
 3. Import oasp4js-sample (create project from existing sources)
-(File->Import project..)
+_File->Import project.._
 
 === Install projects
 
 1. Set up a maven task for oasp4j clean install
 2. Set up a maven task for oasp4j-sample clean install (with a prerequisite clean build of oasp4j)
-(Run->Edit configurations..)
+_Run->Edit configurations.._
 3. Run the oasp4j-sample clean install
+
+=== Start & test the war
+
+1. Configure a tomcat run configuration
+_Run->Edit configurations..->Tomcat Server
+2. Add the exploded oasp3js-war to the artifacts 
+_Deployment tab_    
+3. Name the application context "oasp4j-example-application"
+4. Run the configuration
+5. Test the application at http://localhost:<port>/oasp4j-example-application/
+
+=== Security setup
+
+1. replace the default tomcat_users.xml file with the project-specific
+----
+%TOMCAT_HOME%/conf/tomcat_users.xml
+----
+*TODO! Provide the config file*
+
+2. Reload the application
+3. Try to login as <user>:<password>
+*TODO! Do we expose this?
 
 === Install required node.js modules
 
-(from the Terminal-Console)
+_from the Terminal-Console_
 1. Navigate to oasp4js-sample-project (where package.json resides)
 2. Install the following packages by hand
 ----
@@ -80,3 +102,5 @@ npm install -g grunt-cli
 ----
 npm install
 ----
+
+=== 
