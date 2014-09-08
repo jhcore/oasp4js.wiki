@@ -8,4 +8,4 @@ This is a setup guide for the sample OASP4JS application in IntelliJ.
 * https://github.com/oasp/oasp4js-app-template/wiki/Idea-Sec-Db[Setup security and datasource]
 * https://github.com/oasp/oasp4js-app-template/wiki/Idea-Start-Client[Start and test the js client]
 
-Typical setup * https://github.com/oasp/oasp4js-app-template/wiki/Idea-Typical-Problems[problems].
+Typical https://github.com/oasp/oasp4js-app-template/wiki/Idea-Typical-Problems[setup problems].
