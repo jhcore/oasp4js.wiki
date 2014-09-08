@@ -1,0 +1,17 @@
+
+=== Install required node.js modules
+
+(_from the Terminal-Console_)
+
+1. Navigate to oasp4js-sample-project (where package.json resides)
+2. Install the following packages by hand 
+----
+npm install -g bower
+npm install -g grunt-cli
+----
+3. Install package-dependencies defined in package.json
+----
+npm install
+----
+The above command runs bower install eventually which installs application’s dependencies (in app/bower_components as configured in .bowerrc).
+(see also http://gruntjs.com/[Grunt], http://bower.io/[Bower])
