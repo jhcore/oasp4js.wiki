@@ -1,5 +1,15 @@
 === Prerequisites
 
+Please follow the installation steps for the:
+* application template
+* sample application
+
+== Application template prerequisites
+
+Please follow the steps first https://github.com/oasp/oasp4js-app-template/wiki/Installation[here]
+
+== Sample application prerequisites
+
 The following table displays the required software versions and environment variables.
 Please install the following software and set up the requested variables.
 
@@ -33,3 +43,4 @@ Please install the following software and set up the requested variables.
 |
 |
 |===
+
