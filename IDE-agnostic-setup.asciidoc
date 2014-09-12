@@ -53,9 +53,19 @@ Steps to setup js application are described https://github.com/oasp/oasp4js-samp
 
 6. Start JS application
 +
-Steps for starting js application are described here https://github.com/oasp/oasp4js-sample/wiki/Idea-Start-Client[here].
+Steps for starting js application are described  https://github.com/oasp/oasp4js-sample/wiki/Idea-Start-Client[here].
 
 == Next runs
 
+After installation process is completed for everyday development only following steps are required:
+
 . start tomcat
++
+By running following command form command line
++
+----
+%TOMCAT_HOME%/bin/startup/startup.bin [.sh]
+----
 . start JS application
++
+As described https://github.com/oasp/oasp4js-sample/wiki/Idea-Start-Client[here] 
