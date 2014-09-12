@@ -24,7 +24,7 @@ After this process oasp4j-example-application.war file with application should a
 
 3. Setup tomcat
 +
-Tomcat setup is described on https://github.com/oasp/oasp4js-sample/wiki/Idea-Sec-Db[here]
+Tomcat setup is described on https://github.com/oasp/oasp4js-sample/wiki/Tomcat-setup[here]
 +
 For first run only point *Security setup* and *Set port number* are important
 
