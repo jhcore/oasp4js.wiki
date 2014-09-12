@@ -1,6 +1,7 @@
 == Prerequisites
 
 Please follow the installation steps for the:
+
 * application template
 * sample application
 
