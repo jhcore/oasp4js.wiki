@@ -1,7 +1,7 @@
 == First Run
 
 1. Checkout code as it is written here
-Checkout process is described https://github.com/oasp/oasp4js-sample/wiki/Idea-Clone[here]
+Checkout process is described https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo[here]
 
 2. Generate war with java backend
 
