@@ -68,4 +68,4 @@ By running following command form command line
 ----
 . start JS application
 +
-As described https://github.com/oasp/oasp4js-sample/wiki/Idea-Start-Client[here] 
+As described https://github.com/oasp/oasp4js-sample/wiki/Start-Client[here] 
