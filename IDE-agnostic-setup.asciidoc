@@ -53,7 +53,7 @@ Steps to setup js application are described https://github.com/oasp/oasp4js-samp
 
 6. Start JS application
 +
-Steps for starting js application are described  https://github.com/oasp/oasp4js-sample/wiki/Idea-Start-Client[here].
+Steps for starting js application are described  https://github.com/oasp/oasp4js-sample/wiki/Start-Client[here].
 
 == Next runs
 
