@@ -5,6 +5,7 @@ This is a setup guide for the sample OASP4JS application in IntelliJ.
 * https://github.com/oasp/oasp4js-sample/wiki/Idea-Prerequisites[Prerequisites]
 * https://github.com/oasp/oasp4js-sample/wiki/Idea-Clone[Clone repositories]
 * https://github.com/oasp/oasp4js-sample/wiki/Idea-Import-Setup[Import and setup projects]
+* https://github.com/oasp/oasp4js-sample/wiki/Node-Deps[Install node dependencies]
 * https://github.com/oasp/oasp4js-sample/wiki/Tomcat-setup[Setup tomcat]
 * https://github.com/oasp/oasp4js-sample/wiki/Datasource-Setup[Setup datasource]
 * https://github.com/oasp/oasp4js-sample/wiki/Idea-Start-Client[Start and test the js client]
