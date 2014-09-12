@@ -2,12 +2,10 @@
 
 The sample application is built on top of the https://github.com/oasp/oasp4js-app-template[application template] and https://github.com/oasp/oasp4js[oasp4js extensions] showing their usage scenarios.
 
-=== Getting started
+=== Setup
 
-. Clone https://github.com/oasp/oasp4js-sample[this GitHub repository].
-. Install http://gruntjs.com/[Grunt]'s modules and http://bower.io/[Bower] components. https://github.com/oasp/oasp4js-app-template/wiki/Installation[This wiki page] describes how to do it.
-. Start the sample application:
-----
-grunt serve:dist
-----
-starts a web server on port 9000, opens a start page of the sample application in your default browser. For details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation].
+Please follow one of the setup guides for respective IDEs:
+
+* link:IDE-agnostic-setup[IDE agnostic setup]
+* link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
+* link:Hints-for-using-Eclipse[Hints for using Eclipse]
