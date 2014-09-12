@@ -49,7 +49,7 @@ http://localhost:8081/oasp4j-example-application/[http://localhost:8081/oasp4j-e
 
 5. Setup JS apllication
 +
-Steps to setup js application are described https://github.com/oasp/oasp4js-sample/wiki/Idea-Node-Deps[here].
+Steps to setup js application are described https://github.com/oasp/oasp4js-sample/wiki/Node-Deps[here].
 
 6. Start JS application
 +
