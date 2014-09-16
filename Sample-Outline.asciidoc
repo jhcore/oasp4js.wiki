@@ -22,7 +22,7 @@ oasp4js-sample Architecture Overview
 |----------------------------
 | oasp4j
 |----------------------------
-+
+
 
 uses:
 * client frameworks:
