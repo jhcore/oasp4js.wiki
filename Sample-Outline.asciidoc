@@ -3,7 +3,7 @@ DRAFT VERSION
 
 oasp4js-sample Architecture Overview
 
-[width="50%",frame="topbot",options="header,footer"]
+[width="50%",cols=">s,>s,>s",frame="topbot",options="header,footer"]
 |==========================
 3+| oasp4js-sample
 2+| table-mgmt | order-mgmt 
@@ -14,7 +14,7 @@ oasp4js-sample Architecture Overview
      
 REST
      
-[width="50%",frame="topbot",options="header,footer"]
+[width="50%",cols=">s,>s,>s",frame="topbot",options="header,footer"]
 |==========================
 3+| oasp4j 
 |==========================
