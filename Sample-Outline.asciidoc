@@ -3,8 +3,7 @@ DRAFT VERSION
 
 oasp4js-sample Architecture Overview
 
-+
-|-------------------------
++|-------------------------
 |     sample
 | 
 | ------------  -----------
