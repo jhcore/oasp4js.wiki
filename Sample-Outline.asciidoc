@@ -7,13 +7,13 @@ oasp4js-sample Architecture Overview
 |==========================
 3+| oasp4js-sample
 2+| table-mgmt | order-mgmt
-|extension1|extension2|extension3
+| extension1 | extension2 | extension3
 |||
 3+| oasp4js-template
 |==========================
-     |
-     | REST
-     |
+     
+REST
+     
 [width="50%",cols=">s,^2m,^2e",frame="topbot",options="header,footer"]
 |==========================
 3+| oasp4j
