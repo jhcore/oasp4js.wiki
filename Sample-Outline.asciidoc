@@ -4,7 +4,7 @@ DRAFT VERSION
 oasp4js-sample Architecture Overview
 
 +
-TODO: image
++TODO: image+
 +-------------------------
 |     sample
 | 
