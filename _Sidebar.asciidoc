@@ -1,3 +1,6 @@
+=== Outline (work in progress)
+* link:Sample-Outline[Outline oasp4js-sample]
+
 === Setup (IDEs)
 * link:IDE-agnostic-setup[IDE agnostic setup]
 * link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
