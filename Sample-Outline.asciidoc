@@ -3,26 +3,22 @@ DRAFT VERSION
 
 oasp4js-sample Architecture Overview
 
---------------------------
-|     sample
-| 
-| ------------  -----------
-| | table mgmt  | order mgmt
-|
-| ------- ------
-| | ext1  | ext2  ...
-|
------------------------------
+[width="50%",cols=">s,^2m,^2e",frame="topbot",options="header,footer"]
+|==========================
+3+| oasp4js-sample
+2+| table-mgmt | order-mgmt
+|extension1|extension2|extension3
+|||
+3+| oasp4js-template
+|==========================
+     |
+     | REST
+     |
+[width="50%",cols=">s,^2m,^2e",frame="topbot",options="header,footer"]
+|==========================
+3+| oasp4j
+|==========================
 
------------------------------
-| template
------------------------------
-          |
-          | REST
-          v
------------------------------
-| oasp4j
------------------------------
 
 
 uses:
