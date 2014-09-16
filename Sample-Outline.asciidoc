@@ -1,0 +1,55 @@
+=== Sample
+DRAFT VERSION
+
+oasp4js-sample Architecture Overview
+
++
+TODO: image
++-------------------------
+|     sample
+| 
+| +-----------  +----------
+| | table mgmt  | order mgmt
+|
+| +------ +-----
+| | ext1  | ext2  ...
+|
++----------------------------
+| template
++----------------------------
+          |
+          | REST
+          v
++----------------------------
+| oasp4j
++----------------------------
++
+
+uses:
+* client frameworks:
+  * oasp4js-template (link)
+  * oasp4js-extensions (link)
+* server platform:
+  * oasp4j (link)
+  * oasp4j-sample? (link)
+
+=== Install the server
+
+Backend needs to be installed first
+TODO: java installation steps (extract from the current wiki installation steps)
+TODO (oasp4j-team): maven tomcat install&start for oasp4j
+
+=== JS-Template
+
+Since oasp4js-sample uses oasp4js-template as base framework, the following dependencies need to be installed
+TODO: link to js-template requirements (node.js, grunt, bower)
+TODO: mpm install?
+
+=== How to develop / contribute
+
+TODO: link to oasp4j-template: application structure (Notes 15.09, 09.09)
+TODO: link to oasp4j-template: Grunt development tasks (Notes 09.09, 15.09)
+
+TODO: Architecture: separate page in oasp4js-template (Notes 15.09)
+
+
