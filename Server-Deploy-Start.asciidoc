@@ -1,0 +1,18 @@
+=== Deploy and start the server
+
+
+Copy war file oasp4j-example-application.war to
+
+----
+%TOMCAT_HOME%/webapps/
+----
+ 
+Then start tomcat using command
+
+----
+%TOMCAT_HOME%/bin/startup/startup.bin [.sh]
+----
+
+Application should be deployed. If everything is successful following url can be reachable in the browser:
+
+http://localhost:8081/oasp4j-example-application/[http://localhost:8081/oasp4j-example-application/]
