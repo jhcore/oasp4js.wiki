@@ -22,24 +22,28 @@ REST
 
 
 uses:
-* client frameworks:
-  * oasp4js-template (link)
-  * oasp4js-extensions (link)
 * server platform:
   * oasp4j (link)
   * oasp4j-sample? (link)
+* client frameworks:
+  * oasp4js-template (link)
+  * oasp4js-extensions (link)
 
-=== Install the server
+=== Server platform installation
 
 Backend needs to be installed first
 TODO: java installation steps (extract from the current wiki installation steps)
 TODO (oasp4j-team): maven tomcat install&start for oasp4j
 
-=== JS-Template
+=== Client framework prerequisites
 
 Since oasp4js-sample uses oasp4js-template as base framework, the following dependencies need to be installed
 TODO: link to js-template requirements (node.js, grunt, bower)
 TODO: mpm install?
+
+=== Starting the application
+
+TODO: grunt serve, grunt serve:dist
 
 === How to develop / contribute
 
