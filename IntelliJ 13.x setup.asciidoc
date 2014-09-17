@@ -1,7 +1,8 @@
 === Setup OASP4JS Sample application in IntelliJ 13.x
 
 * https://github.com/oasp/oasp4js-sample/wiki/Idea-Prerequisites[Prerequisites]
-* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo[Clone repositories]
+* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-Server[Clone repositories (server projects)]
+* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-JS-Sample[Clone repositories (client project)]
 * https://github.com/oasp/oasp4js-sample/wiki/Idea-Import-Setup[Import and setup projects]
 * https://github.com/oasp/oasp4js-sample/wiki/Node-Deps[Install node dependencies]
 * https://github.com/oasp/oasp4js-sample/wiki/Tomcat-setup[Setup tomcat]
