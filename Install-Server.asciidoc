@@ -1,0 +1,18 @@
+=== Installing server application
+
+a. Go to folder with oasp4j project and form command line call 
++
+----
+    mvn clean install
+----
+b. Go to folder with oasp4jsample application and from command line call
++
+----
+    mvn clean install
+----
++
+After this process oasp4j-example-application.war file with application should appear in following location
++
+----
+    [oasp4jsample]\oasp4j-example-application\target
+----
