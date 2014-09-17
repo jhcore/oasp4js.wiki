@@ -1,7 +1,9 @@
 == First Run
 
 1. Checkout code as it is written here
-Checkout process is described https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo[here]
+Checkout process is described here:
+* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-Server[server projects]
+* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-JS-Sample[client sample project]
 
 2. Generate war with java backend
 
