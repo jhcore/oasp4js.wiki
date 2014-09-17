@@ -3,37 +3,23 @@
 1. Checkout code as it is written here
 Checkout process is described here:
 
-* link:../Clone-Repo-Server[server projects]
-* link:../Clone-Repo-JS-Sample[client sample project]
+* link:../Server-Clone-Repo[server projects]
+* link:../JS-Sample-Clone-Repo[client sample project]
 
 2. Generate war with java backend
 
-* link:../Install-Server[install server project]
+* link:../Server-Install[install server project]
 
 3. Setup tomcat
 +
-* link:../Tomcat-setup[Setup tomcat]
+* link:../Tomcat-Setup[Setup tomcat]
 +
-For first run only point *Security setup* and *Set port number* are important
+(For the first run *Security setup* and *Set port number* are important)
 
 4. Deploy application on tomcat
 +
-Copy war file oasp4j-example-application.war to
+* link:../Server-Deploy-Start[Deploy and start server]
 +
-----
-%TOMCAT_HOME%/webapps/
-----
-+ 
-Then start tomcat using command
-+
-----
-%TOMCAT_HOME%/bin/startup/startup.bin [.sh]
-----
-+
-Application should be deployed. If everything is successful following url can be reachable in the browser:
-+
-http://localhost:8081/oasp4j-example-application/[http://localhost:8081/oasp4j-example-application/]
-
 
 5. Setup JS apllication
 +
