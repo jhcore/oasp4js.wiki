@@ -12,7 +12,7 @@ Checkout process is described here:
 
 3. Setup tomcat
 +
-Tomcat setup is described on https://github.com/oasp/oasp4js-sample/wiki/Tomcat-setup[here]
+* link:../Tomcat-setup[Setup tomcat]
 +
 For first run only point *Security setup* and *Set port number* are important
 
