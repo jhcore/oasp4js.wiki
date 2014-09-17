@@ -47,9 +47,11 @@ TODO: grunt serve, grunt serve:dist
 
 === How to develop / contribute
 
-TODO: link to oasp4j-template: application structure (Notes 15.09, 09.09)
-TODO: link to oasp4j-template: Grunt development tasks (Notes 09.09, 15.09)
+Please follow the following development guidelines:
+* https://github.com/oasp/oasp4js-app-template/wiki/Structure[Application Structure]
+* TODO:link Grunt development tasks (Notes 09.09, 15.09)
 
-TODO: Architecture: separate page in oasp4js-template (Notes 15.09)
+Overall architecture information:
+* TODO:link Architecture: separate page in oasp4js-template (Notes 15.09)
 
 
