@@ -8,11 +8,11 @@ Checkout process is described here:
 
 2. Generate war with java backend
 
-* link:../Server-Install[install server project]
+* link:Server-Install[install server project]
 
 3. Setup tomcat
 +
-* link:../Tomcat-Setup[Setup tomcat]
+* link:Tomcat-Setup[Setup tomcat]
 +
 (For the first run *Security setup* and *Set port number* are important)
 
