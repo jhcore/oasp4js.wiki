@@ -32,8 +32,10 @@ uses:
 === Server platform installation
 
 Backend needs to be installed first
-TODO: java installation steps (extract from the current wiki installation steps)
-TODO (oasp4j-team): maven tomcat install&start for oasp4j
+
+* link:../Clone-Repo-Server[clone server projects]
+* link:../Install-Server[install server application]
+* TODO (oasp4j-team): maven tomcat install&start for oasp4j
 
 === Client framework prerequisites
 
@@ -48,10 +50,12 @@ TODO: grunt serve, grunt serve:dist
 === How to develop / contribute
 
 Please follow the following development guidelines:
+
 * https://github.com/oasp/oasp4js-app-template/wiki/Structure[Application Structure]
 * TODO:link Grunt development tasks (Notes 09.09, 15.09)
 
 Overall architecture information:
+
 * TODO:link Architecture: separate page in oasp4js-template (Notes 15.09)
 
 
