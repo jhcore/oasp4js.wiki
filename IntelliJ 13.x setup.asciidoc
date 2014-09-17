@@ -1,12 +1,12 @@
 === Setup OASP4JS Sample application in IntelliJ 13.x
 
-* https://github.com/oasp/oasp4js-sample/wiki/Idea-Prerequisites[Prerequisites]
-* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-Server[Clone repositories (server projects)]
-* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-JS-Sample[Clone repositories (client project)]
-* https://github.com/oasp/oasp4js-sample/wiki/Idea-Import-Setup[Import and setup projects]
-* https://github.com/oasp/oasp4js-sample/wiki/Node-Deps[Install node dependencies]
-* https://github.com/oasp/oasp4js-sample/wiki/Tomcat-setup[Setup tomcat]
-* https://github.com/oasp/oasp4js-sample/wiki/Datasource-Setup[Setup datasource]
-* https://github.com/oasp/oasp4js-sample/wiki/Start-Client[Start and test the js client]
+* link:../Idea-Prerequisites[Prerequisites]
+* link:../Server-Clone-Repo[Clone repositories (server projects)]
+* link:../JS-Sample-Clone-Repo[Clone repositories (client project)]
+* link:../Idea-Import-Setup[Import and setup projects]
+* link:../Node-Deps[Install node dependencies]
+* link:../Tomcat-setup[Setup tomcat]
+* link:../Datasource-Setup[Setup datasource]
+* link:../JS-Sample-Start[Start and test the js client]
 
 Typical https://github.com/oasp/oasp4js-sample/wiki/Idea-Typical-Problems[setup problems].
