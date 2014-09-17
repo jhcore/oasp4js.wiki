@@ -1,6 +1,6 @@
 === Setup OASP4JS Sample application in IntelliJ 13.x
 
-* link:../Idea-Prerequisites[Prerequisites]
+* link:../Idea-Prerequisites[Prerequisites] 
 * link:../Server-Clone-Repo[Clone repositories (server projects)]
 * link:../JS-Sample-Clone-Repo[Clone repositories (client project)]
 * link:../Idea-Import-Setup[Import and setup projects]
