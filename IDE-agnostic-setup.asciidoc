@@ -2,27 +2,13 @@
 
 1. Checkout code as it is written here
 Checkout process is described here:
-* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-Server[server projects]
-* https://github.com/oasp/oasp4js-sample/wiki/Clone-Repo-JS-Sample[client sample project]
+
+* link:../Clone-Repo-Server[server projects]
+* link:../Clone-Repo-JS-Sample[client sample project]
 
 2. Generate war with java backend
 
-a. Go to folder with oasp4j project and form command line call 
-+
-----
-    mvn clean install
-----
-b. Go to folder with oasp4jsample application and from command line call
-+
-----
-    mvn clean install
-----
-+
-After this process oasp4j-example-application.war file with application should appear in following location
-+
-----
-    [oasp4jsample]\oasp4j-example-application\target
-----
+* link:../Install-Server[install server project]
 
 3. Setup tomcat
 +
