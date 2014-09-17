@@ -3,8 +3,8 @@
 1. Checkout code as it is written here
 Checkout process is described here:
 
-* link:../Server-Clone-Repo[server projects]
-* link:../JS-Sample-Clone-Repo[client sample project]
+* link:Server-Clone-Repo[server projects]
+* link:JS-Sample-Clone-Repo[client sample project]
 
 2. Generate war with java backend
 
