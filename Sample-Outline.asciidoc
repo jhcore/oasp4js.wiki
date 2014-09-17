@@ -31,11 +31,12 @@ uses:
 
 === Server platform installation
 
-Backend needs to be installed first
+In order to work with the server platform, the server project needs to be built and installed in tomcat first. Please follow the instructions below:
 
-* link:../Clone-Repo-Server[clone server projects]
-* link:../Install-Server[install server application]
-* TODO (oasp4j-team): maven tomcat install&start for oasp4j
+* link:../Server-Clone-Repo[clone server projects]
+* link:../Server-Install[install server application]
+
+TODO (oasp4j-team): maven tomcat install&start for oasp4j
 
 === Client framework prerequisites
 
