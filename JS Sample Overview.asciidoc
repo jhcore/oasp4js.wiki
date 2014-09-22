@@ -1,6 +1,4 @@
-=== Sample Application for OASP4JS
-
-==== Sample Application & template
+==== Application & frameworks
 
 oasp4js-sample-application is built upon the following frameworks:
 
