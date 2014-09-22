@@ -3,12 +3,11 @@
 (_from the Terminal-Console_)
 
 1. Navigate to oasp4js-sample-project (where package.json resides)
-2. Install the following packages by hand 
-----
-npm install -g bower
-npm install -g grunt-cli
-----
-3. Install package-dependencies defined in package.json
+2. Install common node dependencies (application template)
+
+* https://github.com/oasp/oasp4js-app-template/wiki/Node-Dependencies[common node.js dependencies]
+
+3. Install local node.js dependencies (defined in package.json)
 ----
 npm install
 ----
