@@ -18,7 +18,7 @@ Checkout process is described here:
 
 4. Deploy application on tomcat
 +
-* link:../Server-Deploy-Start[Deploy and start server]
+* link:Server-Deploy-Start[Deploy and start server]
 +
 
 5. Setup JS apllication
@@ -27,7 +27,7 @@ Steps to setup js application are described link:Node-Deps[here].
 
 6. Start JS application
 +
-Steps for starting js application are described link:Client-Start[here].
+Steps for starting js application are described link:JS-Sample-Start[here].
 
 == Next runs
 
