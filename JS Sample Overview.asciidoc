@@ -2,12 +2,12 @@
 
 oasp4js-sample-application is built upon the following frameworks:
 
-   * https://github.com/oasp/oasp4js-app-template/wiki[oasp4js-app-template (application template)]
-   * https://github.com/oasp/oasp4js-extensions/wiki[oasp4js-extensions (reusable extensions & components)] *TODO:JKA url*
+   * https://github.com/oasp/oasp4js-app-template/wiki[application template]
+   * https://github.com/oasp/oasp4js-extensions/wiki[reusable extensions & components] *TODO:JKA url*
 
 On the server endpoint it works with: 
 
-   * https://github.com/oasp/oasp4j-sample/wiki[oasp4j sample application] 
+   * https://github.com/oasp/oasp4j-sample/wiki[sample java application] 
 
 built upon:
 
