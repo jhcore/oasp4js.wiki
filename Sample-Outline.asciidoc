@@ -48,14 +48,18 @@ Since oasp4js-sample uses oasp4js-template as base framework, the following depe
 
 === Starting the application
 
-TODO: grunt serve, grunt serve:dist
+To start the application run
+---
+grunt serve
+---
+from the applicat
 
 === How to develop / contribute
 
 Please follow the following development guidelines:
 
 * https://github.com/oasp/oasp4js-app-template/wiki/Structure[Application Structure]
-* TODO:link Grunt development tasks (Notes 09.09, 15.09)
+* https://github.com/oasp/oasp4js-app-template/wiki/Grunt-Tasks[Development Tasks]
 
 Overall architecture information:
 
