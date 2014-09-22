@@ -48,11 +48,7 @@ Since oasp4js-sample uses oasp4js-template as base framework, the following depe
 
 === Starting the application
 
-To start the application run
----
-grunt serve
----
-from the applicat
+* link:JS-Sample-Start[Start & test the client application]
 
 === How to develop / contribute
 
