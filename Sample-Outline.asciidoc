@@ -23,13 +23,13 @@ REST
 
 uses:
 
-* server platform:
-  * oasp4j (link)
-  * oasp4j-sample? (link)
+* server platform
+   * oasp4j (link)
+   * oasp4j-sample? (link)
 
 * client frameworks:
-  * oasp4js-template (link)
-  * oasp4js-extensions (link)
+   * oasp4js-template (link)
+   * oasp4js-extensions (link)
 
 === Server platform installation
 
