@@ -1,7 +1,5 @@
-=== Start & test the js-client
-
 ==== Build & start the application
-From oasp4js-console:
+From the application directory run:
 ----
 grunt serve
 ----
