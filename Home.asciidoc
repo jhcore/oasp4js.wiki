@@ -1,8 +1,18 @@
-== Sample Application
+== Example Application for OASP4JS (client)
 
-The sample application is built on top of the https://github.com/oasp/oasp4js-app-template[application template] and https://github.com/oasp/oasp4js[oasp4js extensions] showing their usage scenarios.
+The sample application is built on top of the 
 
-=== Setup
+* https://github.com/oasp/oasp4js-app-template[application template] 
+* https://github.com/oasp/oasp4js[oasp4js extensions] showing their usage scenarios.
+
+==== Getting started
+
+To get started with the example application please visit the following pages:
+
+* link:JS-Sample-Overview[Overview]
+* link:JS-Sample-Setup[Getting started]
+
+==== IDE setup
 
 Please follow one of the setup guides for respective IDEs:
 
