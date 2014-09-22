@@ -29,7 +29,7 @@ uses server platform:
 and client frameworks:
 
    * https://github.com/oasp/oasp4js-app-template/wiki[oasp4js-app-template] 
-   * https://github.com/oasp/oasp4js-extensions/wiki[oaspoasp4js-extensions] 
+   * https://github.com/oasp/oasp4js-extensions/wiki[oasp4js-extensions] (TODO)
 
 === Server platform installation
 
@@ -42,9 +42,9 @@ TODO (oasp4j-team): maven tomcat install&start for oasp4j
 
 === Client framework prerequisites
 
-Since oasp4js-sample uses oasp4js-template as base framework, the following dependencies need to be installed
-TODO: link to js-template requirements (node.js, grunt, bower)
-TODO: mpm install?
+Since oasp4js-sample uses oasp4js-template as base framework, the following dependencies need to be installed:
+
+* link:Node-Deps[Node.js dependencies]
 
 === Starting the application
 
