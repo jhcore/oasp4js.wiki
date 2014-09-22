@@ -1,6 +1,7 @@
 === Start & test the js-client
 
-1. From oasp4js-console:
+==== Build & start the application
+From oasp4js-console:
 ----
 grunt serve
 ----
@@ -8,5 +9,10 @@ See what the above task does https://github.com/oasp/oasp4js-app-template/wiki/G
 
 For general information on the pre-configured Grunt Tasks see https://github.com/oasp/oasp4js-app-template/wiki/Grunt-Tasks[Here].
 
-2. Test the application at http://localhost:9000/oasp4j-example-application/
-(for details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation])
+==== Test the application
+Go to http://localhost:9000/oasp4j-example-application/
+
+For details on how the application template can support you while developing, please refer to: 
+
+* https://github.com/oasp/oasp4js-app-template/wiki/Development[Application template wiki]
+* link:Sample-Outline#how-to-develop--contribute[How to contribute]
