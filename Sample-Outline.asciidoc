@@ -1,23 +1,39 @@
-=== Sample
-DRAFT VERSION
+=== Sample Application for OASP4JS
 
-oasp4js-sample Architecture Overview
+==== Sample Application & template
 
-[[img-t-architecture]]
-.Client Applicaton Architecture
-image::http://oasp.github.io/oasp4js/images/Architecture-Client-Overview.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Overview.svg"]
+oasp4js-sample-application is built upon the following frameworks:
 
-uses server platform:
+   * https://github.com/oasp/oasp4js-app-template/wiki[oasp4js-app-template (application template)]
+   * https://github.com/oasp/oasp4js-extensions/wiki[oasp4js-extensions (reusable extensions & components)]
 
-   * https://github.com/oasp/oasp4j/wiki[oasp4j]
+On the server endpoint it works with: 
+
    * https://github.com/oasp/oasp4j-sample/wiki[oasp4j sample application] 
 
-and client frameworks:
+built upon:
 
-   * https://github.com/oasp/oasp4js-app-template/wiki[oasp4js-app-template] 
-   * https://github.com/oasp/oasp4js-extensions/wiki[oasp4js-extensions] (TODO)
+   * https://github.com/oasp/oasp4j/wiki[oasp4j architecture]
 
-=== Server platform installation
+[[img-t-architecture]]
+.Client: sample application & template
+image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg"]
+
+
+==== Top-level architecture overview
+
+The application is split into business components reflecting the structure of the server components, exposed as REST-services.
+
+[[img-t-architecture]]
+.Client applicaton Architecture
+image::http://oasp.github.io/oasp4js/images/Architecture-Client-Overview.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Overview.svg"]
+
+
+=== Setup (to be extracted to a separate doc)
+
+In order to start working with the OASP4JS sample application, the following steps need to be conducted.
+
+==== Server platform installation
 
 In order to work with the server platform, the server project needs to be built and installed in tomcat first. Please follow the instructions below:
 
@@ -26,17 +42,17 @@ In order to work with the server platform, the server project needs to be built 
 
 TODO (oasp4j-team): maven tomcat install&start for oasp4j
 
-=== Client framework prerequisites
+==== Client framework prerequisites
 
 Since oasp4js-sample uses oasp4js-template as base framework, the following dependencies need to be installed:
 
 * link:Node-Deps[Node.js dependencies]
 
-=== Starting the application
+==== Starting the application
 
 * link:JS-Sample-Start[Start & test the client application]
 
-=== How to develop / contribute
+==== How to develop / contribute
 
 Please follow the following development guidelines:
 
