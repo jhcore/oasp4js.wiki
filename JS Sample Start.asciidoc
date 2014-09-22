@@ -5,9 +5,11 @@ From oasp4js-console:
 ----
 grunt serve
 ----
-See what the above task does https://github.com/oasp/oasp4js-app-template/wiki/Grunt-Tasks#serve[Here].
 
-For general information on the pre-configured Grunt Tasks see https://github.com/oasp/oasp4js-app-template/wiki/Grunt-Tasks[Here].
+More information:
+
+* https://github.com/oasp/oasp4js-app-template/wiki/Grunt-Serve[How grunt serve works]
+* https://github.com/oasp/oasp4js-app-template/wiki/Grunt-Tasks[All grunt tasks]
 
 ==== Test the application
 Go to http://localhost:9000/oasp4j-example-application/
