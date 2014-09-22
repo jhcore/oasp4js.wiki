@@ -17,4 +17,4 @@ Go to http://localhost:9000/oasp4j-example-application/
 For details on how the application template can support you while developing, please refer to: 
 
 * https://github.com/oasp/oasp4js-app-template/wiki/Development[Application template wiki]
-* link:Sample-Outline#how-to-develop--contribute[How to contribute]
+* link:Sample-Outline#how-to-develop--contribute[How to contribute] *TODO:JKA fix link*
