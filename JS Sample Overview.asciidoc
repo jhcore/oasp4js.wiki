@@ -3,7 +3,7 @@
 oasp4js-sample-application is built upon the following frameworks:
 
    * https://github.com/oasp/oasp4js-app-template/wiki[application template]
-   * https://github.com/oasp/oasp4js-extensions/wiki[reusable extensions & components] *TODO:JKA url*
+   * https://github.com/oasp/oasp4js/wiki[reusable extensions & components] 
 
 On the server endpoint it works with: 
 
@@ -23,7 +23,7 @@ image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["
 
 The application is split into business components reflecting the structure of the server components, exposed as REST-services.
 
-
+(click to enlarge image)
 [[img-t-architecture]]
 .Client applicaton Architecture
 image::http://oasp.github.io/oasp4js/images/Architecture-Client-Overview.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Overview.svg"]
