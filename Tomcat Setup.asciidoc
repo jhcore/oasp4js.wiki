@@ -5,11 +5,9 @@
 %TOMCAT_HOME%/conf/tomcat_users.xml
 ----
 
-*TODO! Provide the config file*
-
 2. Reload the application
    (You should now be able to log  in using <user>:<password>)
-*TODO! Do we expose this?*
+*OP:MMA Do we expose this?*
 
 === Set application port
 Application is expected work on port 8081. It can be set in tomcat config file 
