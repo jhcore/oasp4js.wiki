@@ -1,8 +1,17 @@
 === Security setup
 
-1. replace the default tomcat_users.xml file with the project-specific
+1. Add the following entries to your Tomcat's %TOMCAT_HOME%/conf/tomcat_users.xml:
+[source,xml]
 ----
-%TOMCAT_HOME%/conf/tomcat_users.xml
+<role rolename="Chief"/>
+<role rolename="Waiter"/>
+<role rolename="Cook"/>
+<role rolename="Barkeeper"/>
+
+<user password="chief" roles="Chief" username="chief"/>
+<user password="waiter" roles="Waiter" username="waiter"/>
+<user password="barkeeper" roles="Barkeeper" username="barkeeper"/>
+<user password="cook" roles="Cook" username="cook"/>
 ----
 
 2. Reload the application
@@ -15,6 +24,7 @@ Application is expected work on port 8081. It can be set in tomcat config file
 %TOMCAT_HOME%/conf/server.xml
 ----
 Following section (line ~70) should be change from:
+[source,xml]
 ----
  <Connector port="8080" protocol="HTTP/1.1"
                connectionTimeout="20000"
