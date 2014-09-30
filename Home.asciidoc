@@ -2,8 +2,8 @@
 
 The sample application is built on top of the 
 
-* https://github.com/oasp/oasp4js-app-template[application template] 
-* https://github.com/oasp/oasp4js[oasp4js extensions] showing their usage scenarios.
+* https://github.com/oasp/oasp4js-app-template/wiki[application template] 
+* https://github.com/oasp/oasp4js/wiki[oasp4js extensions] showing their usage scenarios.
 
 === Getting started
 
