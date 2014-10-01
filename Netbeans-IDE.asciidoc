@@ -13,7 +13,7 @@ Step that are not obvious are highlighted.
  at the end o importing do not Open/Create project
 * Choose New Project -> and select  HTML5 / Html5 with existing sources
 * Point sources to a location of local files (for instance oasp4js-sample folder)
-* Project should appear - having icon warning about unresolved problem (uncofnigured Node.js and Bower)
+* Project should appear - having icon warning about unresolved problem (uncofigured Node.js and Bower)
 * Select project with Right Mouse Button and choose *Resolve Problems* 
 * Simply click resolve :-)
 * From this moment - Bower, Grunt integration is ready (for instance  choose grunt:serve, bower install from project menu)
