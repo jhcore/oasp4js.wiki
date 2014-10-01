@@ -16,13 +16,14 @@ Step that are not obvious are highlighted.
 * Project should appear - having icon warning about unresolved problem (uncofnigured Node.js and Bower)
 * Select project with Right Mouse Button and choose *Resolve Problems* 
 * Simply click resolve :-)
-* From this moment - Bower, Grunt integration is ready (for instance one can choose grunt:serve, bower install from menu)
+* From this moment - Bower, Grunt integration is ready (for instance  choose grunt:serve, bower install from project menu)
 
 ## Additionally 
-- Standard actions like Build may be associated with grunt tasks.
+- Standard actions like Build may be associated with grunt tasks,
 - It is possible to  configure Run action so that changes in less,html and js are automatically transferred to Chrome or other browser using Plugin - just select WebServer = external and type URL same as for grunt:serve 
-(http://localhost:9000/oasp4j-example-application/).
+(http://localhost:9000/oasp4j-example-application/),
+- For Eclipse or IntelliJ users best option might be possibility to map keyboard shortcuts as in favorite IDE (Tools/Options/Keymap)
 
 # Problems 
-- JavaScript autocomplete - may be very slow (right after  start of IDE- can take over a minute), 
-- JavaScript autocomplete  - sometimes suggestions are not perfectly clever,
+- JavaScript autocomplete - may be very slow (right after  start of IDE- can take over a minute - first few times), 
+- JavaScript autocomplete  - sometimes suggestions are not very clever,
