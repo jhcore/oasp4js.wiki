@@ -16,7 +16,7 @@ Step that are not obvious are highlighted.
 * Project should appear - having icon warning about unresolved problem (uncofnigured Node.js and Bower)
 * Select project with Right Mouse Button and choose *Resolve Problems* 
 * Simply click resolve :-)
-* From this moment - Bower, Grunt integration is ready (for instance one can choose grunt:server, bower install from menu)
+* From this moment - Bower, Grunt integration is ready (for instance one can choose grunt:serve, bower install from menu)
 
 ## Additionally 
 - Standard actions like Build may be associated with grunt tasks.
