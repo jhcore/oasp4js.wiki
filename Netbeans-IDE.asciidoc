@@ -1,6 +1,5 @@
 # Overview 
-
-Netbeans 8.0 is quite efficient as IDE for Single Page Applications (and thus OASP4js)
+Netbeans 8.0 is quite efficient as IDE for HTML5/Single Page Applications (and thus OASP4js)
 Node.js ( Grunt and Bower ) integration is provided.
 
 
@@ -22,7 +21,8 @@ Step that are not obvious are highlighted.
 - Standard actions like Build may be associated with grunt tasks,
 - It is possible to  configure Run action so that changes in less,html and js are automatically transferred to Chrome or other browser using Plugin - just select WebServer = external and type URL same as for grunt:serve 
 (http://localhost:9000/oasp4j-example-application/),
-- For Eclipse or IntelliJ users best option might be possibility to map keyboard shortcuts as in favorite IDE (Tools/Options/Keymap)
+- For Eclipse or IntelliJ users best option might be possibility to map keyboard shortcuts as in favorite IDE (Tools/Options/Keymap),
+
 
 # Problems 
 - JavaScript autocomplete - may be very slow (right after  start of IDE- can take over a minute - first few times), 
