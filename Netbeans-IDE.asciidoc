@@ -1,6 +1,25 @@
+= Overview =
 Netbeans 8.0 is quite efficient as IDE for Single Page Applications (and thus OASP4js)
 Node.js ( Grunt and Bower ) integration is provided.
 
-Quick start
-#Download Netbeans version 8 (Newest)
-#Toos/Plugins - ensure that plugins Node.js and Git plugins are installed (if not already included in Your version they are  available on the list of standard downloadable plugins).
+= Quick start =
+# Download Netbeans version 8 (Newest)
+# Tools/Plugins - ensure that plugins Node.js and Git plugins are installed (if not already included in Your version they are  available on the list of standard downloadable plugins),
+# Clone oasp4js project (such oasp4js-sample) using GIT (Team/Remote/Clone or Team/Git/Clone menu)
+ at the end o importing do not Open/Create project
+# Choose New Project -> and select  HTML5 / Html5 with existing sources
+# Point sources to a location of local files (for instance oasp4js-sample folder)
+# Project should appear - with wargning about unresolved problem (recognized Node.js and Bower)
+# Select project with Right Mouse Button and choose resolve Problems 
+# Simply click resolve
+# From this moment - Bower, Grunt integration is ready (for instance one can choose grunt:server, bower install from menu)
+
+= Additionally = 
+- Standard actions like Build may be associated with grunt tasks.
+- It is possible to  configure Run action so that changes in less,html and js are automatically transferred to Chrome or other browser using Plugin - just select WebServer = external and typy URL same as for grunt:server 
+(http://localhost:9000/oasp4j-example-application/).
+
+= Problems = 
+- JavaScript autocomplete - may be very slow (right after  start of IDE- can take over a minute), 
+- JavaScript autocomplete  - sometimes suggestions are not perfectly clever,
+- grunt:serve is fast, but not as fast as Native integration with Browser (using plugin) - 
