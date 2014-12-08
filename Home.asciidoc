@@ -22,4 +22,4 @@ Please follow one of the setup guides for respective IDEs:
 * link:Netbeans-IDE[Netbeans 8.0]
 
 === How to generate Documentation 
-link:How-to-generate-and-browse-documentation[Documentation]
+* link:How-to-generate-and-browse-documentation[Documentation - how to]
