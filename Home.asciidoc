@@ -20,3 +20,6 @@ Please follow one of the setup guides for respective IDEs:
 * link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
 * link:Hints-for-using-Eclipse[Hints for using Eclipse]
 * link:Netbeans-IDE[Netbeans 8.0]
+
+=== How to generate Documentation 
+link:How-to-generate-and-browse-documentation[Documentation]
