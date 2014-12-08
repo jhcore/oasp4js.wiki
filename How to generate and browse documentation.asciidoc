@@ -35,3 +35,29 @@ In popup menu select option:
 Browser will be open automatically with address:
  
      http://localhost:63342/oasp4js-sample/doc/dist/docs/api
+
+
+
+
+
+=== Customize configuration
+        
+Those two files contains information how documentation is generated:
+
+    \oasp4js-sample\doc\gulpfile.js
+    \oasp4js-sample\doc\config\index.js 
+
+
+You can check and change images, js ,css fieles in folder:
+ 
+   \oasp4js-sample\doc\app\assets
+
+
+
+
+
+You can customize first page of documentation in:
+
+  \oasp4js-sample\doc\staticContent\api\index.ngdoc  
+  \oasp4js-sample\doc\config\templates\indexPage.template.html 
+
