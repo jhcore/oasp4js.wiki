@@ -1,0 +1,37 @@
+=== How to generate  documentation for project oasp4js-sample
+
+
+Open command line and go to oasp4js-sample\doc  folder
+          
+  cd oasp4js-sample\doc 
+
+
+type  in command line: 
+
+         gulp
+
+
+documentation is generated into folder:
+
+         oasp4js-sample\doc\dist
+
+
+
+
+=== How to browse documentation
+
+
+Open project oasp4js-sample in IntelliJ IDEA.
+ 
+Right click on file  
+ 
+ oasp4js-sample\doc\dist\docs\index.html 
+
+In popup menu select option: 
+     
+     Run ‘index.html’
+
+
+Browser will be open automatically with address:
+ 
+     http://localhost:63342/oasp4js-sample/doc/dist/docs/api
