@@ -16,7 +16,7 @@
 * link:JavaScript-Coding-Conventions[*JavaScript Coding Conventions*]
 * link:oasp4js-ng-modules[*OASP4JS ng-modules*]
 ** link:oasp-security[oasp-security]
-* *IDE setup*
+* *IDE setup (REWORK NEEDED)*
 ** link:IDE-agnostic-setup[IDE agnostic setup]
 ** link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
 ** link:Hints-for-using-Eclipse[Hints for using Eclipse]
