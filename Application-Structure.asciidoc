@@ -1,0 +1,182 @@
+:toc:
+toc::[]
+
+== Application Structure
+[source]
+----
+    └── app                        
+        ├── bower_components       
+        ├── component-1            
+        ├── component-2  
+        ├── main
+        ├── app.module.js
+        ├── app.module.spec.js
+        └── index.html
+----
+
+=== app Directory structure
+
+Main application directory contains three types items: bower_components, any number of business modules and main application scripts.
+ 
+==== +bower_components+ Bower components
+
+contains automatically installed libraries by bower. This directory should not be checked in into repository.
+
+==== +app.module.js+ main application module
+
+contains code responsible for bootstraping application. This file should contains at least main module declaration. Generally, all global configuration should be placed in this file.
+
+==== +index.html+ main html file
+
+contains main frame for application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for build system:
+[frame="topbot",options="header,footer"]
+|======================
+|Item  |Meaning |Grunt Plugin
+
+|+<!-- process:styles -->+
+
++<!-- /process -->+  | 
+Responsible for automatic css inclusion. 
+This tag will be simply replaced by list of stylesheets. | https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml]
+
+|+<!-- process:scripts -->+
+
++<!-- /process -->+ | 
+Responsible for automatic scripts inclusion. Will be replaced for example by:
+
++<script src="app.module.js"></script>+
+
++<script src="main/js/main.module.js"></script>+
+
++<script src="main/js/app.controller.js"></script>+ | https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml]
+
+|+<!-- bower:js -->+ 
+
++<!-- endbower -->+  | 
+Responsible for automatic libraries inclusion.
+This tag will be simply by libraries defined in +bower.json+ file. | https://www.npmjs.org/package/grunt-wiredep[grunt-wiredep]
+
+|+<!-- build:js js/app.js -->+
+
++<!-- endbuild -->+  | 
+Files placed within this tag will be merged and optimized into one file called +js/app.js+ during +build:dist+(build for production) | https://www.npmjs.org/package/grunt-usemin[grunt-usemin]
+
+
+|+<!-- build:remove -->+
+
++<script src="//localhost:35729/livereload.js"></script>+
+
++<!-- endbuild -->+ | 
+Live reload feature - will be removed in production build. | https://www.npmjs.org/package/grunt-usemin[grunt-usemin]
+
+|======================
+=== Business module layout
+[source]
+----
+    └── main                        
+        ├── css
+        │   ├── components
+        │   │   ├── mixins.less
+        │   │   └── variables.less               
+        │   └── main.less  
+        ├── html
+        │   ├── cached
+        │   │   └── dialog1.html             
+        │   └── dialog2.html  
+        ├── img
+        │   ├── sprite
+        │   │   └── icon1.png             
+        │   ├── img.jpg   
+        │   └── img2.png  
+        ├── js
+        │   └──main.module.js 
+        └── i18n
+            └─locale-de.json        
+----
+==== +css+ Stylesheets
+
+To add custom stylesheets for business module, simply create file +<module>/css/<module>.less+. This file will be automatically compiled into css and attached to common css file served to client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in main module. To make the less code easily readable and understandable for other, its recommended to spread large less files into smaller parts and use include mechanism to connect them to +<module>/css/<module>.less+ file. +main.less+ file could look like this:
+[source]
+----
+@import "bower_components/bootstrap/less/bootstrap";
+@import "main/css/components/variables";
+@import "main/css/components/mixins";       
+----
+
+==== +html+ Files
+
+Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
+Example:
+
+[source]
+----
+└── main                              angular.module('app.main.templates', [])
+    └── html                              .run(['$templateCache', function ($templateCache) {
+        ├── cached                            
+        │   ├── page-not-found.html    =>     $templateCache.put("main/html/page-not-found.html", "<html></html>");
+        │   └── welcome.html           =>     $templateCache.put("main/html/welcome.html", "<html></html>");
+        └── dialog2.html                   };
+----
+Other files are simply copied to output. Build system uses https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml] which allows to use inclusions within html files. For this purpose the following tag can be used:
+[source]
+----
+<html>
+<body>
+<!-- process:include main/html/another-file.html --><!-- /process -->
+</body>
+</html>
+----
+
+==== +img+ Files
+
+Image files placed under +img+ directory are simply copied to output. This directory should only contains large images which are used in compination with +<img>+ tag in html. Small icons, assets and other graphical parts of layout should be placed in +<module>/img/sprite+ directory. Build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file and corresponding stylesheet will be generated. Please see documentation of plugin https://www.npmjs.org/package/grunt-spritesmith[grunt-spritesmith]. Every file will be placed in aggregated file called +<module>/img/<module>-icons.png+. "Sprite" images can be only png files.
+
+[source]
+----
+└── main                             
+    └── img                              
+        └── sprite                           
+            └──icon-de-24.png    =>   .icon-de-24 {
+                                        background-image: url(../img/main-icons.png);
+                                        background-position: 0px 0px;
+                                        width: 24px;
+                                        height: 24px;
+                                      }   
+----
+
+==== +js+ Files
+
+Build system automatically merges and performs optimization of JS files, thus any number of files can be used within development to make code easy to read. Every module should at least contains file called +<module>/js/<module>.module.js+ with angular module definition for this business module. Generally every module definition should be placed in file with +.module.js+ suffix. This convention is important for future concatenation.
+
+===== +js+ naming convention
+According to Angular Styleguide every angular item should be placed in separate js file.
+
+[frame="topbot",options="header,footer"]
+|======================
+|Angular item   |File name
+|Module         |main.module.js
+|Controller     |sample.controller.js
+|Service        |sample.service.js
+|Factory        |sample.factory.js
+|Directive      |sample.directive.js
+|======================
+
+==== +i18n+ 
+
+Additionally if an application needs internationalization, files with language keys can be placed to +i18n+ directory. This files will be simply copied to output.
+
+=== Summary
+The following table contains general path conventions (based on +app+ directory) used in application (+<module>+ means current module placeholder):
+
+[frame="topbot",options="header,footer"]
+|======================
+|Item  |Path convention
+|Main application angular module       | app.module.js
+|Business module angular module        | <module>/js/<module>.module.js
+|Main Html file                        | index.html
+|Dialog1 html file                     | <module>/html/dialog-1.html
+|Cached dialog2 html file              | <module>/html/cached/dialog-1.html
+|Less module                           | <module>/css/<module>.less
+|Image                                 | <module>/img/image.png
+|Sprite Image                          | <module>/img/sprite/image.png
+|======================
