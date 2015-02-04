@@ -1,4 +1,4 @@
-=== Grunt serve tasks
+=== Grunt serve tasks (TO BE REWORKED Grunt -> Gulp)
 
 ==== serve
 
