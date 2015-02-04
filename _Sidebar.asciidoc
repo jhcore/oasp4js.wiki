@@ -2,10 +2,7 @@
 * link:JS-Sample-Overview[Overview]
 * link:JS-Sample-Setup[Getting started]
 
-=== IDE setup
-* link:IDE-agnostic-setup[IDE agnostic setup]
-* link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
-* link:Hints-for-using-Eclipse[Hints for using Eclipse]
+
 
 
 * link:Home[*Home*]
@@ -19,4 +16,7 @@
 * link:JavaScript-Coding-Conventions[*JavaScript Coding Conventions*]
 * link:oasp4js-ng-modules[*OASP4JS ng-modules*]
 ** link:oasp-security[oasp-security]
-
+* *IDE setup*
+** link:IDE-agnostic-setup[IDE agnostic setup]
+** link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
+** link:Hints-for-using-Eclipse[Hints for using Eclipse]
