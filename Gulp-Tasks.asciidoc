@@ -1,0 +1,9 @@
+=== Gulp Tasks
+
+The following top-level Gulp tasks have been configured as a foundation of the client-side development.
+More information on Gulp (the streaming build system) you can find http://gulpjs.com/[here].
+
+* link:Gulp-Task-Serve[serve, serve:dist]
+* link:Grunt-Build[build:develop, build:dist]
+* link:Grunt-Test[test tasks]
+* link:Grunt-Other[Other tasks]
