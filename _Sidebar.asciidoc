@@ -1,12 +1,7 @@
-=== OASP4JS Sample application
-* link:JS-Sample-Overview[Overview]
-* link:JS-Sample-Setup[Getting started]
-
-
-
-
+=== OASP4JS
 * link:Home[*Home*]
 * link:Prerequisites[*Prerequisites*]
+* link:Client-Architecture[*Client-Architecture*]
 * *Application Template*
 ** link:Application-Structure[Structure]
 ** link:Gulp-Tasks[Gulp Tasks]
