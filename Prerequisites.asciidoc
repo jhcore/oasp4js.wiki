@@ -1,0 +1,30 @@
+==== Git
+Check if you have a Git client already installed:
+
+----
+git --version
+----
+
+If your OS can not recognize this command, install Git. For details please refer to http://git-scm.com[this page].
+
+==== Node.js
+
+Most of tools used in oasp4js need the Node.js platform and its package manager (npm). http://nodejs.org/[Here] you can learn how to install it.
+
+==== Bower
+
+Install the http://bower.io/[Bower] using the npm:
+
+----
+npm install -g bower
+----
+http://bower.io/[Bower] is a front-end package manager. 
+
+==== Gulp
+
+Install the http://gulpjs.com/[Gulp] using the npm:
+
+----
+npm install -g gulp 
+----
+http://gulpjs.com/[Grunt] is a build system.
