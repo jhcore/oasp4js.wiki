@@ -1,25 +1,3 @@
-= Example Application for OASP4JS (client)
+= OASP4JS
 
-The sample application is built on top of the 
-
-* https://github.com/oasp/oasp4js-app-template/wiki[application template] 
-* https://github.com/oasp/oasp4js/wiki[oasp4js extensions] showing their usage scenarios.
-
-=== Getting started
-
-To get started with the example application please visit the following pages:
-
-* link:JS-Sample-Overview[Overview]
-* link:JS-Sample-Setup[Getting started]
-
-=== IDE setup
-
-Please follow one of the setup guides for respective IDEs:
-
-* link:IDE-agnostic-setup[IDE agnostic setup]
-* link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
-* link:Hints-for-using-Eclipse[Hints for using Eclipse]
-* link:Netbeans-IDE[Netbeans 8.0]
-
-=== How to generate Documentation 
-* link:How-to-generate-and-browse-documentation[Documentation - how to]
++oasp4js+ supports you when developing AngularJS applications. You can take advantage of an https://github.com/oasp/oasp4js-app-template/[application template] and https://github.com/oasp/oasp4js-bower/[ng-modules]. How it all works together, you can see when you install a https://github.com/oasp/oasp4js/[sample application]
