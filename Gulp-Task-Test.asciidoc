@@ -1,0 +1,27 @@
+=== Grunt test tasks (TO BE REWORKED Grunt -> Gulp)
+
+==== build:ci
+
+`build:ci` performs a distribution build and runs a full CI test (link:Grunt-Tasks#builddist[build:dist], karma:ci)
+
+
+==== test
+
+`test` run jslint on the code and runs a single run of unit tests (jslint, karma:ci)
+
+==== test:tdd
+
+`test:tdd` runs karma JUnit tests and keeps the testserver up (karma:unit)
+
+==== test:tdd:debug
+
+`test:tdd:debug` runs karma JUnit tests in debug mode (Chrome browser) and keeps the testserver up, (karma:unit_chrome)
+
+==== Subtask description
+
+* link:Grunt-Tasks#builddist[build:dist]
+* jslint - run jslint checks on the code
+* karma:ci - runs a single run of unit tests defined in karma.conf.js
+* karma:unit - runs karma.conf.js tests and keeps the testserver up
+* karma:unit_chrome - runs karma.conf.js tests a Chrome browser window and keeps the testserver up
+** autoWatch options (karma.conf.js) defines if source files are to be watched for changes.
