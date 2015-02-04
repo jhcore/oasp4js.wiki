@@ -1,0 +1,1 @@
+For details on the server part's architecture, please refer to the https://github.com/oasp/oasp4j/wiki/architecture[+oasp4j+ wiki]
