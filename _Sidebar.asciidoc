@@ -14,6 +14,8 @@
 ** link:Application-Structure[Structure]
 ** link:Gulp-Tasks[Gulp Tasks]
 *** link:Gulp-Task-Serve[Serve]
+*** link:Gulp-Task-Build[build:develop, build:dist]
+*** link:Gulp-Task-Test[test:tdd, test:tdd:debug]
 * link:JavaScript-Coding-Conventions[*JavaScript Coding Conventions*]
 * link:oasp4js-ng-modules[*OASP4JS ng-modules*]
 ** link:oasp-security[oasp-security]
