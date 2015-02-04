@@ -1,0 +1,48 @@
+=== Grunt build tasks (TO BE REWORKED Grunt -> Gulp)
+
+==== build:develop
+
+`build:develop` performs a development build: cleans targets, moves & converts project resources (js, html, less/css) and injects bower components.
+
+Works in .tmp/ directory.
+
+==== build:dist
+
+`build:dist` performs a distribution build: in addition to development tasks it also:
+
+* annotates angular injections, 
+* optimizes scripts and stylesheets,
+* compresses css
+* works in app/ directory.
+
+==== build:develop vs build:dist
+
+[width="15%",options="header",cols="e,>,>"]
+|=======
+|step type     |build:develop  |build:dist
+|clean         |clean:develop  |clean:dist
+|copy/convert  |sprite         |sprite 
+|copy/convert  |less:develop   |less:dist
+|angular       |html2js        |html2js 
+|bower         |wiredep        |wiredep 
+|optimization  |               |useminPrepare 
+|optimization  |               |concat 
+|angular       |               |ngAnnotate 
+|copy/convert  |copy:develop   |copy:dist
+|minification  |               |uglify
+|optimization  |               |usemin
+|=======
+
+==== Subtask description
+
+* clean:develop/dist - performs a clean
+* sprite - create css sprites
+* less:develop/dist - copies the css
+* html2js 
+* wiredep - injects bower components
+* copy:develop/dist - copies resources (like html/, i18n/, img/)
+* useminPrepare - prepares stylesheet and script references for optimization
+* usemin - optimizes stylesheets and scripts
+* concat - concatenates resource files
+* ngAnnotate - annotates angular injections (see https://www.npmjs.org/package/grunt-ng-annotate[grunt-ng-annotate])
+* uglify - minifies files
