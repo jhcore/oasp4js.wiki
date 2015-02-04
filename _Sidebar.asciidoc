@@ -13,6 +13,7 @@
 * *Application Template*
 ** link:Application-Structure[Structure]
 ** link:Gulp-Tasks[Gulp Tasks]
+*** link:Gulp-Task-Serve[Serve]
 * link:JavaScript-Coding-Conventions[*JavaScript Coding Conventions*]
 * link:oasp4js-ng-modules[*OASP4JS ng-modules*]
 ** link:oasp-security[oasp-security]
