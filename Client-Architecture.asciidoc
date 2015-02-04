@@ -1,7 +1,6 @@
 The architecture of a client application is shown below:
 (click to enlarge image)
 [[img-t-architecture]]
-.Client: sample application & template
 image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg"]
 
 For details on the server part's architecture, please refer to the https://github.com/oasp/oasp4j/wiki/architecture[+oasp4j+ wiki].
