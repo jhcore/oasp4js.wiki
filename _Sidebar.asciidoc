@@ -9,5 +9,6 @@
 
 * link:JavaScript-Coding-Conventions[*JavaScript Coding Conventions*]
 
-* link:oasp4js-ng-modules[OASP4JS ng-modules]
+* link:oasp4js-ng-modules[*OASP4JS ng-modules*]
+* link:oasp-security[*oasp-security*]
 
