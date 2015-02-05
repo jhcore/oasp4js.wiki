@@ -27,4 +27,4 @@ Install the http://gulpjs.com/[Gulp] using the npm:
 ----
 npm install -g gulp 
 ----
-http://gulpjs.com/[Grunt] is a build system.
+http://gulpjs.com/[Gulp] is a streaming build system.
