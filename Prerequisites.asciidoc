@@ -13,18 +13,28 @@ Most of tools used in oasp4js need the Node.js platform and its package manager 
 
 ==== Bower
 
-Install the http://bower.io/[Bower] using the npm:
+http://bower.io/[Bower] is a front-end package manager. Install the Bower globally using the npm. Type the following command in the command line tool:
 
 ----
 npm install -g bower
 ----
-http://bower.io/[Bower] is a front-end package manager. 
+
+In order to check if Bower was correctly installed you can check its version by typing:
+
+----
+bower --version
+----
 
 ==== Gulp
 
-Install the http://gulpjs.com/[Gulp] using the npm:
+http://gulpjs.com/[Gulp] is a streaming build system. Install the Gulp globally using the npm. Type the following command in the command line tool:
 
 ----
 npm install -g gulp 
 ----
-http://gulpjs.com/[Gulp] is a streaming build system.
+
+In order to check if Gulp was correctly installed you can check its version by typing:
+
+----
+gulp --version
+----
