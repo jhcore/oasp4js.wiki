@@ -4,6 +4,7 @@
 * link:Client-Architecture[*Client Architecture*]
 * *Application Template*
 ** link:Application-Structure[Structure]
+** link:Adding-Business-Module[Adding Business Module]
 ** link:Gulp-Tasks[Gulp Tasks]
 *** link:Gulp-Task-Serve[Serve]
 *** link:Gulp-Task-Build[Build]
