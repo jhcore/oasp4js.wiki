@@ -31,13 +31,13 @@ contains code responsible for bootstraping application. This file should contain
 contains main frame for application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for build system:
 [frame="topbot",options="header,footer"]
 |======================
-|Item  |Meaning |Grunt Plugin
+|Item  |Meaning
 
 |+<!-- process:styles -->+
 
 +<!-- /process -->+  | 
 Responsible for automatic css inclusion. 
-This tag will be simply replaced by list of stylesheets. | https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml]
+This tag will be simply replaced by list of stylesheets.
 
 |+<!-- process:scripts -->+
 
@@ -48,18 +48,18 @@ Responsible for automatic scripts inclusion. Will be replaced for example by:
 
 +<script src="main/js/main.module.js"></script>+
 
-+<script src="main/js/app.controller.js"></script>+ | https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml]
++<script src="main/js/app.controller.js"></script>+
 
 |+<!-- bower:js -->+ 
 
 +<!-- endbower -->+  | 
 Responsible for automatic libraries inclusion.
-This tag will be simply by libraries defined in +bower.json+ file. | https://www.npmjs.org/package/grunt-wiredep[grunt-wiredep]
+This tag will be simply replaced by libraries defined in +bower.json+ file.
 
 |+<!-- build:js js/app.js -->+
 
 +<!-- endbuild -->+  | 
-Files placed within this tag will be merged and optimized into one file called +js/app.js+ during +build:dist+(build for production) | https://www.npmjs.org/package/grunt-usemin[grunt-usemin]
+Files placed within this tag will be merged and optimized into one file called +js/app.js+ during +build:dist+(build for production).
 
 
 |+<!-- build:remove -->+
@@ -67,7 +67,7 @@ Files placed within this tag will be merged and optimized into one file called +
 +<script src="//localhost:35729/livereload.js"></script>+
 
 +<!-- endbuild -->+ | 
-Live reload feature - will be removed in production build. | https://www.npmjs.org/package/grunt-usemin[grunt-usemin]
+Live reload feature - will be removed in production build.
 
 |======================
 === Business module layout
