@@ -1,5 +1,5 @@
 === OASP4JS
-* link:Home[*Home*]
+link:Home[*Home*]
 * link:Prerequisites[*Prerequisites*]
 * link:Client-Architecture[*Client Architecture*]
 * *Application Template*
