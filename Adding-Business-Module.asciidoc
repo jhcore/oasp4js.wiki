@@ -34,7 +34,11 @@ In the next step the business-module-example substructure should be created: dir
 
 
 ==== +js+ Files
-Business module should contain at least one, mandatory file called +<module>/js/<module>.module.js+ with angular module definition for this business module. The example of the business-module-example.module.js file's content is listed below:
+Business module should contain at least one, mandatory file named according to the convention: 
+
++<module>/js/<module>.module.js+ 
+
+with angular module definition for this business module. The example of the business-module-example.module.js file's content is listed below:
 
 ----
 angular.module('app.business-module-example', ['ngRoute', 'app.main', 'app.businessModuleExample.templates'], function ($routeProvider, oaspTranslationProvider) {
