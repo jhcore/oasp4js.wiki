@@ -76,7 +76,14 @@ angular.module('app', ['ui.select', 'ngRoute', 'app.main', 'app.business-module'
 
 ==== +html+ Files
 
-TODO
+The html files should be placed under the html directory. When the html template is placed directly under the html directory, then it is retrieved from server every time when request for the template is sent. If the template should be cached on the client side, then it should be placed in the cached directory placed directly under the html directory. The implemented mechanism will automatically put the template in the +$templateCache+ service. Cached templates can be obtained without additional request to the server.
+
+Build process allows to include templates into other templates. In order to include dialog2.html into dialog1.html the following line should be added to the dialog2.html:
+
+[source,html]
+----
+<!-- process:include business-module/html/dialog2.html --><!-- /process -->
+---- 
 
 ==== +css+ Stylesheets
 
