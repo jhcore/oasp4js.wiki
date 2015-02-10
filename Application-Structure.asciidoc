@@ -6,8 +6,8 @@ toc::[]
 ----
     └── app                        
         ├── bower_components       
-        ├── component-1            
-        ├── component-2  
+        ├── business-module-1            
+        ├── business-module-2  
         ├── main
         ├── app.module.js
         ├── app.module.spec.js
@@ -16,15 +16,15 @@ toc::[]
 
 === app Directory structure
 
-Main application directory contains three types items: bower_components, any number of business modules and main application scripts.
+Main application directory contains three types of items: bower_components, any number of business modules and main application scripts.
  
 ==== +bower_components+ Bower components
 
-contains automatically installed libraries by bower. This directory should not be checked in into repository.
+contains automatically installed libraries by bower. This directory should not be checked into repository (it is ignored in the .gitignore file).
 
 ==== +app.module.js+ main application module
 
-contains code responsible for bootstraping application. This file should contains at least main module declaration. Generally, all global configuration should be placed in this file.
+contains code responsible for bootstraping application. This file should contain at least main module declaration. Generally, whole global configuration should be placed in this file.
 
 ==== +index.html+ main html file
 
