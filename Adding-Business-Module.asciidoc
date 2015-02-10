@@ -74,54 +74,18 @@ It is very important to add a dependency to the created angular module in the ma
 angular.module('app', ['ui.select', 'ngRoute', 'app.main', 'app.business-module' /*other modules*/]);
 ----
 
+==== +html+ Files
+
+TODO
 
 ==== +css+ Stylesheets
 
-To add custom stylesheets for business module, simply create file +<module>/css/<module>.less+. This file will be automatically compiled into css and attached to common css file served to client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in main module. To make the less code easily readable and understandable for other, its recommended to spread large less files into smaller parts and use include mechanism to connect them to +<module>/css/<module>.less+ file. +main.less+ file could look like this:
-[source]
-----
-@import "bower_components/bootstrap/less/bootstrap";
-@import "main/css/components/variables";
-@import "main/css/components/mixins";       
-----
-
-==== +html+ Files
-
-Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
-Example:
-
-[source]
-----
-└── main                              angular.module('app.main.templates', [])
-    └── html                              .run(['$templateCache', function ($templateCache) {
-        ├── cached                            
-        │   ├── page-not-found.html    =>     $templateCache.put("main/html/page-not-found.html", "<html></html>");
-        │   └── welcome.html           =>     $templateCache.put("main/html/welcome.html", "<html></html>");
-        └── dialog2.html                   };
-----
-Other files are simply copied to output. Build system uses https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml] which allows to use inclusions within html files. For this purpose the following tag can be used:
-[source]
-----
-<html>
-<body>
-<!-- process:include main/html/another-file.html --><!-- /process -->
-</body>
-</html>
-----
+TODO
 
 ==== +img+ Files
 
-Image files placed under +img+ directory are simply copied to output. This directory should only contains large images which are used in compination with +<img>+ tag in html. Small icons, assets and other graphical parts of layout should be placed in +<module>/img/sprite+ directory. Build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file and corresponding stylesheet will be generated. Please see documentation of plugin https://www.npmjs.org/package/grunt-spritesmith[grunt-spritesmith]. Every file will be placed in aggregated file called +<module>/img/<module>-icons.png+. "Sprite" images can be only png files.
+TODO
 
-[source]
-----
-└── main                             
-    └── img                              
-        └── sprite                           
-            └──icon-de-24.png    =>   .icon-de-24 {
-                                        background-image: url(../img/main-icons.png);
-                                        background-position: 0px 0px;
-                                        width: 24px;
-                                        height: 24px;
-                                      }   
-----
+==== +i18n+ Files
+
+TODO
