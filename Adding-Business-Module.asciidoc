@@ -26,7 +26,7 @@ The second step is to add the module name into modules array in the config.json 
 "modules": [
       "main",
        // some other modules
-      "business-module-example"
+      "business-module"
      ]
 ----
 
