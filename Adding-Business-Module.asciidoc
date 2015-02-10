@@ -22,6 +22,8 @@
 
 The first step of creating a new business module is creating a module directory under the app directory. In the described example the business module is named "business-module".
 The second step is to add the module name into modules array in the config.json file (it is expected that the future release will contain automated solution for extending modules array so it won't be necessary to extend it manually):
+
+[source,javascript]
 ----
 "modules": [
       "main",
@@ -40,8 +42,9 @@ Business module should contain at least one, mandatory file named according to t
 
 with angular module definition. The example of the business-module.module.js file's content is listed below:
 
+[source,javascript]
 ----
-angular.module('app.business-module', ['ngRoute', 'app.main', 'app.businessModule.templates'], function ($routeProvider, oaspTranslationProvider) {
+angular.module('app.business-module', ['app.main', 'app.businessModule.templates'], function ($routeProvider, oaspTranslationProvider) {
     'use strict';
     oaspTranslationProvider.enableTranslationForModule('business-module');
     $routeProvider.when('/business-module/dialog2', {
@@ -51,6 +54,19 @@ angular.module('app.business-module', ['ngRoute', 'app.main', 'app.businessModul
     });
 });
 ---- 
+
+The first line contains:
+
+. module definition - the name convention is +app.<module-name>+
+
+. dependencies - dependency to the +app.main+ module and to the +app.businessModule.templates+. The +app.businessModule.templates+ is created automatically according to the name convention: +app.<moduleName>.templates+. The dependency to this module is necessary if we want to use cached html templates - for details please see html section.
+
+. injections of the +$routeProvider+ and +oaspTranslationProvider+ services. The services are used below to:
+
+.. load appropriate dialog when the specified path is given
+
+.. enable internationalization - for details please see i18n section
+
 
 ==== +css+ Stylesheets
 
