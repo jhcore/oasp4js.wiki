@@ -71,7 +71,7 @@ It is very important to add a dependency to the created angular module in the ma
 
 [source,javascript]
 ----
-angular.module('app', ['ui.select', 'ngRoute', 'app.main', app.business-module' /*other modules*/])
+angular.module('app', ['ui.select', 'ngRoute', 'app.main', 'app.business-module' /*other modules*/]);
 ----
 
 
