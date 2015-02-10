@@ -1,3 +1,3 @@
 = OASP4JS
 
-+oasp4js+ supports you when developing AngularJS applications. You can take advantage of an https://github.com/oasp/oasp4js-app-template/[application template] and https://github.com/oasp/oasp4js-bower/[ng-modules]. How it all works together, you can see when you install a https://github.com/oasp/oasp4js/[sample application].
++oasp4js+ supports you when developing AngularJS applications. You can take advantage of an https://github.com/oasp/oasp4js-app-template/[application template] and https://github.com/oasp/oasp4js-bower/[ng-modules]. Install a https://github.com/oasp/oasp4js/[sample application] and see how it all works together.
