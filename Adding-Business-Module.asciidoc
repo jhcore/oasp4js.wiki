@@ -1,0 +1,100 @@
+=== Business module layout
+[source]
+----
+    └── business-module-example
+        ├── css
+        │   └── additional-sheet.less               
+        │   └── business-module-example.less  
+        ├── html
+        │   ├── cached
+        │   │   └── dialog1.html             
+        │   └── dialog2.html  
+        ├── img
+        │   ├── sprite
+        │   │   └── icon1.png             
+        │   ├── img.jpg   
+        │   └── img2.png  
+        ├── js
+        │   └──business-module-example.module.js 
+        └── i18n
+            └─locale-de.json        
+----
+
+The first step of creating a new business module is creating a module directory under the app directory. In the described example the business module is named "business-module-example".
+The second step is to add the module name into modules array in the config.json file (it is expected that the future release will contain automated solution for extending modules array):
+----
+"modules": [
+      "main",
+       // some other modules
+      "business-module-example"
+     ]
+----
+
+In the next step the business-module-example substructure should be created: directories for java script, html, less, images and internationalization files. 
+
+
+==== +js+ Files
+Business module should contain at least one, mandatory file called +<module>/js/<module>.module.js+ with angular module definition for this business module. The example of the business-module-example.module.js file's content is listed below:
+
+----
+angular.module('app.business-module-example', ['ngRoute', 'app.main', 'app.businessModuleExample.templates'], function ($routeProvider, oaspTranslationProvider) {
+    'use strict';
+    oaspTranslationProvider.enableTranslationForModule('business-module-example');
+    $routeProvider.when('/business-module-example/dialog2', {
+        templateUrl: 'business-module-example/html/dialog2.html'
+    }).when('/business-module-example/dialog1', {
+        templateUrl: 'business-module-example/html/dialog1.html'
+    });
+});
+---- 
+
+==== +css+ Stylesheets
+
+To add custom stylesheets for business module, simply create file +<module>/css/<module>.less+. This file will be automatically compiled into css and attached to common css file served to client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in main module. To make the less code easily readable and understandable for other, its recommended to spread large less files into smaller parts and use include mechanism to connect them to +<module>/css/<module>.less+ file. +main.less+ file could look like this:
+[source]
+----
+@import "bower_components/bootstrap/less/bootstrap";
+@import "main/css/components/variables";
+@import "main/css/components/mixins";       
+----
+
+==== +html+ Files
+
+Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
+Example:
+
+[source]
+----
+└── main                              angular.module('app.main.templates', [])
+    └── html                              .run(['$templateCache', function ($templateCache) {
+        ├── cached                            
+        │   ├── page-not-found.html    =>     $templateCache.put("main/html/page-not-found.html", "<html></html>");
+        │   └── welcome.html           =>     $templateCache.put("main/html/welcome.html", "<html></html>");
+        └── dialog2.html                   };
+----
+Other files are simply copied to output. Build system uses https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml] which allows to use inclusions within html files. For this purpose the following tag can be used:
+[source]
+----
+<html>
+<body>
+<!-- process:include main/html/another-file.html --><!-- /process -->
+</body>
+</html>
+----
+
+==== +img+ Files
+
+Image files placed under +img+ directory are simply copied to output. This directory should only contains large images which are used in compination with +<img>+ tag in html. Small icons, assets and other graphical parts of layout should be placed in +<module>/img/sprite+ directory. Build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file and corresponding stylesheet will be generated. Please see documentation of plugin https://www.npmjs.org/package/grunt-spritesmith[grunt-spritesmith]. Every file will be placed in aggregated file called +<module>/img/<module>-icons.png+. "Sprite" images can be only png files.
+
+[source]
+----
+└── main                             
+    └── img                              
+        └── sprite                           
+            └──icon-de-24.png    =>   .icon-de-24 {
+                                        background-image: url(../img/main-icons.png);
+                                        background-position: 0px 0px;
+                                        width: 24px;
+                                        height: 24px;
+                                      }   
+----
