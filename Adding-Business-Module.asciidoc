@@ -1,7 +1,7 @@
 === Business module layout
 [source]
 ----
-    └── business-module-example
+    └── business-module
         ├── css
         │   └── additional-sheet.less               
         │   └── business-module-example.less  
@@ -15,13 +15,13 @@
         │   ├── img.jpg   
         │   └── img2.png  
         ├── js
-        │   └──business-module-example.module.js 
+        │   └──business-module.module.js 
         └── i18n
             └─locale-de.json        
 ----
 
-The first step of creating a new business module is creating a module directory under the app directory. In the described example the business module is named "business-module-example".
-The second step is to add the module name into modules array in the config.json file (it is expected that the future release will contain automated solution for extending modules array):
+The first step of creating a new business module is creating a module directory under the app directory. In the described example the business module is named "business-module".
+The second step is to add the module name into modules array in the config.json file (it is expected that the future release will contain automated solution for extending modules array so it won't be necessary to extend it manually):
 ----
 "modules": [
       "main",
@@ -30,7 +30,7 @@ The second step is to add the module name into modules array in the config.json 
      ]
 ----
 
-In the next step the business-module-example substructure should be created: directories for java script, html, less, images and internationalization files. 
+In the next step the business-modulesubstructure should be created: directories for java script, html, less, images and internationalization files. 
 
 
 ==== +js+ Files
@@ -38,16 +38,16 @@ Business module should contain at least one, mandatory file named according to t
 
 +<module>/js/<module>.module.js+ 
 
-with angular module definition for this business module. The example of the business-module-example.module.js file's content is listed below:
+with angular module definition. The example of the business-module.module.js file's content is listed below:
 
 ----
-angular.module('app.business-module-example', ['ngRoute', 'app.main', 'app.businessModuleExample.templates'], function ($routeProvider, oaspTranslationProvider) {
+angular.module('app.business-module', ['ngRoute', 'app.main', 'app.businessModule.templates'], function ($routeProvider, oaspTranslationProvider) {
     'use strict';
-    oaspTranslationProvider.enableTranslationForModule('business-module-example');
-    $routeProvider.when('/business-module-example/dialog2', {
-        templateUrl: 'business-module-example/html/dialog2.html'
-    }).when('/business-module-example/dialog1', {
-        templateUrl: 'business-module-example/html/dialog1.html'
+    oaspTranslationProvider.enableTranslationForModule('business-module');
+    $routeProvider.when('/business-module/dialog2', {
+        templateUrl: 'business-module/html/dialog2.html'
+    }).when('/business-module/dialog1', {
+        templateUrl: 'business-module/html/dialog1.html'
     });
 });
 ---- 
