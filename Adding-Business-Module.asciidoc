@@ -18,7 +18,8 @@ The example structure of the business module with the js / html / img / css / i1
         │   ├── img.jpg   
         │   └── img2.png  
         ├── js
-        │   └──business-module.module.js 
+        │   └──business-module.module.js
+        │   └──business-module.module.spec.js  
         └── i18n
             └─locale-en.json        
 ----
@@ -79,7 +80,15 @@ angular.module('app', ['ui.select', 'ngRoute', 'app.main', 'app.business-module'
 
 ==== +js+ tests files
 
-TODO description for adding tests and running them with gulp test / gulp test:tdd
+It is recommended to develop modules with the best coding practices and to keep high test coverage of the javascript code. For each js file that needs tests the corresponding file with the "spec" suffix should be created. The test file naming convention is:
+
++<file-name>.<angular-item>.spec.js+
+
+For example, the test file for the +business-module.module.js+ file should be named +business.module.spec.js+.
+
+Please check the https://github.com/oasp/oasp4js/wiki/Gulp-Task-Test[gulp test tasks description] to see how to run js tests.
+
++oasp4js+ uses http://jasmine.github.io/[Jasmine] for js tests.
 
 ==== +html+ Files
 
