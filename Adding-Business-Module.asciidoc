@@ -4,7 +4,7 @@
     └── business-module
         ├── css
         │   └── additional-sheet.less               
-        │   └── business-module-example.less  
+        │   └── business-module.less  
         ├── html
         │   ├── cached
         │   │   └── dialog1.html             
@@ -74,6 +74,10 @@ It is very important to add a dependency to the created angular module in the ma
 angular.module('app', ['ui.select', 'ngRoute', 'app.main', 'app.business-module' /*other modules*/]);
 ----
 
+==== +js+ tests files
+
+TODO description for adding tests and running them with gulp test / gulp test:tdd
+
 ==== +html+ Files
 
 The html files should be placed under the html directory. When the html template is placed directly under the html directory, then it is retrieved from server every time when request for the template is sent. If the template should be cached on the client side, then it should be placed in the cached directory placed directly under the html directory. The implemented mechanism will automatically put the template in the +$templateCache+ service. Cached templates can be obtained without additional request to the server.
@@ -87,7 +91,17 @@ Build process allows to include templates into other templates. In order to incl
 
 ==== +css+ Stylesheets
 
-TODO
+To add custom stylesheets for business module, simply create file named according to the convention:
+
++<module>/css/<module>.less+. 
+
+In our example the file is named business-module.less and it is placed under the css directory. This file will be automatically compiled into css and attached to common css file served to client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in the main module. To make the less code easily readable and understandable for other, it is recommended to spread large less files into smaller parts and use include mechanism to connect them to the +<module>/css/<module>.less+ file.
+In the example above, the additional-sheet.less is imported in the business-module.less file with the following instruction:
+
+[source,css]
+----
+@import "business-module/css/additional-sheet.less";
+----
 
 ==== +img+ Files
 
