@@ -157,7 +157,6 @@ According to Angular Styleguide every angular item should be placed in a separat
 |Module         |main.module.js
 |Controller     |sample.controller.js
 |Service        |sample.service.js
-|Factory        |sample.factory.js
 |Directive      |sample.directive.js
 |======================
 
