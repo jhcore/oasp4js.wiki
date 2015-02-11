@@ -17,7 +17,7 @@
         ├── js
         │   └──business-module.module.js 
         └── i18n
-            └─locale-de.json        
+            └─locale-en.json        
 ----
 
 The first step of creating a new business module is creating a module directory under the app directory. In the described example the business module is named "business-module".
@@ -116,4 +116,27 @@ The second solution should be used for small icons, assets and other graphical p
 
 ==== +i18n+ Files
 
-TODO
++oasp4js+ has a built-in support for internationalization. In order to provide i18n for the business module, the js +oaspTranslationProvider+ should be injected in the business module main js file and the +oaspTranslationProvider.enableTranslationForModule('module-name');+ method should be called.
+
+The second step is to add translation files which should be placed under i18n directory. The naming convention for the translation files is: 
+
++locale-<country-code>.json+
+
+Our example business module has one i18n file: locale-en.json. Its content is following:
+
+[source,javascript]
+----
+{
+    "BUSINESS_MODULE": {
+        "SOME_TRANSLATION_KEY_1": "English text 1",
+        "SOME_TRANSLATION_KEY_1": "English text 2"
+    }
+}
+----
+
+In order to use internationalized label in the html file the +translate+ directive should be used and the key for translated text should be given in the html tag. For example when there is a need to put internationalized paragraph in the dialog, the following html code should be used:
+
+[source,html]
+----
+<p translate="">BUISNESS_MODULE.SOME_TRANSLATION_KEY_1</p>
+----
