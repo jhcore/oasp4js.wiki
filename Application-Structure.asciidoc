@@ -70,42 +70,42 @@ Files placed within this tag will be merged and optimized into one file called +
 Live reload feature - will be removed in production build.
 
 |======================
-=== Business module layout
+=== Main (core) module layout
 [source]
 ----
     └── main                        
         ├── css
-        │   ├── components
-        │   │   ├── mixins.less
-        │   │   └── variables.less               
+        │   ├── mixins.less
+        │   └── variables.less               
         │   └── main.less  
         ├── html
-        │   ├── cached
-        │   │   └── dialog1.html             
-        │   └── dialog2.html  
+        │   ├── cached        
+        │   └── layout  
         ├── img
         │   ├── sprite
-        │   │   └── icon1.png             
-        │   ├── img.jpg   
-        │   └── img2.png  
         ├── js
         │   └──main.module.js 
         └── i18n
-            └─locale-de.json        
+            └─locale-de.json
+            └─locale-en.json           
 ----
 ==== +css+ Stylesheets
 
-To add custom stylesheets for business module, simply create file +<module>/css/<module>.less+. This file will be automatically compiled into css and attached to common css file served to client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in main module. To make the less code easily readable and understandable for other, its recommended to spread large less files into smaller parts and use include mechanism to connect them to +<module>/css/<module>.less+ file. +main.less+ file could look like this:
-[source]
+The main css stylesheet is named +main.less+. It contains imports of other important stylesheets:
+[source,css]
 ----
 @import "bower_components/bootstrap/less/bootstrap";
-@import "main/css/components/variables";
-@import "main/css/components/mixins";       
+@import "main/css/variables";
+@import "main/css/mixins";  
 ----
+
+In general, the variables.less and mixins.less files contain generic variables and mixins which can be later reused in other modules. While developing your own business module do not hesitate to put generic and common variables / mixins in these files.
+
+For further information about stylesheets for business modules, please see https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#css-stylesheets[this description].
 
 ==== +html+ Files
 
-Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
+The main module and every business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
 Example:
 
 [source]
@@ -117,15 +117,7 @@ Example:
         │   └── welcome.html           =>     $templateCache.put("main/html/welcome.html", "<html></html>");
         └── dialog2.html                   };
 ----
-Other files are simply copied to output. Build system uses https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml] which allows to use inclusions within html files. For this purpose the following tag can be used:
-[source]
-----
-<html>
-<body>
-<!-- process:include main/html/another-file.html --><!-- /process -->
-</body>
-</html>
-----
+Other files are simply copied to an output.
 
 ==== +img+ Files
 
