@@ -65,7 +65,7 @@ The first line contains:
 
 .. load appropriate dialog when the specified path is given
 
-.. enable internationalization - for details please see i18n section
+.. enable internationalization - for details please see https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#i18n-files[i18n section]
 
 It is very important to add a dependency to the created angular module in the main app module definition, in the file app.module.js. At the end it (its first line) should look like this:
 
