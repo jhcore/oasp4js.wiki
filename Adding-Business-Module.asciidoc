@@ -144,4 +144,4 @@ In order to use internationalized label in the html file the +translate+ directi
 <p translate="">BUISNESS_MODULE.SOME_TRANSLATION_KEY_1</p>
 ----
 
-The list of the supported languages are defined in the +main.module.js+ file (please look for the + oaspTranslationProvider.setSupportedLanguages+ method call).
+The list of the supported languages are defined in the +main.module.js+ file (please look for the +oaspTranslationProvider.setSupportedLanguages+ method call).
