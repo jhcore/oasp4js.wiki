@@ -105,7 +105,7 @@ In the example above, the additional-sheet.less is imported in the business-modu
 
 ==== +img+ Files
 
-Image files can be provided in the two ways:
+Image files for the business module can be provided in the two ways:
 
 . by placing them directly under the img directory
 . by placing them under the img/sprite directory (TODO: mention about restrictions: dimensions + file format)
