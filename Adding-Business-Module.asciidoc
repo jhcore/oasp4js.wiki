@@ -112,11 +112,7 @@ Image files for the business module can be provided in the two ways:
 
 The first solution should be used only for the large files which will be later included in the html code with the +<img>+ tag.
 
-The second solution should be used for small icons, assets and other graphical parts of layout. The build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file and corresponding stylesheet will be generated. Every file will be placed in aggregated png file named according to the convention:
-
-+<module>/img/<module>-icons.png+.
-
-The generated css classes will be put in the sprite.css file.
+The second solution should be used for small icons, assets and other graphical parts of layout. The build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file (sprite.png) and corresponding stylesheet (sprite.css) will be generated. It is important to note that both sprite.png and sprite.css files are common for all modules, including main module.
 
 ==== +i18n+ Files
 
