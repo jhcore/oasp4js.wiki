@@ -89,7 +89,7 @@ Live reload feature - will be removed in production build.
             └─locale-de.json
             └─locale-en.json           
 ----
-==== +css+ Stylesheets
+==== +css+ directory
 
 The main css stylesheet is named +main.less+. It contains imports of other important stylesheets:
 [source,css]
@@ -103,7 +103,7 @@ In general, the variables.less and mixins.less files contain generic variables a
 
 For further information about stylesheets for business modules, please see https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#css-stylesheets[this description].
 
-==== +html+ Files
+==== +html+ directory
 
 The main module and every business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
 Example:
@@ -119,7 +119,7 @@ Example:
 ----
 Other, not cached files are simply copied to an output.
 
-==== +img+ Files
+==== +img+ directory
 
 Image files placed under +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tag in html. Small icons, assets and other graphical parts of layout should are placed in +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
 
@@ -138,7 +138,7 @@ Image files placed under +img+ directory are simply copied to an output. This di
 
 For further information regarding providing images for your own business module please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#img-files[this description].
 
-==== +js+ Files
+==== +js+ directory
 
 Build system automatically merges and performs optimization of JS files, thus any number of files can be used within development to make code easy to read. Every module should contain at least one file named according to the convention:
 
@@ -161,7 +161,7 @@ According to Angular Styleguide every angular item should be placed in a separat
 |Directive      |sample.directive.js
 |======================
 
-==== +i18n+ 
+==== +i18n+ directory
 
 The i18n directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#i18n-files[this description].
 
