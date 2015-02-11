@@ -59,7 +59,7 @@ The first line contains:
 
 . module definition - the name convention is +app.<module-name>+
 
-. dependencies - dependency to the +app.main+ module and to the +app.businessModule.templates+. The +app.businessModule.templates+ is created automatically according to the name convention: +app.<moduleName>.templates+. The dependency to this module is necessary if we want to use cached html templates - for details please see html section.
+. dependencies - dependency to the +app.main+ module and to the +app.businessModule.templates+. The +app.businessModule.templates+ is created automatically according to the name convention: +app.<moduleName>.templates+. The dependency to this module is necessary if we want to use cached html templates - for details please see https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#html-files[html section].
 
 . injections of the +$routeProvider+ and +oaspTranslationProvider+ services. The services are used below to:
 
