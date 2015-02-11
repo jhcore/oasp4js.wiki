@@ -1,4 +1,7 @@
 === Business module layout
+
+The example structure of the business module with the js / html / img / css / i18n files is presented below:
+
 [source]
 ----
     └── business-module
