@@ -105,7 +105,18 @@ In the example above, the additional-sheet.less is imported in the business-modu
 
 ==== +img+ Files
 
-TODO
+Image files can be provided in the two ways:
+
+. by placing them directly under the img directory
+. by placing them under the img/sprite directory (TODO: mention about restrictions: dimensions + file format)
+
+The first solution should be used only for the large files which will be later included in the html code with the +<img>+ tag.
+
+The second solution should be used for small icons, assets and other graphical parts of layout. The build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file and corresponding stylesheet will be generated. Every file will be placed in aggregated png file named according to the convention:
+
++<module>/img/<module>-icons.png+.
+
+The generated css classes will be put in the sprite.css file.
 
 ==== +i18n+ Files
 
