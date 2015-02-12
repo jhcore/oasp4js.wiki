@@ -38,6 +38,7 @@ Configure your Tomcat server according to the instructions written https://githu
 
 ==== Starting the app
 When the server is successfully started, switch to the IntelliJ's build-in terminal, navigate to your +oasp4js+ directory and run the following commands:
+
 . +npm install+ - in order to install necessary packages and dependencies
 . +gulp serve+ - in order to build the project (client-side) and run the application on the started Tomcat
 
