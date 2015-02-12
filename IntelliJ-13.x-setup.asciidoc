@@ -1,0 +1,32 @@
+=== Setup OASP4JS Sample application in IntelliJ 13.x
+
+The description explains how to import +oasp+ application into IntelliJ IDE and how to prepare run configurations in order to start the application from the IDE level. 
+
+==== Preparing tools
+It is assumed that you have already installed http://tomcat.apache.org/download-80.cgi[Tomcat], http://maven.apache.org/download.cgi[Maven] and other https://github.com/oasp/oasp4js/wiki/Prerequisites[necessary prerequisites]. If not, please navigate to the referenced pages and follow the instructions. 
+
+==== Cloning repositories
+* Clone the server-side repository from the: +https://github.com/oasp/oasp4j.git+. Please be aware that the server-side of the application is necessary to lunch the +oasp4js+ sample application.
+* Clone the client-side repository from the: +https://github.com/oasp/oasp4js.git+
+
+You can find the detailed description of cloning repositories and preparing directory structure https://github.com/oasp/oasp4js#create-the-oasp_dir-directory-for-the-sample-application[here].
+
+==== Tomcat configuration
+Configure your Tomcat server according to the instructions written https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[here].
+
+==== Importing projects into IntelliJ
+
+
+==== Preparing Maven run configuration
+
+==== Preparing 
+* link:Idea-Prerequisites[Prerequisites] 
+* link:Server-Clone-Repo[Clone repositories (server projects)]
+* link:JS-Sample-Clone-Repo[Clone repositories (client project)]
+* link:Idea-Import-Setup[Import and setup projects]
+* link:Node-Deps[Install node dependencies]
+* link:Tomcat-setup[Setup tomcat]
+* link:Datasource-Setup[Setup datasource]
+* link:JS-Sample-Start[Start and test the js client]
+
+Typical link:Idea-Typical-Problems[setup problems].
