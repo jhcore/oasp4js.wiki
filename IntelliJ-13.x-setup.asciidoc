@@ -21,8 +21,6 @@ You can find the detailed description of cloning repositories and preparing dire
 . Click "Select Run/Debug Configurations" -> "Edit Configurations" -> "Add New Configuration" -> select "Maven" -> enter following configuration:
 .. Working directory: the directory containing +oasp4j+ source code
 .. Command line: clean install
-
-[add image]
 . Run the created configuration and wait till the project is built. The successfully build should create a war +oasp4j-sample-server.war+ file in the +<oasp_dir>\oasp4j\oasp4j-samples\oasp4j-sample-server\target+ directory. This file is necessary to go through the next step which is a Tomcat Server configuration. 
 
 ==== Tomcat configuration
