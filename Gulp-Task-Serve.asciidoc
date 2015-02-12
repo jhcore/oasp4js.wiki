@@ -1,21 +1,18 @@
 ==== serve
 
-`serve` builds and starts the development server with livereload:
-
++serve+ builds and starts the development server with livereload:
 
 ==== serve:dist
 
-`serve:dist` builds and starts the production server:
++serve:dist+ builds and starts the production server:
 
-Detailed description
+==== Detailed description
 
+serve vs serve:dist
 
-==== serve vs serve.dist
-
-[width="15%",options="header",cols="e,>,>"]
 |=======
 |step type     |serve          |serve:dist
-|build         |link:Grunt-Build#builddevelop[build:develop]  |link:Grunt-Build#builddist[build:dist]
+|build         |build:develop  |build:dist
 |connection    |configureProxies:server  |configureProxies:server
 |connection    |connect:develop|connect:dist
 |livereload    |watch          |-
@@ -23,10 +20,8 @@ Detailed description
 
 ==== Subtask description
 
-* link:Grunt-Build#builddevelop[build:develop] - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
-* link:Grunt-Build#builddist[build:dist] - builds the deployment version (in the app directory, with HTTP caching on)
+* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
+* build:dist - builds the deployment version (in the app directory, with HTTP caching on)
 * configureProxies:server - configures the http proxy
-** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
-** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
 * connect:develop/dist 
 * watch - turns resource livereload on (html and css)

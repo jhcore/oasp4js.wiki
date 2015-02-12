@@ -1,45 +1,21 @@
 == First Run
 
-1. Checkout code as it is written here
-Checkout process is described here:
+. Make sure that you have all https://github.com/oasp/oasp4js/wiki/Prerequisites[prerequisites] installed. Also, for the server side you will need http://tomcat.apache.org/download-80.cgi[Tomcat] and http://maven.apache.org/download.cgi[Maven].
 
-* link:Server-Clone-Repo[server projects]
-* link:JS-Sample-Clone-Repo[client sample project]
+. Clone server side repository and client side repository. The process, including the directory structure, is described https://github.com/oasp/oasp4js#create-the-oasp_dir-directory-for-the-sample-application[here].
 
-2. Generate war with java backend
+. Generate war with java backend - use +mvn clean install+ command in the +oasp4j+ repository. For details check this https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[description].
 
-* link:Server-Install[install server project]
+. Setup Tomcat - follow https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[this description] in order to correctly setup Tomcat Server.
 
-3. Setup tomcat
-+
-* link:Tomcat-Setup[Setup tomcat]
-+
-(For the first run *Security setup* and *Set port number* are important)
-
-4. Deploy application on tomcat
-+
-* link:Server-Deploy-Start[Deploy and start server]
-+
-
-5. Setup JS apllication
-+
-Steps to setup js application are described link:Node-Deps[here].
-
-6. Start JS application
-+
-Steps for starting js application are described link:JS-Sample-Start[here].
+. Deploy application on Tomcat Server:
+.. start Tomcat server by executing the +%TOMCAT_HOME%/bin/startup.bat+ where +%TOMCAT_HOME%+ is your Tomcat directory.
+.. Navigate to the +oasp4js+ directory, install the dependencies by running +npm install+ command and run +gulp serve command+. For details check https://github.com/oasp/oasp4js#set-up-the-client-part-of-the-application[this description].
 
 == Next runs
 
-After installation process is completed for everyday development only following steps are required:
+After completed installation process for everyday development only the following steps are required:
 
-. start tomcat
-+
-By running following command form command line
-+
-----
-%TOMCAT_HOME%/bin/startup/startup.bin [.sh]
-----
-. start JS application
-+
-As described link:JS-Sample-Start[here] 
+. start Tomcat Server: +%TOMCAT_HOME%/bin/startup.bat+
+
+. build and run the application: run +gulp serve+ in the +oasp4js+ directory

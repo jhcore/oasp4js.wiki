@@ -1,5 +1,3 @@
-=== Grunt build tasks (TO BE REWORKED Grunt -> Gulp)
-
 ==== build:develop
 
 `build:develop` performs a development build: cleans targets, moves & converts project resources (js, html, less/css) and injects bower components.
@@ -44,5 +42,5 @@ Works in .tmp/ directory.
 * useminPrepare - prepares stylesheet and script references for optimization
 * usemin - optimizes stylesheets and scripts
 * concat - concatenates resource files
-* ngAnnotate - annotates angular injections (see https://www.npmjs.org/package/grunt-ng-annotate[grunt-ng-annotate])
+* ngAnnotate - annotates angular injections
 * uglify - minifies files

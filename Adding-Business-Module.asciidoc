@@ -121,7 +121,7 @@ In this example the additional-sheet.less file is imported in the business-modul
 Image files for the business module can be provided in two ways:
 
 . by placing them directly under the img directory
-. by placing them under the img/sprite directory (TODO: mention about restrictions: dimensions + file format)
+. by placing them under the img/sprite directory (file must be in PNG format)
 
 The first solution should be used only for the large files which will be later included in the html code with the +<img>+ tag.
 

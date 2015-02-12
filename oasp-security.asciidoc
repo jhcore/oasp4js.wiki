@@ -39,7 +39,7 @@ This what application is expected to provide (marked in blue) the following serv
 . +credentialsProvider+ is called by the +oaspSecurityInterceptor+ to give your application user a chance to authenticate. It has just one method, +credentialsProvider.provide()+, which returns a promise. It is resolved once the user provides his or her credentials. The user may also decide to cancel the action in which case the promise is rejected.
  
 == Getting OASP Security working in your application
-You need to install the +oasp4js+ library in order to make use of the +oasp-security+. Please refer to the https://github.com/oasp-ip/oasp4js[home page] of the oasp4js repository for details how to do it.
+You need to install the +oasp4js+ library in order to make use of the +oasp-security+. Please refer to the https://github.com/oasp/oasp4js-bower[home page] of the oasp4js repository for details how to do it.
 
 Add the +oasp-security+ dependecy to your AngularJS application:
 

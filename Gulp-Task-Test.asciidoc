@@ -1,9 +1,6 @@
-=== Grunt test tasks (TO BE REWORKED Grunt -> Gulp)
-
 ==== build:ci
 
 `build:ci` performs a distribution build and runs a full CI test (link:Grunt-Tasks#builddist[build:dist], karma:ci)
-
 
 ==== test
 
@@ -19,7 +16,7 @@
 
 ==== Subtask description
 
-* link:Grunt-Tasks#builddist[build:dist]
+* build:dist
 * jslint - run jslint checks on the code
 * karma:ci - runs a single run of unit tests defined in karma.conf.js
 * karma:unit - runs karma.conf.js tests and keeps the testserver up
