@@ -36,7 +36,7 @@ Configure your Tomcat server according to the instructions written https://githu
 .. set HTTP port to 8081
 . Save the configuration and run it to start the server.
 
-==== Starting the app
+==== Starting the application
 When the server is successfully started, switch to the IntelliJ's build-in terminal, navigate to your +oasp4js+ directory and run the following commands:
 
 . +npm install+ - in order to install necessary packages and dependencies
