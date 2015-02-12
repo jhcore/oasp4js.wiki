@@ -27,7 +27,13 @@ You can find the detailed description of cloning repositories and preparing dire
 Configure your Tomcat server according to the instructions written https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[here].
 
 ==== Add Tomcat run configuration to the IntelliJ
-. Click "Select Run/Debug Configurations" -> "Edit Configurations" -> "Add New Configuration" -> select "Tomcat Server" -> "Local" -> enter following configuration:
+. Click "Select Run/Debug Configurations" -> "Edit Configurations" -> "Add New Configuration" -> select "Tomcat Server" -> "Local" -> switch to the "Deployment".
+. Click "Add" -> select "Artifact"-> select +oasp4j-sample-server:war exploded+ -> click "OK".
+. Type +/oasp4j-sample-server+ in the "Application context" field.
+. Switch back to the "Server tab" and make a following configuration:
+.. "Application Server" - select the path to the Tomcat directory in the "Tomcat Home" field. "Tomcat base directory" will be set automatically. Please be sure that you select the same Tomcat for which you made a configuration described in the previous step. Click "OK". 
+.. deselect option to run browser after startup.
+.. set HTTP port to 8081
 
 ==== Preparing 
 * link:Idea-Prerequisites[Prerequisites] 
