@@ -6,4 +6,4 @@ image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["
 For details on the server part's architecture, please refer to the https://github.com/oasp/oasp4j/wiki/architecture[+oasp4j+ wiki].
 
 [[img-t-architecture]]
-image::img/Architecture-Client-Frameworks.svg?raw=false["technical architecture",width="800" link="img/Architecture-Client-Frameworks.svg"]
+image::img/Architecture-Client-Frameworks.svg?raw=false["technical architecture",width="800" link="img/Architecture-Client-Frameworks.svg?raw=false"]
