@@ -42,16 +42,4 @@ When the server is successfully started, switch to the IntelliJ's build-in termi
 . +npm install+ - in order to install necessary packages and dependencies
 . +gulp serve+ - in order to build the project (client-side) and run the application on the started Tomcat
 
-The default browser should start with the sing-in dialog displayed. You can sign in with credentials: waiter/waiter or cook/cook
-
-==== Preparing 
-* link:Idea-Prerequisites[Prerequisites] 
-* link:Server-Clone-Repo[Clone repositories (server projects)]
-* link:JS-Sample-Clone-Repo[Clone repositories (client project)]
-* link:Idea-Import-Setup[Import and setup projects]
-* link:Node-Deps[Install node dependencies]
-* link:Tomcat-setup[Setup tomcat]
-* link:Datasource-Setup[Setup datasource]
-* link:JS-Sample-Start[Start and test the js client]
-
-Typical link:Idea-Typical-Problems[setup problems].
+The default browser should start with the sing-in dialog displayed. You can sign in with credentials: waiter/waiter or cook/cook.
