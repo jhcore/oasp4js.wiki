@@ -39,7 +39,7 @@ Configure your Tomcat server according to the instructions written https://githu
 ** deselect option to run browser after startup.
 ** set HTTP port to 8081
 
-image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/intellij_tomcat_config.png
+image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/intellij_tomcat_config.png[]
 * Save the configuration and run it to start the server.
 
 ==== Starting the application
