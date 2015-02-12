@@ -1,9 +1,0 @@
-=== Clone repositories
-
-Clone module repositories into workspace: 
-
-Into java/:
-----
-> git clone https://github.com/oasp/oasp4j.git
-> git clone https://github.com/oasp/oasp4j-sample.git
-----
