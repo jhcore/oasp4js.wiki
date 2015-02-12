@@ -27,7 +27,7 @@ You can find the detailed description of cloning repositories and preparing dire
 Configure your Tomcat server according to the instructions written https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[here].
 
 ==== Add Tomcat run configuration to the IntelliJ
-TODO
+. Click "Select Run/Debug Configurations" -> "Edit Configurations" -> "Add New Configuration" -> select "Tomcat Server" -> "Local" -> enter following configuration:
 
 ==== Preparing 
 * link:Idea-Prerequisites[Prerequisites] 
