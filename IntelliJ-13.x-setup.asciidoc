@@ -34,6 +34,14 @@ Configure your Tomcat server according to the instructions written https://githu
 .. "Application Server" - select the path to the Tomcat directory in the "Tomcat Home" field. "Tomcat base directory" will be set automatically. Please be sure that you select the same Tomcat for which you made a configuration described in the previous step. Click "OK". 
 .. deselect option to run browser after startup.
 .. set HTTP port to 8081
+. Save the configuration and run it to start the server.
+
+==== Starting the app
+When the server is successfully started, switch to the IntelliJ's build-in terminal, navigate to your +oasp4js+ directory and run the following commands:
+. +npm install+ - in order to install necessary packages and dependencies
+. +gulp serve+ - in order to build the project (client-side) and run the application on the started Tomcat
+
+The default browser should start with the sing-in dialog displayed. You can sign in with credentials: waiter/waiter or cook/cook
 
 ==== Preparing 
 * link:Idea-Prerequisites[Prerequisites] 
