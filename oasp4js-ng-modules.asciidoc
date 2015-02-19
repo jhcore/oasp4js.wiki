@@ -7,7 +7,7 @@
 * oasp-mocks - enables you to easy test your modules which depend on the other `oasp4js` modules
 
 === OASP4JS ng-modules in action
-Please take a look at the sample application to see how the +oasp4js+ ng-modules work:
+Please take a look at the sample application in order to see how the +oasp4js+ ng-modules work: 
 
-* for repository click https://github.com/oasp/oasp4js[here]
-* for deployed application click http://oasp-ci.cloudapp.net/oasp4j-sample/jsclient/#/main/sign-in[here] (you can use following credentials to sign-in: waiter/waiter or cook/cook)
+* [repository](https://github.com/oasp/oasp4js)
+* [deployed application](http://oasp-ci.cloudapp.net/oasp4j-sample/jsclient/#/main/sign-in) (you can use the following credentials to sign-in: waiter/waiter or cook/cook)
