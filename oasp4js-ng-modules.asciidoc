@@ -9,5 +9,5 @@
 === OASP4JS ng-modules in action
 Please take a look at the sample application in order to see how the +oasp4js+ ng-modules work: 
 
-* [repository](https://github.com/oasp/oasp4js)
-* [deployed application](http://oasp-ci.cloudapp.net/oasp4j-sample/jsclient/#/main/sign-in) (you can use the following credentials to sign-in: waiter/waiter or cook/cook)
+* https://github.com/oasp/oasp4js[repository]
+* http://oasp-ci.cloudapp.net/oasp4j-sample/jsclient/#/main/sign-in[deployed application] (you can use the following credentials to sign-in: waiter/waiter or cook/cook)
