@@ -5,11 +5,11 @@ toc::[]
 
 == How OASP Security works
 
-+OASP Security+ adds a response interceptor to your AngularJS application. The interceptor watches for error responses indicating unauthenticated requests (typically with the HTTP code 401) and gives your application user a chance to authenticate (typically through a pop-up dialog). If the authentication was successful, the original request is resent (including its original payload, e.g. data you filled a form with) and your application user can continue his or her work.
++OASP Security+ adds a response interceptor to your AngularJS application. The interceptor watches for error responses indicating unauthenticated requests (typically with the HTTP code 401) and gives a user of your application a chance to authenticate (typically through a pop-up dialog). If the authentication was successful, the original request is resent (including its original payload, e.g. data you filled a form with) and the user can continue his or her work.
 
 == Confused about how it works?
 
-Let's go through an example. A user logs in to an application, goes to a dialog which allows him or her to search for orders. After finding some orders, he or she opens a modal dialog and edits one of the orders. After making a few changes to the order, the user decided to grab himself or herself a cup of coffee. In the meantime the session on the server expires... When the user comes back, pushes the _Save_ button - now +OASP Security+ comes into play:
+Let's go through an example. A user logs in to an application, goes to a dialog which allows him or her to search for orders. After finding some orders, he or she opens a modal dialog and edits one of the orders. After making a few changes to the order, the user decided to grab himself or herself a cup of coffee. In the meantime the session on the server expires... When the user comes back and pushes the _Save_ button, then the +OASP Security+ comes into play:
 
 image::img/oasp-security-usage.png[]
 
