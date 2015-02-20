@@ -37,7 +37,7 @@ contains main frame for application: style links, script tags, some layout parts
 
 +<!-- /process -->+  | 
 Responsible for automatic css inclusion. 
-This tag will be simply replaced by list of stylesheets.
+This tag will be simply replaced by a list of stylesheets.
 
 |+<!-- process:scripts -->+
 
