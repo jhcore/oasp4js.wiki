@@ -42,7 +42,7 @@ This tag will be simply replaced by a list of stylesheets.
 |+<!-- process:scripts -->+
 
 +<!-- /process -->+ | 
-Responsible for automatic scripts inclusion. Will be replaced for example by:
+Responsible for automatic scripts inclusion. It will be replaced for example by:
 
 +<script src="app.module.js"> </script>+
 
