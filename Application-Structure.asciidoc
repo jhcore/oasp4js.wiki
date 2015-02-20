@@ -64,7 +64,7 @@ Files placed within this tag will be merged and optimized into one file called +
 
 |+<!-- build:remove -->+
 
-+<script src="//localhost:35729/livereload.js"></script>+
++<script src="//localhost:35729/livereload.js"> </script>+
 
 +<!-- endbuild -->+ | 
 Live reload feature - will be removed in production build.
