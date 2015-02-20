@@ -44,11 +44,11 @@ This tag will be simply replaced by a list of stylesheets.
 +<!-- /process -->+ | 
 Responsible for automatic scripts inclusion. Will be replaced for example by:
 
-+<script src="app.module.js"></script>+
++<script src="app.module.js"> </script>+
 
-+<script src="main/js/main.module.js"></script>+
++<script src="main/js/main.module.js"> </script>+
 
-+<script src="main/js/app.controller.js"></script>+
++<script src="main/js/app.controller.js"> </script>+
 
 |+<!-- bower:js -->+ 
 
