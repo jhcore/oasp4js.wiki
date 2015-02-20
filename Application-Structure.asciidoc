@@ -24,7 +24,7 @@ contains automatically installed libraries by bower. This directory should not b
 
 ==== +app.module.js+ main application module
 
-contains code responsible for bootstraping application. This file should contain at least main module declaration. Generally, whole global configuration should be placed in this file.
+contains code responsible for bootstraping the application. This file should contain at least a main module declaration. Generally, whole global configuration should be placed in this file.
 
 ==== +index.html+ main html file
 
