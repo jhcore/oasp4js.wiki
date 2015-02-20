@@ -54,7 +54,7 @@ Responsible for automatic scripts inclusion. It will be replaced for example by:
 
 +<!-- endbower -->+  | 
 Responsible for automatic libraries inclusion.
-This tag will be simply replaced by libraries defined in +bower.json+ file.
+This tag will be simply replaced by libraries defined in the +bower.json+ file.
 
 |+<!-- build:js js/app.js -->+
 
@@ -67,7 +67,7 @@ Files placed within this tag will be merged and optimized into one file called +
 +<script src="//localhost:35729/livereload.js"> </script>+
 
 +<!-- endbuild -->+ | 
-Live reload feature - will be removed in production build.
+Live reload feature - will be removed in a production build.
 
 |======================
 === Main (core) module layout
