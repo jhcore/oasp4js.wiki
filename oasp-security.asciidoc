@@ -22,7 +22,7 @@ After a user successfully logs in, his or her data which is to be kept in the cl
 
 image::img/oasp-security-structure.png[]
 
-This what application is expected to provide (marked in blue) the following services:
+The application is expected to provide the following services (marked in blue):
 
 . +securityRestServiceAdapter+ calls your application's server. The following methods must be implemented:
 * +logIn(username, password)+ authenticates a user sending his or her credentials. Returns a promise which is resolved when a successful response comes.
