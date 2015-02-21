@@ -26,7 +26,7 @@ The example structure of a business module with the js / html / img / css / i18n
 
 The first step of adding a new business module is creating a module directory under the app directory. In the described example the business module is named "business-module".
 
-The second step is to add the module name into a modules array in the +config.json+ file (it is expected that the future release will contain an automated solution for extending modules array so it won't be necessary to extend it manually):
+The second step is to add the module's name to a modules array in the +config.json+ file (it is expected that the future release will contain an automated solution for extending the modules array so it won't be necessary to extend it manually):
 
 [source,javascript]
 ----
@@ -41,7 +41,7 @@ In the next step the business-module substructure should be created: directories
 
 
 ==== +js+ Files
-A business module should contain at least one, mandatory file named according to the convention: 
+A business module should contain at least one, mandatory file named according to the following convention: 
 
 +<module>/js/<module>.module.js+ 
 
