@@ -81,7 +81,7 @@ angular.module('app', ['ui.select', 'ngRoute', 'app.main', 'app.business-module'
 
 ==== +js+ tests files
 
-It is recommended to develop modules with the best coding practices and to keep high test coverage of the javascript code. For each js file which needs tests the corresponding file with the "spec" suffix should be created. The naming convention of a js test file is:
+It is recommended to develop modules according to the best coding practices and to keep high test coverage of the javascript code. For each js file which needs tests the corresponding file with the "spec" suffix should be created. The naming convention of a js test file is:
 
 +<file-name>.<angular-item>.spec.js+
 
