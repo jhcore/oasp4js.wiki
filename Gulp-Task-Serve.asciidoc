@@ -1,10 +1,10 @@
 ==== serve
 
-+serve+ builds and starts the development server with livereload:
++serve+ builds and starts the development server with livereload
 
 ==== serve:dist
 
-+serve:dist+ builds and starts the production server:
++serve:dist+ builds and starts the production server
 
 ==== Detailed description
 
