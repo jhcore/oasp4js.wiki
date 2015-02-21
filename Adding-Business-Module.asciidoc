@@ -45,7 +45,7 @@ A business module should contain at least one, mandatory file named according to
 
 +<module>/js/<module>.module.js+ 
 
-with a definition of an angular module. An example of the business-module.module.js file's content is listed below:
+with a definition of an angular module. An example of the +business-module.module.js+ file's content is listed below:
 
 [source,javascript]
 ----
