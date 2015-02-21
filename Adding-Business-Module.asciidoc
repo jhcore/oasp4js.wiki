@@ -104,7 +104,7 @@ The build process allows to include templates into other templates. In order to 
 
 ==== +css+ Stylesheets
 
-To add custom stylesheets for business module, simply create a file named according to the following convention:
+To add custom stylesheets to a business module, simply create a file named according to the following convention:
 
 +<module>/css/<module>.less+. 
 
