@@ -8,7 +8,7 @@
 
 ==== Detailed description
 
-serve vs serve:dist
++serve+ vs +serve:dist+
 
 |=======
 |*step type*   |*serve*        |*serve:dist*
@@ -20,8 +20,8 @@ serve vs serve:dist
 
 ==== Subtask description
 
-* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
-* build:dist - builds the deployment version (in the app directory, with HTTP caching on)
-* configureProxies:server - configures the http proxy
-* connect:develop/dist 
-* watch - turns resource livereload on (html and css)
+* +build:develop+ - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
+* +build:dist+ - builds the deployment version (in the app directory, with HTTP caching on)
+* +configureProxies:server+ - configures the http proxy
+* +connect:develop/dist+ 
+* +watch+ - turns resource livereload on (html and css)
