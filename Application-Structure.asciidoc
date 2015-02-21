@@ -105,7 +105,7 @@ For further information about stylesheets for business modules, please see https
 
 ==== +html+ directory
 
-The main module and every business module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files placed under the +<module>/html/cached+ directory are converted into an angular $templateCache entry. According to convention a module in which templates are placed is called +app.<module>.templates+, and must be manually included as a dependency. 
+The main module and every business module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files placed under the +<module>/html/cached+ directory are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
 Example:
 
 [source]
