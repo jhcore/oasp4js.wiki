@@ -28,7 +28,7 @@ contains code responsible for bootstraping the application. This file should con
 
 ==== +index.html+ main html file
 
-contains a main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
+contains the main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
 [frame="topbot",options="header,footer"]
 |======================
 |Item  |Meaning
