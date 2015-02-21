@@ -1,6 +1,7 @@
 === Gulp Tasks
 
-The following top-level Gulp tasks have been configured as a foundation of the client-side development.
+The following top-level Gulp tasks have been configured as a foundation of the client-side development. 
+You can execute them by typing +gulp <task-name>+, where +<task-name>+ is a placeholder for the given task's name. 
 More information on Gulp (the streaming build system) can be found http://gulpjs.com/[here].
 
 * link:Gulp-Task-Serve[serve, serve:dist]
