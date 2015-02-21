@@ -11,7 +11,7 @@
 serve vs serve:dist
 
 |=======
-|step type     |serve          |serve:dist
+|*step type*   |*serve*        |*serve:dist*
 |build         |build:develop  |build:dist
 |connection    |configureProxies:server  |configureProxies:server
 |connection    |connect:develop|connect:dist
