@@ -121,7 +121,7 @@ Other, not cached files are simply copied to an output.
 
 ==== +img+ directory
 
-Image files placed under the +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tags in html. Small icons, assets and other graphical parts of layout should are placed in the +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
+Image files placed under the +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tags in html. Small icons, assets and other graphical parts of layout should be placed in the +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
 
 [source]
 ----
