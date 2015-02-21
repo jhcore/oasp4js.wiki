@@ -4,7 +4,7 @@
 
 ==== test
 
-`test` run jslint on the code and runs a single run of unit tests (jslint, karma:ci)
+`test` runs jslint on the code and runs a single run of unit tests (jslint, karma:ci)
 
 ==== test:tdd
 
