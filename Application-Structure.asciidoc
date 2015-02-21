@@ -14,9 +14,9 @@ toc::[]
         └── index.html
 ----
 
-=== app Directory structure
+=== Structure of the +app+ directory
 
-Main application directory contains three types of items: bower_components, any number of business modules and main application scripts.
+The main application directory contains three types of items: bower_components, any number of business modules and main application scripts.
  
 ==== +bower_components+ Bower components
 
