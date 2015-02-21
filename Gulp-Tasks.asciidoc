@@ -1,7 +1,7 @@
 === Gulp Tasks
 
 The following top-level Gulp tasks have been configured as a foundation of the client-side development.
-More information on Gulp (the streaming build system) you can find http://gulpjs.com/[here].
+More information on Gulp (the streaming build system) can be found http://gulpjs.com/[here].
 
 * link:Gulp-Task-Serve[serve, serve:dist]
 * link:Gulp-Task-Build[build:develop, build:dist]
