@@ -1,6 +1,6 @@
 ==== build:ci
 
-`build:ci` performs a distribution build and runs a full CI test (link:Grunt-Tasks#builddist[build:dist], karma:ci)
+`build:ci` performs a distribution build and runs a full CI test (link:Gulp-Task-Build#builddist[build:dist], karma:ci)
 
 ==== test
 
