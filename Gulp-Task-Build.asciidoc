@@ -2,7 +2,7 @@
 
 `build:develop` performs a development build: cleans targets, moves & converts project resources (js, html, less/css) and injects bower components.
 
-Works in .tmp/ directory.
+It works in the +.tmp+ directory.
 
 ==== build:dist
 
@@ -10,14 +10,14 @@ Works in .tmp/ directory.
 
 * annotates angular injections, 
 * optimizes scripts and stylesheets,
-* compresses css
-* works in app/ directory.
+* compresses css files, 
+* works in the +app+ directory.
 
 ==== build:develop vs build:dist
 
 [width="15%",options="header",cols="e,>,>"]
 |=======
-|step type     |build:develop  |build:dist
+|*step type*   |*build:develop*|*build:dist*
 |clean         |clean:develop  |clean:dist
 |copy/convert  |sprite         |sprite 
 |copy/convert  |less:develop   |less:dist
