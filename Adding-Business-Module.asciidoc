@@ -93,9 +93,9 @@ Please check the https://github.com/oasp/oasp4js/wiki/Gulp-Task-Test[gulp test t
 
 ==== +html+ Files
 
-The html files should be placed under the html directory. When the html template is placed directly under the html directory, then it is retrieved from the server every time when a request for the template is sent. If the template should be cached on the client side, then it should be placed in the cached directory placed directly under the html directory. The implemented mechanism will automatically put the template in the +$templateCache+ service. Cached templates can be obtained without an additional request to the server.
+The html files should be placed under the +html+ directory. When the html template is placed directly under the +html+ directory, then it is retrieved from the server every time when a request for the template is sent. If the template should be cached on the client side, then it should be placed in the +cached+ directory placed directly under the +html+ directory. The implemented mechanism will automatically put the template in the +$templateCache+ service. Cached templates can be obtained without an additional request to the server.
 
-The build process allows to include templates into other templates. In order to include +dialog2.html+ into +dialog1.html+ the following line should be added to the +dialog1.html+ (the line should be added in the same place where the content of the +dialog2.html+ file should be added):
+The build process allows to include templates in other templates. In order to include the +dialog2.html+ template in the +dialog1.html+ template the following line should be added to the +dialog1.html+ file (the line should be added in the same place where the content of the +dialog2.html+ file should be added):
 
 [source,html]
 ----
@@ -108,7 +108,7 @@ To add custom stylesheets to a business module, simply create a file named accor
 
 +<module>/css/<module>.less+. 
 
-In our example the file is named business-module.less and it is placed under the css directory. This file will be automatically compiled into css and attached to a common css file served to a client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in the main module. To make the "less" code easily readable and understandable for others, it is recommended to spread large "less" files into smaller parts and use include mechanism to connect them to the +<module>/css/<module>.less+ file.
+In our example the file is named business-module.less and it is placed under the +css+ directory. This file will be automatically compiled into css and attached to a common css file served to a client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in the main module. To make the "less" code easily readable and understandable for others, it is recommended to spread large "less" files into smaller parts and use include mechanism to connect them to the +<module>/css/<module>.less+ file.
 In this example the additional-sheet.less file is imported in the business-module.less file with the following instruction:
 
 [source,css]
@@ -120,22 +120,22 @@ In this example the additional-sheet.less file is imported in the business-modul
 
 Image files for the business module can be provided in two ways:
 
-. by placing them directly under the img directory
-. by placing them under the img/sprite directory (files must be in the PNG format)
+. by placing them directly under the +img+ directory
+. by placing them under the +img/sprite+ directory (files must be in the PNG format)
 
 The first solution should be used only for large files which will be later included in the html code with the +<img>+ tag.
 
-The second solution should be used for small icons, assets and other graphical parts of layout. The build system contains a mechanism for merging images into single mesh for optimization purposes. For "Sprite" images a single image file (sprite.png) and a corresponding stylesheet (sprite.css) will be generated. It is important to note that both sprite.png and sprite.css files are common to all modules, including the main module.
+The second solution should be used for small icons, assets and other graphical parts of layout. The build system contains a mechanism for merging images into a single mesh for optimization purposes. For "Sprite" images a single image file (sprite.png) and a corresponding stylesheet (sprite.css) will be generated. It is important to note that both sprite.png and sprite.css files are common to all modules, including the main module.
 
 ==== +i18n+ Files
 
 +oasp4js+ has a built-in support for internationalization. In order to provide i18n for the business module, the js +oaspTranslationProvider+ should be injected in the main js file of a business module and the +oaspTranslationProvider.enableTranslationForModule(''module-name'');+ method should be called.
 
-The second step is to add translation files which should be placed under the i18n directory. The naming convention for the translation files is: 
+The second step is to add translation files which should be placed under the +i18n+ directory. The naming convention for the translation files is: 
 
 +locale-<country-code>.json+
 
-Our example business module has one i18n file: +locale-en.json+. Its content is as follows: 
+Our example business module has one i18n file: +locale-en.json+. Its content is shown below: 
 
 [source,javascript]
 ----
