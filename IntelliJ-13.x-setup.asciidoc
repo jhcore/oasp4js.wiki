@@ -3,7 +3,7 @@
 The description explains how to import +oasp+ application into IntelliJ IDE and how to prepare run configurations in order to start the application from the IDE level. 
 
 ==== Preparing tools
-It is assumed that you have already installed http://tomcat.apache.org/download-80.cgi[Tomcat], http://maven.apache.org/download.cgi[Maven] and other https://github.com/oasp/oasp4js/wiki/Prerequisites[necessary prerequisites]. If not, please navigate to the referenced pages and follow the instructions. 
+It is assumed that you have already installed http://tomcat.apache.org/download-80.cgi[Tomcat], http://maven.apache.org/download.cgi[Maven] (see the information about Tomcat and Maven in the https://github.com/oasp/oasp4js#install-prerequisites[installation guide]) and other https://github.com/oasp/oasp4js/wiki/Prerequisites[necessary prerequisites]. If not, please navigate to the referenced pages and follow the instructions. 
 
 ==== Cloning repositories
 * Clone the server-side repository from the: +https://github.com/oasp/oasp4j.git+. Please be aware that the server-side of the application is necessary to lunch the +oasp4js+ sample application.
