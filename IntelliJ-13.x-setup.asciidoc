@@ -6,10 +6,10 @@ The description explains how to import +oasp+ application into IntelliJ IDE and 
 It is assumed that you have already installed http://tomcat.apache.org/download-80.cgi[Tomcat], http://maven.apache.org/download.cgi[Maven] (see the information about Tomcat and Maven in the https://github.com/oasp/oasp4js#install-prerequisites[installation guide]) and other https://github.com/oasp/oasp4js/wiki/Prerequisites[necessary prerequisites]. If not, please navigate to the referenced pages and follow the instructions. 
 
 ==== Cloning repositories
-* Clone the server-side repository from the: +https://github.com/oasp/oasp4j.git+. Please be aware that the server-side of the application is necessary to lunch the +oasp4js+ sample application.
+* Clone the server-side repository from the: +https://github.com/oasp/oasp4j.git+. Please be aware that the server side of the application is necessary to launch the +oasp4js+ sample application.
 * Clone the client-side repository from the: +https://github.com/oasp/oasp4js.git+
 
-You can find the detailed description of cloning repositories and preparing directory structure https://github.com/oasp/oasp4js#create-the-oasp_dir-directory-for-the-sample-application[here].
+You can find a detailed description of cloning repositories and preparing directory structure https://github.com/oasp/oasp4js#create-the-oasp_dir-directory-for-the-sample-application[here].
 
 ==== Importing projects into IntelliJ
 * Open IntelliJ, click "File" from the upper menu -> "Open..." and select the directory containing +oasp4j+ source code. The directory should appear after cloning the server-side repository. Click "Ok". 
