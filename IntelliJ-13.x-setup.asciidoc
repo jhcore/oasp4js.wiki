@@ -46,6 +46,6 @@ image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/intellij_tomcat_c
 When the server is successfully started, switch to the IntelliJ's build-in terminal, navigate to your +oasp4js+ directory and run the following commands:
 
 * +npm install+ - in order to install necessary packages and dependencies
-* +gulp serve+ - in order to build the project (client-side) and run the application on the started Tomcat
+* +gulp serve+ - in order to build the project (the client side) and run the application on the started Tomcat
 
 The default browser should start with the sing-in dialog displayed. You can sign in with credentials: waiter/waiter or cook/cook.
