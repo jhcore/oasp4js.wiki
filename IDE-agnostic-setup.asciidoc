@@ -4,7 +4,7 @@ See the https://github.com/oasp/oasp4js/blob/development/README.md[README file].
 
 == Next runs
 
-After a completed installation process (as described in the https://github.com/oasp/oasp4js/blob/development/README.md[README file]) only the following steps are required during a development of the client part (assuming that you don't change the server part): 
+After a completed installation process (as described in the https://github.com/oasp/oasp4js/blob/development/README.md[README file]) only the following steps are required during development of the client part (assuming that you don't change the server part): 
 
 . start the Tomcat server: +%TOMCAT_HOME%/bin/startup.bat+
 
