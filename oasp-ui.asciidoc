@@ -52,7 +52,7 @@ It is also required to attach the spinner's css sources which are placed under t
 +<app_dir>/bower_components/oasp/oasp/oasp-ui/css/components/spinner+
 
 
-When you are using +OASP4JS Application Template+ it is enough when you add the following import to the +main.less+ file:
+When you are using the +OASP4JS Application Template+ it is enough when you add the following import to the +main.less+ file:
 
 [source, css]
 ----
