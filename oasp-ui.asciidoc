@@ -4,7 +4,8 @@
 toc::[]
 
 == Spinner
-The spinner should be used whenever there is a long running task performed - it tells the user that a task is in progress and prevents him / her from performing some additional actions which could inappropriately influence the long running task. When the task is completed, then the spinner is hidden and control is returned to the user. The main example where spinner comes with help is handling the requests to the server which usually take more time. The screen below shows the spinner launched when the the user signs into the +oasp4js+ sample application:
+The spinner should be used whenever there is a long running task performed - it tells the user that a task is in progress and prevents him / her from performing some additional actions which could inappropriately influence the long running task. When the task is completed, then the spinner is hidden and control is returned to the user. The main example where spinner comes with help is handling the requests to the server which usually take more time. 
+The screen below shows the spinner launched when the the user signs into the +oasp4js+ sample application:
  
 image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/ng_modules_spinner.png[]
 
