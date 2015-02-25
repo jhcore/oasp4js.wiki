@@ -46,6 +46,8 @@ image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/intellij_tomcat_c
 ** Go to "File" -> "Project Structure...", set the "Project language level" to "7.0" and click "OK"
 ** Click "Yes" in the "Language Level Changed" confirmation dialog and wait until the project is reloaded. 
 ** Try to start the Tomcat server again. 
+*** If you see some other compilation errors now, then reimport the Maven projects: open the "Maven Projects" tool window and click "Reimport All Maven Projects"
+*** Try to start the Tomcat server again. 
 
 ==== Starting the application
 When the server is successfully started, switch to the IntelliJ's build-in terminal, navigate to your +oasp4js+ directory and run the following commands:
