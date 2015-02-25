@@ -1,10 +1,10 @@
 ==== build:ci
 
-`build:ci` performs a distribution build and runs a full CI test (link:Grunt-Tasks#builddist[build:dist], karma:ci)
+`build:ci` performs a distribution build and runs a full CI test (link:Gulp-Task-Build#builddist[build:dist], karma:ci)
 
 ==== test
 
-`test` run jslint on the code and runs a single run of unit tests (jslint, karma:ci)
+`test` runs jslint on the code and runs a single run of unit tests (jslint, karma:ci)
 
 ==== test:tdd
 

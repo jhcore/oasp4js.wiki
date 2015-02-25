@@ -14,21 +14,21 @@ toc::[]
         └── index.html
 ----
 
-=== app Directory structure
+=== Structure of the +app+ directory
 
-Main application directory contains three types of items: bower_components, any number of business modules and main application scripts.
+The main application directory contains three types of items: bower_components, any number of business modules and main application scripts.
  
 ==== +bower_components+ Bower components
 
-contains automatically installed libraries by bower. This directory should not be checked into repository (it is ignored in the .gitignore file).
+contains libraries installed automatically by Bower. This directory should not be checked into the repository (it is ignored in the .gitignore file).
 
 ==== +app.module.js+ main application module
 
-contains code responsible for bootstraping application. This file should contain at least main module declaration. Generally, whole global configuration should be placed in this file.
+contains code responsible for bootstraping the application. This file should contain at least a declaration of a main module. Generally, the whole global configuration should be placed in this file.
 
 ==== +index.html+ main html file
 
-contains main frame for application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for build system:
+contains the main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
 [frame="topbot",options="header,footer"]
 |======================
 |Item  |Meaning
@@ -37,24 +37,24 @@ contains main frame for application: style links, script tags, some layout parts
 
 +<!-- /process -->+  | 
 Responsible for automatic css inclusion. 
-This tag will be simply replaced by list of stylesheets.
+This tag will be simply replaced by a list of stylesheets.
 
 |+<!-- process:scripts -->+
 
 +<!-- /process -->+ | 
-Responsible for automatic scripts inclusion. Will be replaced for example by:
+Responsible for automatic scripts inclusion. It will be replaced for example by:
 
-+<script src="app.module.js"></script>+
++<script src="app.module.js"> </script>+
 
-+<script src="main/js/main.module.js"></script>+
++<script src="main/js/main.module.js"> </script>+
 
-+<script src="main/js/app.controller.js"></script>+
++<script src="main/js/app.controller.js"> </script>+
 
 |+<!-- bower:js -->+ 
 
 +<!-- endbower -->+  | 
 Responsible for automatic libraries inclusion.
-This tag will be simply replaced by libraries defined in +bower.json+ file.
+This tag will be simply replaced by libraries defined in the +bower.json+ file.
 
 |+<!-- build:js js/app.js -->+
 
@@ -64,10 +64,10 @@ Files placed within this tag will be merged and optimized into one file called +
 
 |+<!-- build:remove -->+
 
-+<script src="//localhost:35729/livereload.js"></script>+
++<script src="//localhost:35729/livereload.js"> </script>+
 
 +<!-- endbuild -->+ | 
-Live reload feature - will be removed in production build.
+Live reload feature - will be removed in a production build.
 
 |======================
 === Main (core) module layout
@@ -105,7 +105,7 @@ For further information about stylesheets for business modules, please see https
 
 ==== +html+ directory
 
-The main module and every business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
+The main module and every business module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files placed under the +<module>/html/cached+ directory are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
 Example:
 
 [source]
@@ -121,7 +121,7 @@ Other, not cached files are simply copied to an output.
 
 ==== +img+ directory
 
-Image files placed under +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tag in html. Small icons, assets and other graphical parts of layout should are placed in +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
+Image files placed under the +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tags in html. Small icons, assets and other graphical parts of layout should be placed in the +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
 
 [source]
 ----
@@ -140,16 +140,16 @@ For further information regarding providing images for your own business module 
 
 ==== +js+ directory
 
-Build system automatically merges and performs optimization of JS files, thus any number of files can be used within development to make code easy to read. Every module should contain at least one file named according to the convention:
+The build system automatically merges and performs optimization of JS files, thus any number of files can be used during development to make code easy to read. Every module should contain at least one file named according to the following convention:
 
  +<module>/js/<module>.module.js+ 
 
-with angular module definition for this business module. Generally every module definition should be placed in file with +.module.js+ suffix. This convention is important for future concatenation.
+with a definition of an angular module for this business module. Generally every module definition should be placed in a file with a +.module.js+ suffix. This convention is important for future concatenation.
 
-For further information regarding example js module for the business module, please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#js-files[this description].
+For further information regarding an example of a js module for the business module, please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#js-files[this description].
 
 ===== +js+ naming convention
-According to Angular Styleguide every angular item should be placed in a separate js file.
+According to the Angular Styleguide every angular item should be placed in a separate js file.
 
 [frame="topbot",options="header,footer"]
 |======================
@@ -165,7 +165,7 @@ According to Angular Styleguide every angular item should be placed in a separat
 The i18n directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#i18n-files[this description].
 
 === Path conventions
-The following table contains general path conventions (based on +app+ directory) used in application (+<module>+ means current module placeholder):
+The following table contains general path conventions (in the +app+ directory) used in the application (+<module>+ is a placeholder for the given module's name):
 
 [frame="topbot",options="header,footer"]
 |======================

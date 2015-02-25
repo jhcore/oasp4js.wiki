@@ -1,17 +1,17 @@
 ==== serve
 
-+serve+ builds and starts the development server with livereload:
++serve+ builds and starts the development server with livereload (live reloading of changed files)
 
 ==== serve:dist
 
-+serve:dist+ builds and starts the production server:
++serve:dist+ builds and starts the production server
 
 ==== Detailed description
 
-serve vs serve:dist
++serve+ vs +serve:dist+
 
 |=======
-|step type     |serve          |serve:dist
+|*step type*   |*serve*        |*serve:dist*
 |build         |build:develop  |build:dist
 |connection    |configureProxies:server  |configureProxies:server
 |connection    |connect:develop|connect:dist
@@ -20,8 +20,8 @@ serve vs serve:dist
 
 ==== Subtask description
 
-* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
-* build:dist - builds the deployment version (in the app directory, with HTTP caching on)
-* configureProxies:server - configures the http proxy
-* connect:develop/dist 
-* watch - turns resource livereload on (html and css)
+* +build:develop+ - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
+* +build:dist+ - builds the deployment version (in the app directory, with HTTP caching on)
+* +configureProxies:server+ - configures the http proxy
+* +connect:develop/dist+ 
+* +watch+ - turns resource livereload on (html and css)

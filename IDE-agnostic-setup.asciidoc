@@ -1,21 +1,13 @@
 == First Run
 
-. Make sure that you have all https://github.com/oasp/oasp4js/wiki/Prerequisites[prerequisites] installed. Also, for the server side you will need http://tomcat.apache.org/download-80.cgi[Tomcat] and http://maven.apache.org/download.cgi[Maven].
-
-. Clone server side repository and client side repository. The process, including the directory structure, is described https://github.com/oasp/oasp4js#create-the-oasp_dir-directory-for-the-sample-application[here].
-
-. Generate war with java backend - use +mvn clean install+ command in the +oasp4j+ repository. For details check this https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[description].
-
-. Setup Tomcat - follow https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[this description] in order to correctly setup Tomcat Server.
-
-. Deploy application on Tomcat Server:
-.. start Tomcat server by executing the +%TOMCAT_HOME%/bin/startup.bat+ where +%TOMCAT_HOME%+ is your Tomcat directory.
-.. Navigate to the +oasp4js+ directory, install the dependencies by running +npm install+ command and run +gulp serve command+. For details check https://github.com/oasp/oasp4js#set-up-the-client-part-of-the-application[this description].
+See the https://github.com/oasp/oasp4js/blob/development/README.md[README file]. 
 
 == Next runs
 
-After completed installation process for everyday development only the following steps are required:
+After a completed installation process (as described in the https://github.com/oasp/oasp4js/blob/development/README.md[README file]) only the following steps are required during development of the client part (assuming that you don't change the server part): 
 
-. start Tomcat Server: +%TOMCAT_HOME%/bin/startup.bat+
+. start the Tomcat server: +%TOMCAT_HOME%/bin/startup.bat+
 
 . build and run the application: run +gulp serve+ in the +oasp4js+ directory
+
+See also the link:Gulp-Tasks[Gulp Tasks] for a description of all Gulp tasks which have been configured as a foundation of the client-side development. 
