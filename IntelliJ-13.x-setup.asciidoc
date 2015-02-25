@@ -25,7 +25,7 @@ image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/intellij_import_o
 ** Command line: clean install
 
 image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/intellij_maven_config.png[]
-* Run the created configuration and wait till the project is built. The successfully build should create a war +oasp4j-sample-server.war+ file in the +<oasp_dir>\oasp4j\oasp4j-samples\oasp4j-sample-server\target+ directory. This file is necessary to go through the next step which is a Tomcat Server configuration. 
+* Run the created configuration and wait till the project is built. A successful build should create a war +oasp4j-sample-server.war+ file in the +<oasp_dir>\oasp4j\oasp4j-samples\oasp4j-sample-server\target+ directory. This file is necessary to go through the next step (configuration of the Tomcat server). 
 
 ==== Tomcat configuration
 Configure your Tomcat server according to the instructions written https://github.com/oasp/oasp4js#set-up-the-server-part-of-the-application[here].
