@@ -9,3 +9,5 @@ After a completed installation process (as described in the https://github.com/o
 . start the Tomcat server: +%TOMCAT_HOME%/bin/startup.bat+
 
 . build and run the application: run +gulp serve+ in the +oasp4js+ directory
+
+See also the link:Gulp-Tasks[Gulp Tasks] for a description of all Gulp tasks which have been configured as a foundation of the client-side development. 
