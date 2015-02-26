@@ -3,7 +3,7 @@
 
 * link:oasp-security[oasp-security] - a simple yet powerful solution to A&A in SPAs 
 * oasp-i18n - handles translations in SPAs 
-* oasp-ui - a thin wrapper over http://angular-ui.github.io/bootstrap/[UI Bootstrap] and https://github.com/urish/angular-spinner[angular-spinner] which combines them making applications more responsive
+* link:oasp-ui[oasp-ui] - a thin wrapper over http://angular-ui.github.io/bootstrap/[UI Bootstrap] and https://github.com/urish/angular-spinner[angular-spinner] which combines them making applications more responsive
 * oasp-mocks - enables you to easy test your modules which depend on the other `oasp4js` modules
 
 === OASP4JS ng-modules in action
