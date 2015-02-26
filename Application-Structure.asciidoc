@@ -9,6 +9,8 @@ toc::[]
         ├── business-module-1            
         ├── business-module-2  
         ├── main
+        ├── oasp
+        ├── oasp-mock
         ├── app.module.js
         ├── app.module.spec.js
         └── index.html
@@ -16,19 +18,27 @@ toc::[]
 
 === Structure of the +app+ directory
 
-The main application directory contains three types of items: bower_components, any number of business modules and main application scripts.
+The main application directory contains five types of items: bower_components, any number of business modules, main application scripts, oasp and oasp-mock directories.
  
 ==== +bower_components+ Bower components
 
-contains libraries installed automatically by Bower. This directory should not be checked into the repository (it is ignored in the .gitignore file).
+Contains libraries installed automatically by Bower. This directory should not be checked into the repository (it is ignored in the +.gitignore+ file).
+
+==== +oasp+ directory
+
+The oasp directory contains components which offers solutions to typical issues, such as authentication and authorization, internationalization, etc. which are not addressed by AngularJS out of the box. Please see https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[this page] for details.
+
+==== +oasp-mock+ directory
+
+The oasp-mock directory contains code which enables you to easy test your modules which depend on the other modules. Please see https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[this page] for details.
 
 ==== +app.module.js+ main application module
 
-contains code responsible for bootstraping the application. This file should contain at least a declaration of a main module. Generally, the whole global configuration should be placed in this file.
+Contains code responsible for bootstraping the application. This file should contain at least a declaration of a main module. Generally, the whole global configuration should be placed in this file.
 
 ==== +index.html+ main html file
 
-contains the main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
+Contains the main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
 [frame="topbot",options="header,footer"]
 |======================
 |Item  |Meaning
