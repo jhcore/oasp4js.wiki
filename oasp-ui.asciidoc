@@ -38,7 +38,7 @@ You have to call the spinner directive in your main html file, anywhere in the +
 <div data-spinner="globalSpinner"></div>
 ----
 
-The next step is to inject the +globalSpinner+ service into controller where you want to use it:
+The last step is to inject the +globalSpinner+ service into controller where you want to use it:
 
 [source,javascript]
 ----
