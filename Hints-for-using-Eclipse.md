@@ -14,3 +14,5 @@ The solution is to exclude all third-party .js libraries (mostly quite big files
 > `` <classpathentry kind="src" path="app" excluding="bower_components/"/> ``
 
 * enable the Automatic Builds back
+
+See also issue #24 - AngularJS plugin.
