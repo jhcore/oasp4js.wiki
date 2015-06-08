@@ -1,3 +1,12 @@
+== IDE situation
+
+The recommended IDE for the server part (oasp4j) is Eclipse, see https://github.com/oasp/oasp4j/wiki/oasp-ide-setup[here] for the setup. However, JavaScript and AngularJS are very poorly supported by the Eclipse plugins that are currently available. Therefore, we only offer some https://github.com/oasp/oasp4js/wiki/Hints-for-using-Eclipse[hints for using Eclipse] and don't recommend it for developing a JavaScript based client.
+
+Most simple text editors provide a more productive environment than a slowed down Eclipse. For convenient syntax highlighting and code completion have a look at http://brackets.io[Brackets], but other editors are also fine. Deployment of the client application is done via gulp/maven, see the https://github.com/oasp/oasp4js/blob/development/README.md[README file] where a first run is described.
+
+If you prefer a heavyweight IDE different from Eclipse, there are guidelines for using https://github.com/oasp/oasp4js/wiki/Netbeans-IDE[NetBeans] or https://github.com/oasp/oasp4js/wiki/IntelliJ-13.x-setup[IntelliJ].
+
+
 == First Run
 
 See the https://github.com/oasp/oasp4js/blob/development/README.md[README file]. 
