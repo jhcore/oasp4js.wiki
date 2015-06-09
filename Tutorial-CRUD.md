@@ -1,4 +1,4 @@
-TODO
+TODO: Currently, this page only describes how to split the usage of a REST service into a rest-service, service and the controller script. Adding instructions for a paginated table and an edit/create field might be necessary (maybe omit small details on the REST calls as they are described in the oasp4j tutorial)
 
 
 ## Using REST services
