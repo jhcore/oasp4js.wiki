@@ -55,4 +55,6 @@ In table-search.controller.js, the service 'tables' is included as an argument. 
 
 
 ## Displaying data and using pagination
+
+## Creating, reading and updating data
 tbd
