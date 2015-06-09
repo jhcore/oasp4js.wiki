@@ -1,6 +1,5 @@
 TODO
 
-This page explains certain parts of the client application that might be used as best practices.
 
 ## Using REST services
 
