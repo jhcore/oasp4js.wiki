@@ -1,1 +1,3 @@
 == Securing the application
+
+TODO: describe oasp-security module and how to use it in a new client application
