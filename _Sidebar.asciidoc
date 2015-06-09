@@ -24,3 +24,4 @@
 === OASP4JS Tutorial
 * link:Tutorial-Introduction[*Introduction*]
 * link:Tutorial-Environment[*Environment Setup*]
+* link:Tutorial-Sample[*Running the sample application*]
