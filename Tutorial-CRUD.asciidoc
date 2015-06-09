@@ -1,0 +1,1 @@
+== Using CRUD REST services within the client application
