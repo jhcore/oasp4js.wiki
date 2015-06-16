@@ -1,3 +1,3 @@
 == Securing the application
 
-TODO: describe oasp-security module and how to use it in a new client application
+Take advantage of the https://github.com/oasp/oasp4js/wiki/oasp-security[OASP Security Module] in order to secure your application without having to implement basic features yourself.
