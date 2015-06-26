@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 === Gulp Tasks
 
 The following top-level Gulp tasks have been configured as a foundation of the client-side development. 
