@@ -1,7 +1,12 @@
+:toc:
+toc::[]
+
+== CRUD Tutorial
+
 TODO: Currently, this page only describes how to split the usage of a REST service into a rest-service, service and the controller script. Adding instructions for a paginated table and an edit/create field might be necessary (maybe omit small details on the REST calls as they are described in the oasp4j tutorial)
 
 
-## Using REST services
+== Using REST services
 
 While it is possible to fit all the code for fetching, displaying and updating data stored at the server into a single .js file, the code is very difficult to maintain. In the sample application, the functionality is split in different files, e.g. for displaying the tables, we use the following files:
 
@@ -54,7 +59,7 @@ In table-search.controller.js, the service 'tables' is included as an argument. 
 
 
 
-## Displaying data and using pagination
+== Displaying data and using pagination
 
-## Creating, reading and updating data
+== Creating, reading and updating data
 tbd
