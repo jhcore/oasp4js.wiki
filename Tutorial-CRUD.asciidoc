@@ -10,7 +10,6 @@ TODO: Currently, this page only describes how to split the usage of a REST servi
 
 While it is possible to fit all the code for fetching, displaying and updating data stored at the server into a single .js file, the code is very difficult to maintain. In the sample application, the functionality is split in different files, e.g. for displaying the tables, we use the following files:
 
-.An example table
 [width="80%",frame="topbot",options="header"]
 |======================
 |*file* |*functionality*
