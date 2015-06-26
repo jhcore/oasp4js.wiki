@@ -1,7 +1,8 @@
-+OASP Security+ provides a simple yet powerful solution to authentication and authorization (A&A) in Single Page Applications built on top of AngularJS. The solution is based on ideas presented in the great book http://www.amazon.com/Mastering-Web-Application-Development-AngularJS-ebook/dp/B00EQ67J30[_Mastering Web Application Development with AngularJS_] written by P. Kozlowski and P. B. Darwin.
-
 :toc:
 toc::[]
+
+= OASP Security
++OASP Security+ provides a simple yet powerful solution to authentication and authorization (A&A) in Single Page Applications built on top of AngularJS. The solution is based on ideas presented in the great book http://www.amazon.com/Mastering-Web-Application-Development-AngularJS-ebook/dp/B00EQ67J30[_Mastering Web Application Development with AngularJS_] written by P. Kozlowski and P. B. Darwin.
 
 == How OASP Security works
 
