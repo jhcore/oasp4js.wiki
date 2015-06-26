@@ -1,4 +1,7 @@
-=== How to generate  documentation for project oasp4js-sample
+:toc:
+toc::[]
+
+== How to generate  documentation for project oasp4js-sample
 
 
 Open command line and go to oasp4js-sample\doc  folder
