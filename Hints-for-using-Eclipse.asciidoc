@@ -3,7 +3,7 @@ toc::[]
 
 == How to use Eclipse for Javascript and survive ;)
 
-As of 2014 Eclipse still has big problems with working with [Javascript](http://stackoverflow.com/questions/3131878/how-do-i-remove-javascript-validation-from-my-eclipse-project) [files](https://bugs.eclipse.org/bugs/show_bug.cgi?id=317249).
+As of 2014 Eclipse still has big problems with working with link:http://stackoverflow.com/questions/3131878/how-do-i-remove-javascript-validation-from-my-eclipse-project[Javascript] link:https://bugs.eclipse.org/bugs/show_bug.cgi?id=317249[files].
 
 With default settings, after importing oasp4js-sample project, due to endless validation and memory problems, your Eclipse will probably die.
 
