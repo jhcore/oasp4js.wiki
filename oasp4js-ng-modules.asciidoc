@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 === OASP4JS ng-modules
 +oasp4js+ provides https://angularjs.org/[AngularJS] modules which address typical challenges in Single Page Applications (SPA), such as authentication and authorization (A&A), internationalization (i18n), etc. which are not directly addressed by AngularJS or other frameworks out of the box. These solutions are built on top of industry proven practices.
 
