@@ -1,13 +1,13 @@
 :toc:
 toc::[]
 
-==== build:develop
+==== build develop
 
 `build:develop` performs a development build: cleans targets, moves & converts project resources (js, html, less/css) and injects bower components.
 
 It works in the +.tmp+ directory.
 
-==== build:dist
+==== build dist
 
 `build:dist` performs a distribution build: in addition to development tasks it also:
 
@@ -16,7 +16,7 @@ It works in the +.tmp+ directory.
 * compresses css files, 
 * works in the +app+ directory.
 
-==== build:develop vs build:dist
+==== build develop vs build dist
 
 [width="15%",options="header",cols="e,>,>"]
 |=======
