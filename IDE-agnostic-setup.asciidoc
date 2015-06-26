@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 == IDE situation
 
 The recommended IDE for the server part (oasp4j) is Eclipse, see https://github.com/oasp/oasp4j/wiki/oasp-ide-setup[here] for the setup. However, JavaScript and AngularJS are very poorly supported by the Eclipse plugins that are currently available. Therefore, we only offer some https://github.com/oasp/oasp4js/wiki/Hints-for-using-Eclipse[hints for using Eclipse] and don't recommend it for developing a JavaScript based client.
