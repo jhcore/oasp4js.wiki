@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 == Running the sample restaurant application client
 
 === Server
