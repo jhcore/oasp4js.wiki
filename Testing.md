@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 We distinguish two client-side integration levels to test on:
 * Client-side module test: Tests against the controller.
 * Client-side integration test: Tests against a browser.
