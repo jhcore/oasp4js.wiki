@@ -10,7 +10,7 @@ git --version
 
 If your OS can not recognize this command, install Git. For details please refer to http://git-scm.com[this page].
 
-==== Node.js
+==== NodeJS
 
 Most of tools used in oasp4js need the Node.js platform and its package manager (npm). http://nodejs.org/[Here] you can learn how to install it.
 
