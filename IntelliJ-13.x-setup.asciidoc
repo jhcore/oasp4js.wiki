@@ -1,7 +1,7 @@
 :toc:
 toc::[]
 
-=== Setup OASP4JS Sample application in IntelliJ 13.x
+=== Setup OASP4JS Sample application in IntelliJ 13
 
 The description explains how to import +oasp+ application into IntelliJ IDE and how to prepare run configurations in order to start the application from the IDE level. 
 
