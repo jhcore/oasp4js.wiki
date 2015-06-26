@@ -10,12 +10,14 @@ TODO: Currently, this page only describes how to split the usage of a REST servi
 
 While it is possible to fit all the code for fetching, displaying and updating data stored at the server into a single .js file, the code is very difficult to maintain. In the sample application, the functionality is split in different files, e.g. for displaying the tables, we use the following files:
 
-
-| *file*   | *functionality*|
-|-------|------|
-| table-mgmt.rest-service.js         | performs the calls of REST services|
-| tables.service.js  | prepares parameters for REST calls, provides the responses for the rest of the application|
-| table-search.controller.js | controller of the page, uses the tables.service for CRUD operations on the table entities|
+.An example table
+[width="80%",frame="topbot",options="header"]
+|======================
+|*file* |*functionality*
+|table-mgmt.rest-service.js  |performs the calls of REST services
+|tables.service.js           |prepares parameters for REST calls, provides the responses for the rest of the application
+|table-search.controller.js  |controller of the page, uses the tables.service for CRUD operations on the table entities
+|======================
 
 A sample REST call for getting a table entity from the server uses the following code.
 
