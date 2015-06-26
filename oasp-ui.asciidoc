@@ -1,11 +1,13 @@
+:toc:
+toc::[]
+
+= OASP UI
+
 +OASP UI+ provides components which will make your application more responsive. The module contains such elements as +oaspGrid+ which helps you in creating layout of your dialogs' templates, +buttonBar+ which is a widget for grouping control buttons in a bar, +modal+ which supports you in implementing modal dialogs and +spinner+ for handling long running tasks. 
 
 In order to use any of the +OASP UI+ components you need to install the +oasp4js ng-modules+ library. Please refer to the https://github.com/oasp/oasp4js-bower[home page] of the oasp4js repository for details how to do it.
 
 Below you can find the examples of how to use +OASP UI+ components in your application.
-
-:toc:
-toc::[]
 
 == Spinner
 The spinner should be used whenever there is a long running task performed - it tells the user that a task is in progress and prevents him / her from performing some additional actions which could inappropriately influence the long running task. When the task is completed, then the spinner is hidden and control is returned to the user. The main example where spinner comes with help is handling the requests to the server which usually take more time. 
