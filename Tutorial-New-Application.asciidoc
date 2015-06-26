@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 == Creating a new client application
 
 You don't have to start from scratch when creating a new client application. You can use our https://github.com/oasp/generator-oasp[oasp-generator for yeoman] for scaffolding an AngularJS application template.
