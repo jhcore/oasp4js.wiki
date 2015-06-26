@@ -1,7 +1,7 @@
 :toc:
 toc::[]
 
-==== build:ci
+==== build ci
 
 `build:ci` performs a distribution build and runs a full CI test (link:Gulp-Task-Build#builddist[build:dist], karma:ci)
 
@@ -9,11 +9,11 @@ toc::[]
 
 `test` runs jslint on the code and runs a single run of unit tests (jslint, karma:ci)
 
-==== test:tdd
+==== test tdd
 
 `test:tdd` runs karma JUnit tests and keeps the testserver up (karma:unit)
 
-==== test:tdd:debug
+==== test tdd debug
 
 `test:tdd:debug` runs karma JUnit tests in debug mode (Chrome browser) and keeps the testserver up, (karma:unit_chrome)
 
