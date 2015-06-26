@@ -1,3 +1,7 @@
+:toc:
+toc::[]
+= Prerequisites
+
 ==== Git
 Check if you have a Git client already installed:
 
