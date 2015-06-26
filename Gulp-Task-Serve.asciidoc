@@ -5,13 +5,13 @@ toc::[]
 
 +serve+ builds and starts the development server with livereload (live reloading of changed files)
 
-==== serve:dist
+==== serve dist
 
 +serve:dist+ builds and starts the production server
 
 ==== Detailed description
 
-+serve+ vs +serve:dist+
++serve+ vs +serve dist+
 
 |=======
 |*step type*   |*serve*        |*serve:dist*
