@@ -1,3 +1,6 @@
+:toc:
+toc::[]
+
 ==== serve
 
 +serve+ builds and starts the development server with livereload (live reloading of changed files)
