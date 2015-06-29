@@ -4,7 +4,7 @@ toc::[]
 = Architecture
 The architecture of a client application is shown below: 
 
-image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg"]
+image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["technical architecture",width="60%" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg"]
 
 image::images/guide-logic-layer.png[]
 
