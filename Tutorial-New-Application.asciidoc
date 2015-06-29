@@ -5,4 +5,4 @@ toc::[]
 
 You don't have to start from scratch when creating a new client application. You can use our https://github.com/oasp/generator-oasp[oasp-generator for yeoman] for scaffolding an AngularJS application template.
 
-Add some of the https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[oasp ng-modules] to the template for security, internationalization or UI features.
+Add some of the link:oasp4js-ng-modules[oasp ng-modules] to the template for security, internationalization or UI features.
