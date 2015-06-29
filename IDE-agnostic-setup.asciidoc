@@ -7,7 +7,7 @@ The recommended IDE for the server part (oasp4j) is Eclipse, see https://github.
 
 Most simple text editors provide a more productive environment than a slowed down Eclipse. For convenient syntax highlighting and code completion we recommend http://brackets.io[Brackets], but other editors are also fine. Deployment of the client application is done via gulp/maven, see the https://github.com/oasp/oasp4js/blob/development/README.md[README file] where a first run is described.
 
-If you prefer a heavyweight IDE different from Eclipse, there are guidelines for using https://github.com/oasp/oasp4js/wiki/Netbeans-IDE[NetBeans] or https://github.com/oasp/oasp4js/wiki/IntelliJ-13.x-setup[IntelliJ].
+If you prefer a heavyweight IDE different from Eclipse, there are guidelines for using link:Netbeans-IDE[NetBeans] or link:IntelliJ-13.x-setup[IntelliJ].
 
 
 == Setup IDE and first deployment run
