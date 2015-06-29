@@ -36,7 +36,7 @@ Documentation of the code in oasp4js should be written using the http://usejsdoc
 === http://www.sonarqube.org/[SonarQube]
 A http://oasp-ci.cloudapp.net/sonarqube/[SonarQube instance] is configured on the OASP's Continuous Integration server. It analyses the oasp4js code repository using http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6[68 coding rules] which are divided into the following 5 severity categories _(you can click any of them in order to see the coding rules of a given category)_: 
 
-* link:"http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6?sort_by=SORT_BY_RULE_NAME&searchtext=&priorities[]=BLOCKER&rule_activation=ACTIVE&commit=Search"[Blocker]
+* link:http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6?sort_by=SORT_BY_RULE_NAME&priorities[]=BLOCKER&rule_activation=ACTIVE&commit=Searc"[Blocker]
 * +++<a href="http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6?sort_by=SORT_BY_RULE_NAME&searchtext=&priorities[]=CRITICAL&rule_activation=ACTIVE&commit=Search">Critical</a>+++
 * +++<a href="http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6?sort_by=SORT_BY_RULE_NAME&searchtext=&priorities[]=MAJOR&rule_activation=ACTIVE&commit=Search">Major</a>+++
 * +++<a href="http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6?sort_by=SORT_BY_RULE_NAME&searchtext=&priorities[]=MINOR&rule_activation=ACTIVE&commit=Search">Minor</a>+++
