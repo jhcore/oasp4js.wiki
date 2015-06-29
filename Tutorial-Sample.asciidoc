@@ -31,7 +31,7 @@ Hint about how to configure a different Tomcat's port to be used on the client s
 Start the application using Gulp:
 
 -------------
-gulp serve+
+gulp serve
 -------------
 
 The above Gulp's task opens the client part of the application in your default browser and watches for any changes in HTML/JavaScript/CSS files. Once you change one, the page is reloaded automatically!
