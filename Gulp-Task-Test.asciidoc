@@ -5,7 +5,7 @@ toc::[]
 
 ==== build ci
 
-`build:ci` performs a distribution build and runs a full CI test (link:Gulp-Task-Build#build-dist[build:dist], karma:ci)
+`build:ci` performs a distribution build and runs a full CI test (link:gulp-task-build#build-dist[build:dist], karma:ci)
 
 ==== test
 
