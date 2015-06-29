@@ -2,8 +2,8 @@
 toc::[]
 
 = Architecture
-The architecture of a client application is shown below (click on the image to enlarge it): 
-[[img-t-architecture]]
+The architecture of a client application is shown below: 
+image::img-t-architecture[]
 image::http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg["technical architecture",width="800" link="http://oasp.github.io/oasp4js/images/Architecture-Client-Frameworks.svg"]
 
 For details on the architecture of the server part, see the https://github.com/oasp/oasp4j/wiki/architecture[+oasp4j+ wiki]. 
