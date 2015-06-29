@@ -1,6 +1,8 @@
 :toc:
 toc::[]
 
+= Gulp Task Test
+
 ==== build ci
 
 `build:ci` performs a distribution build and runs a full CI test (link:Gulp-Task-Build#build-dist[build:dist], karma:ci)
