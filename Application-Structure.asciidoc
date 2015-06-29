@@ -3,7 +3,7 @@ toc::[]
 
 == Application Structure
 [source]
-----
+---------------------------------
     └── app                        
         ├── bower_components       
         ├── business-module-1            
@@ -14,7 +14,7 @@ toc::[]
         ├── app.module.js
         ├── app.module.spec.js
         └── index.html
-----
+---------------------------------
 
 === Structure of the app directory
 
