@@ -7,6 +7,6 @@ The following top-level Gulp tasks have been configured as a foundation of the c
 You can execute them by typing +gulp <task-name>+, where +<task-name>+ is a placeholder for the given task's name. 
 More information on Gulp (the streaming build system) can be found http://gulpjs.com/[here].
 
-* link:Gulp-Task-Serve[serve, serve:dist]
-* link:Gulp-Task-Build[build:develop, build:dist]
-* link:Gulp-Task-Test[test:tdd, test:tdd:debug]
+* link:gulp-task-serve#gulp-task-serve[serve, serve:dist]
+* link:gulp-task-build#gulp-task-build[build:develop, build:dist]
+* link:gulp-task-test#gulp-task-test[test:tdd, test:tdd:debug]
