@@ -20,9 +20,9 @@ toc::[]
 
 The main application directory contains five types of items: bower_components, any number of business modules, main application scripts, oasp and oasp-mock directories.
  
-==== bower_components
+==== bower components
 
-Contains libraries installed automatically by Bower. This directory should not be checked into the repository (it is ignored in the +.gitignore+ file).
++bower_components+ contains libraries installed automatically by Bower. This directory should not be checked into the repository (it is ignored in the +.gitignore+ file).
 
 ==== oasp directory
 
@@ -32,13 +32,13 @@ The oasp directory contains components which offers solutions to typical issues,
 
 The oasp-mock directory contains code which enables you to easy test your modules which depend on the other modules. Please see https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[this page] for details.
 
-==== +app.module.js+ main application module
+==== main application module
 
-Contains code responsible for bootstraping the application. This file should contain at least a declaration of a main module. Generally, the whole global configuration should be placed in this file.
++app.module.js+ contains code responsible for bootstraping the application. This file should contain at least a declaration of a main module. Generally, the whole global configuration should be placed in this file.
 
-==== +index.html+ main html file
+==== main html file
 
-Contains the main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
++index.html+ contains the main frame for the application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for the build system:
 [frame="topbot",options="header,footer"]
 |======================
 |Item  |Meaning
@@ -80,7 +80,7 @@ Files placed within this tag will be merged and optimized into one file called +
 Live reload feature - will be removed in a production build.
 
 |======================
-=== Main (core) module layout
+=== Main module layout
 [source]
 ----
     └── main                        
@@ -99,9 +99,9 @@ Live reload feature - will be removed in a production build.
             └─locale-de.json
             └─locale-en.json           
 ----
-==== +css+ directory
+==== CSS
 
-The main css stylesheet is named +main.less+. It contains imports of other important stylesheets:
+The main css stylesheet in the +css+ directory is named +main.less+. It contains imports of other important stylesheets:
 [source,css]
 ----
 @import "bower_components/bootstrap/less/bootstrap";
@@ -113,7 +113,7 @@ In general, the variables.less and mixins.less files contain generic variables a
 
 For further information about stylesheets for business modules, please see https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#css-stylesheets[this description].
 
-==== +html+ directory
+==== html directory
 
 The main module and every business module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files placed under the +<module>/html/cached+ directory are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
 Example:
@@ -129,7 +129,7 @@ Example:
 ----
 Other, not cached files are simply copied to an output.
 
-==== +img+ directory
+==== img directory
 
 Image files placed under the +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tags in html. Small icons, assets and other graphical parts of layout should be placed in the +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
 
@@ -148,9 +148,9 @@ Image files placed under the +img+ directory are simply copied to an output. Thi
 
 For further information regarding providing images for your own business module please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#img-files[this description].
 
-==== +js+ directory
+==== js directory
 
-The build system automatically merges and performs optimization of JS files, thus any number of files can be used during development to make code easy to read. Every module should contain at least one file named according to the following convention:
+The build system automatically merges and performs optimization of JS files in the +js+ directory, thus any number of files can be used during development to make code easy to read. Every module should contain at least one file named according to the following convention:
 
  +<module>/js/<module>.module.js+ 
 
@@ -158,7 +158,7 @@ with a definition of an angular module for this business module. Generally every
 
 For further information regarding an example of a js module for the business module, please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#js-files[this description].
 
-===== +js+ naming convention
+===== js naming convention
 According to the Angular Styleguide every angular item should be placed in a separate js file.
 
 [frame="topbot",options="header,footer"]
@@ -170,9 +170,9 @@ According to the Angular Styleguide every angular item should be placed in a sep
 |Directive      |sample.directive.js
 |======================
 
-==== +i18n+ directory
+==== i18n directory
 
-The i18n directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#i18n-files[this description].
+The +i18n+ directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check https://github.com/oasp/oasp4js/wiki/Adding-Business-Module#i18n-files[this description].
 
 === Path conventions
 The following table contains general path conventions (in the +app+ directory) used in the application (+<module>+ is a placeholder for the given module's name):
