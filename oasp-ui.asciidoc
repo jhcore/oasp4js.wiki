@@ -14,7 +14,7 @@ The spinner should be used whenever there is a long running task performed - it 
 
 The screen below shows the spinner launched when the the user signs into the +oasp4js+ sample application:
  
-image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/ng_modules_spinner.png[]
+image::https://raw.githubusercontent.com/wiki/oasp/oasp4js/img/ng_modules_spinner.png[width="50%"]
 
 === API
 The +oasp.oaspUi.spinner+ spinner module provides the +globalSpinner+ service with the following API:
