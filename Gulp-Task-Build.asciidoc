@@ -26,12 +26,12 @@ It works in the +.tmp+ directory.
 |copy/convert  |less:develop   |less:dist
 |angular       |html2js        |html2js 
 |bower         |wiredep        |wiredep 
-|optimization  |               |useminPrepare 
-|optimization  |               |concat 
-|angular       |               |ngAnnotate 
+|optimization  |-              |useminPrepare 
+|optimization  |-              |concat 
+|angular       |-              |ngAnnotate 
 |copy/convert  |copy:develop   |copy:dist
-|minification  |               |uglify
-|optimization  |               |usemin
+|minification  |-              |uglify
+|optimization  |-              |usemin
 |=======
 
 ==== Subtask description
