@@ -10,4 +10,4 @@ You need a Git client to clone the repositories and the Node.js platform (includ
 
 === Prepare the environment
 
-Read our hints for preparing a link:IDE-agnostic-setup[development environment].
+Read our hints for preparing a link:ide-agnostic-setup[development environment].
