@@ -21,7 +21,7 @@ The request for saving the order returns the HTTP 401 code indicating that the u
 
 After a user successfully logs in, his or her data which is to be kept in the client is requested from the server. Once the user data comes, +oasp-security+ lets your service (you can configure which one) know about the data. Complementary to this, when the user logs off, you'll be notified too, so that your application has a chance to invalidate the user data. This is shown on the picture below:
 
-image::img/oasp-security-structure.png[]
+image::img/oasp-security-structure.png[width="50%"]
 
 The application is expected to provide the following services (marked in blue):
 
