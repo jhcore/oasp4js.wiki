@@ -6,7 +6,7 @@ Netbeans 8.0 is quite efficient as IDE for HTML5/Single Page Applications (and t
 Node.js ( Grunt and Bower ) integration is provided.
 
 
-= Quick start 
+== Quick start 
 Step that are not obvious are highlighted.
 
 * Download Netbeans version 8 (Newest)
