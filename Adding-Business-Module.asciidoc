@@ -67,13 +67,13 @@ The first line contains:
 
 . module definition - the name convention is +app.<module-name>+
 
-. dependencies - to the +app.main+ module and to the +app.businessModule.templates+. The +app.businessModule.templates+ is created automatically according to the following naming convention: +app.<moduleName>.templates+. The dependency to this module is necessary if we want to use cached html templates - for details please see xref:html-files[html section].
+. dependencies - to the +app.main+ module and to the +app.businessModule.templates+. The +app.businessModule.templates+ is created automatically according to the following naming convention: +app.<moduleName>.templates+. The dependency to this module is necessary if we want to use cached html templates - for details please see link:adding-business-module#html-files[html section].
 
 . injections of the +$routeProvider+ and +oaspTranslationProvider+ services. The services are used below to:
 
 .. load an appropriate dialog when the specified path is given
 
-.. enable internationalization - for details please see the xref:i18n-files[i18n section]
+.. enable internationalization - for details please see the link:adding-business-module#i18n-files[i18n section]
 
 It is very important to add a dependency to the created angular module in the main app module definition, in the +app.module.js+ file. Eventually the first line of the file should look like this:
 
