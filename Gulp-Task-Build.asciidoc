@@ -18,7 +18,7 @@ It works in the +.tmp+ directory.
 
 ==== build develop vs build dist
 
-[width="15%",options="header",cols="e,>,>"]
+[width="50%",options="header",cols="e,>,>"]
 |=======
 |*step type*   |*build:develop*|*build:dist*
 |clean         |clean:develop  |clean:dist
