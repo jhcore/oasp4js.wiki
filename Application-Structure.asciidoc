@@ -16,19 +16,19 @@ toc::[]
         └── index.html
 ----
 
-=== Structure of the `app` directory
+=== Structure of the app directory
 
 The main application directory contains five types of items: bower_components, any number of business modules, main application scripts, oasp and oasp-mock directories.
  
-==== +bower_components+ Bower components
+==== bower_components
 
 Contains libraries installed automatically by Bower. This directory should not be checked into the repository (it is ignored in the +.gitignore+ file).
 
-==== +oasp+ directory
+==== oasp directory
 
 The oasp directory contains components which offers solutions to typical issues, such as authentication and authorization, internationalization, etc. which are not addressed by AngularJS out of the box. Please see https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[this page] for details.
 
-==== +oasp-mock+ directory
+==== oasp-mock directory
 
 The oasp-mock directory contains code which enables you to easy test your modules which depend on the other modules. Please see https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[this page] for details.
 
