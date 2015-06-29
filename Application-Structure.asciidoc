@@ -16,7 +16,7 @@ toc::[]
         └── index.html
 ----
 
-=== Structure of the +app+ directory
+=== Structure of the `app` directory
 
 The main application directory contains five types of items: bower_components, any number of business modules, main application scripts, oasp and oasp-mock directories.
  
