@@ -33,8 +33,8 @@ Documentation of the code in oasp4js should be written using the http://usejsdoc
 
 == Tools
 
-=== http://www.sonarqube.org/[SonarQube]
-A http://oasp-ci.cloudapp.net/sonarqube/[SonarQube instance] is configured on the OASP's Continuous Integration server. It analyses the oasp4js code repository using http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6[68 coding rules] which are divided into the following 5 severity categories _(you can filter by them using the "severity" field in the link:http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6[coding rule view])_: 
+=== SonarQube
+A link:http://oasp-ci.cloudapp.net/sonarqube/[SonarQube instance] is configured on the OASP's Continuous Integration server. It analyses the oasp4js code repository using http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6[68 coding rules] which are divided into the following 5 severity categories _(you can filter by them using the "severity" field in the link:http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6[coding rule view])_: 
 
 * Blocker
 * Critical
