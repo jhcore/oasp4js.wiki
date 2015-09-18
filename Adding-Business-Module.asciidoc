@@ -132,7 +132,27 @@ The second solution should be used for small icons, assets and other graphical p
 
 ==== i18n Files
 
-+oasp4js+ has a built-in support for internationalization. In order to provide i18n for the business module, the js +oaspTranslationProvider+ should be injected in the main js file of a business module and the +oaspTranslationProvider.enableTranslationForModule(''module-name'');+ method should be called.
++oasp4js+ has a built-in support for internationalization. In order to provide i18n for the business module, the +oaspTranslationProvider+ (located in the module `oasp.oaspI18n`) should be injected in the main js file of a business module.
+Besides that the following methods should be called:
+
+* +oaspTranslationProvider.enableTranslationForModule(''module-name'');+
+* +oaspTranslationProvider.setSupportedLanguages+
+
+Just like in the example:
+
+[source,javascript]
+----
+oaspTranslationProvider.enableTranslationForModule('main');
+oaspTranslationProvider.setSupportedLanguages(
+    [
+        {
+            key: 'en',
+            label: 'English',
+            'default': true
+        }
+    ]
+);
+----
 
 The second step is to add translation files which should be placed under the +i18n+ directory. The naming convention for the translation files is: 
 
@@ -145,7 +165,7 @@ Our example business module has one i18n file: +locale-en.json+. Its content is 
 {
     "BUSINESS_MODULE": {
         "SOME_TRANSLATION_KEY_1": "English text 1",
-        "SOME_TRANSLATION_KEY_1": "English text 2"
+        "SOME_TRANSLATION_KEY_2": "English text 2"
     }
 }
 ----
@@ -154,7 +174,7 @@ In order to use an internationalized label in an html file the +translate+ direc
 
 [source,html]
 ----
-<p translate="">BUSINESS_MODULE.SOME_TRANSLATION_KEY_1</p>
+<p translate>BUSINESS_MODULE.SOME_TRANSLATION_KEY_1</p>
 ----
 
 The list of supported languages is defined in the +main.module.js+ file (please look for the +oaspTranslationProvider.setSupportedLanguages+ method call).
