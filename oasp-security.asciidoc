@@ -43,8 +43,9 @@ The application is expected to provide the following services (marked in blue):
 
 +OASP Security+ provides also authorization service, which allows to control the flow state in application.
 You can dynamically set visibility of DOM's elements by directive:
-*+hideIfUserHasRole+
-*+showIfUserHasRole+
+* +hideIfUserHasRole+
+* +showIfUserHasRole+
+
 +Remember+ that this directive is only for simple elements. It works like ng-hide/ng-show, so it simply adds class for element.
 
 The application is expected to provide the following services (marked in blue):
