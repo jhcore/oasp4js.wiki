@@ -64,11 +64,11 @@ Aria supports following directives by adding automaticly its own arguments: http
 Live regions are used to notify user about changes on the screen (for example Error message).
 There are two region properties:
 
-. aria-live – sets the Screen Reader priority of the region (off/polite/assertive).
-* **role=’alert’** use aria-live=’assertive’ in order to inform a user immediately that something gone wrong
-* **role=’message’** use aria-live=’polite’
-* **role=’progressbar’** use aria-valuemin, aria-valuenow and aria-valuema
-. aria-controls – associate the control with the regions it controls. Attribute value is a list of ids.
+. **aria-live** – sets the Screen Reader priority of the region (off/polite/assertive).
+* **__role=’alert’__** use aria-live=’assertive’ in order to inform a user immediately that something gone wrong
+* **__role=’message’__** use aria-live=’polite’
+* **__role=’progressbar’__** use aria-valuemin, aria-valuenow and aria-valuema
+. **aria-controls** – associate the control with the regions it controls. Attribute value is a list of ids.
 
 ==== Possible roles
 [width="100%",frame="topbot",options="header"]
