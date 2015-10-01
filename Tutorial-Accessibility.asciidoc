@@ -66,9 +66,9 @@ Live regions are used to notify user about changes on the screen (for example Er
 There are two region properties:
 
 . aria-live – sets the Screen Reader priority of the region (off/polite/assertive).
-* role=’alert’ use aria-live=’assertive’ in order to inform a user immediately that something gone wrong
-* role=’message’ use aria-live=’polite’
-* role=’progressbar’ use aria-valuemin, aria-valuenow and aria-valuema
+* **role=’alert’** use aria-live=’assertive’ in order to inform a user immediately that something gone wrong
+* **role=’message’** use aria-live=’polite’
+* **role=’progressbar’** use aria-valuemin, aria-valuenow and aria-valuema
 . aria-controls – associate the control with the regions it controls. Attribute value is a list of ids.
 
 ==== Possible roles
@@ -84,10 +84,10 @@ There are two region properties:
 |======================
 
 == Good practices
-. tabIndex attribute – this attribute allows to enable(0) or disable(-1) focus on the element. It also allows to create focus path of the elements (1, 2, 3…).
-. role attribute – allows the Screen Reader to tell what the DOM element do.
-. aria-disabled attribute –  allows the Screen Reader to tell what is the state of the element.
-. aria-label attribute – is used for the description of the element.
+. __tabIndex__ attribute – this attribute allows to enable(0) or disable(-1) focus on the element. It also allows to create focus path of the elements (1, 2, 3…).
+. __role__ attribute – allows the Screen Reader to tell what the DOM element do.
+. __aria-disabled__ attribute –  allows the Screen Reader to tell what is the state of the element.
+. __aria-label__ attribute – is used for the description of the element.
 . Do not use ‘clicable divs’ – do not bind actions to div element – use button instead.
 . Add CSS style for elements with focus – it is easier to know which element has focus.
 . When creating custom directives it is nice to require at least aria-label and tabIndex attributes.
@@ -96,8 +96,8 @@ There are two region properties:
 
 == Screen readers
 
-* Windows: JAWS, WindowEyes, NVDA
-* Mac: VoiceOver
+* Windows: http://www.freedomscientific.com/Products/Blindness/JAWS[JAWS], http://www.gwmicro.com/Window-Eyes/[WindowEyes], http://www.nvaccess.org/[NVDA]
+* Mac: http://www.apple.com/accessibility/osx/voiceover/[VoiceOver]
 
 == Useful links
 https://www.youtube.com/watch?v=dmYDggEgU-s[Lecture about Accessibility using ngAria]
