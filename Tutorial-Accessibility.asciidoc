@@ -1,0 +1,10 @@
+:toc:
+toc::[]
+
+== Providing accessibility
+
+When creating a web application it need to be taken under consideration to provide a support for users with disabilities.
+Types of disabilities we should be aware of while preparing web application: +
+* +Sight disabilities+
+* +Movement disabilities+
+When taking under consideration sight disability  it is crucial to adopt the application for popular screen readers (and keyboard support as well?).

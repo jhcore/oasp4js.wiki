@@ -29,3 +29,4 @@
 * link:Tutorial-New-Application[*Creating a new application*]
 * link:Tutorial-CRUD[*Implementing CRUD for an entity*]
 * link:Tutorial-Security[*Securing the application*]
+* link:Tutorial-Accessibility[*Providing accessibility*]
