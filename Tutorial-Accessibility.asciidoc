@@ -1,10 +1,35 @@
 :toc:
 toc::[]
 
-== Providing accessibility
+= Providing accessibility
 
-When creating a web application it need to be taken under consideration to provide a support for users with disabilities.
-Types of disabilities we should be aware of while preparing web application: +
-* +Sight disabilities+
-* +Movement disabilities+
-When taking under consideration sight disability  it is crucial to adopt the application for popular screen readers (and keyboard support as well?).
+== Accessibility
+When creating a web application it need to be taken under consideration to provide a support for users with disabilities. 
+Types of disabilities we should be aware of while preparing web application:
+
+* Sight disabilities
+* Movement disabilities
+
+When taking under consideration sight disability  it is crucial to adopt the application for popular screen readers. It is also necessary to have a good keyboard support for disabilities of any kind.
+
+== ngAria
+=== Adding ngAria to application
+In order to add ngAria to the project:
+
+. Add the ngAria dependency to gower.json 
+[source,javascript]
+----
+"angular-aria": "<angularjs-version>"
+----
+. Install new dependency
+[source,javascript]
+----
+npm install
+----
+. Add +ngAria+ dependency to AngularJS application 
+[source,javascript]
+----
+angular.module('myApp', ['ngAria', ...])
+----
+
+=== Configuration
