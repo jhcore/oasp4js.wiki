@@ -100,7 +100,11 @@ There are two region properties:
 
 == Useful links
 https://www.youtube.com/watch?v=dmYDggEgU-s[Lecture about Accessibility using ngAria]
+
 https://docs.angularjs.org/api/ngAria[ngAria Documentation]
+
 https://docs.angularjs.org/guide/accessibility[Accesibility guide]
+
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Live_Regions[ARIA Live Regions]
+
 http://blog.shinetech.com/2014/11/26/getting-started-with-angular-and-accessibility/[Getting Started with Accessibility]
