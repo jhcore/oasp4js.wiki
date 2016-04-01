@@ -36,4 +36,4 @@
 * link:Tutorial-Accessibility[*Providing accessibility*]
 
 === Other Information
-* link:AngularJSInfo[*AngularJS on github*]
+* link:AngularJS-on-github[*AngularJS on github*]
