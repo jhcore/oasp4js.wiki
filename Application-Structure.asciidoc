@@ -158,9 +158,7 @@ For further information regarding providing images for your own business module 
 
 ==== js directory
 
-*mocks directory*
-
-This directory is a part of "Restaurant application example" and contains scripting files for internationalization and security. These files are used as mock files for the application and reduces the dependency on original modules. Specifically, used for testing purpose. 
+*mocks directory:*This directory is a part of "Restaurant application example" and contains scripting files for internationalization and security. These files are used as mock files for the application and reduces the dependency on original modules. Specifically, used for testing purpose. 
 
 The build system automatically merges and performs optimization of JS files in the +js+ directory, thus any number of files can be used during development to make code easy to read. Every module should contain at least one file named according to the following convention:
 
