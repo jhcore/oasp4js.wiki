@@ -1,1 +1,1 @@
-You can visit [this](https://github.com/angular/angular.js)
+Useful information is available on github for AngularJS  [check it](https://github.com/angular/angular.js)
