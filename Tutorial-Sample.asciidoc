@@ -23,8 +23,8 @@ npm install
 -------------
 
 -------------
-configuration of a proxy server :
-If you face problem with proxy server, run below commands :
+configuration of a proxy server:
+If you face problem with proxy server, run below commands:
 
 npm config rm proxy
 npm config rm https-proxy
