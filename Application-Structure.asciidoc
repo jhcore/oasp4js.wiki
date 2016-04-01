@@ -11,6 +11,9 @@ toc::[]
         ├── main
         ├── oasp
         ├── oasp-mock
+        ├── offer-mgmt
+        ├── sales-mgmt
+        ├── table-mgmt
         ├── app.module.js
         ├── app.module.spec.js
         └── index.html
