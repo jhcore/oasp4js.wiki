@@ -34,3 +34,6 @@
 * link:Tutorial-CRUD[*Implementing CRUD for an entity*]
 * link:Tutorial-Security[*Securing the application*]
 * link:Tutorial-Accessibility[*Providing accessibility*]
+
+=== Other Information
+* link:Tutorial-Introduction to AngularJS[*Introduction*]
