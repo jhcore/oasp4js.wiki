@@ -158,7 +158,7 @@ For further information regarding providing images for your own business module 
 
 ==== js directory
 
-=====mocks directory
+*mocks directory*
 
 This directory is a part of "Restaurant application example" and contains scripting files for internationalization and security. These files are used as mock files for the application and reduces the dependency on original modules. Specifically, used for testing purpose. 
 
