@@ -101,6 +101,7 @@ Live reload feature - will be removed in a production build.
         ├── img
         │   ├── sprite
         ├── js
+            └── mocks
         │   └──main.module.js 
         └── i18n
             └─locale-de.json
