@@ -36,4 +36,4 @@
 * link:Tutorial-Accessibility[*Providing accessibility*]
 
 === Other Information
-* link:Tutorial-AngularJSInfo[*Introduction to AngularJS*]
+* link:AngularJSInfo[*Introduction to AngularJS*]
