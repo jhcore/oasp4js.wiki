@@ -5,7 +5,7 @@
 === Quick Navigation
 |=======
 |*Application structure*|*Adding business module*|*Coding conventions*|*OASP ng-modules*
-|Description of the main module - naming conventions, info where to place images, css, html, js files - https://github.com/oasp/oasp4js/wiki/Application-Structure[check it].|Create your own business module step-by-step - https://github.com/oasp/oasp4js/wiki/Adding-Business-Module[check it].|Read the code conventions and good practices and easily maintain your code - https://github.com/oasp/oasp4js/wiki/JavaScript-Coding-Conventions[check it].|Description of useful AngularJS modules - https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[check it].
+|Description of the main module - naming conventions, info where to place images, css, html, js files - https://github.com/oasp/oasp4js/wiki/Application-Template-Structure[check it].|Create your own business module step-by-step - https://github.com/oasp/oasp4js/wiki/Adding-Business-Module[check it].|Read the code conventions and good practices and easily maintain your code - https://github.com/oasp/oasp4js/wiki/JavaScript-Coding-Conventions[check it].|Description of useful AngularJS modules - https://github.com/oasp/oasp4js/wiki/oasp4js-ng-modules[check it].
 |=======
 
 
