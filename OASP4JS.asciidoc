@@ -97,7 +97,7 @@ include::Netbeans-IDE[]
 :leveloffset: 0
 == Documentation from Code
 :leveloffset: 2
-include::How-to-generate-and-browse-documentation[]
+include::Documentation-From-Code[]
 
 :leveloffset: 0
 == OASP4JS Tutorial

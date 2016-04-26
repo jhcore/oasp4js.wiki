@@ -16,7 +16,7 @@
 ** link:oasp-security[oasp-security]
 ** link:oasp-ui[oasp-ui]
 
-* link:How-to-generate-and-browse-documentation[*Documentation from Code*]
+* link:Documentation-From-Code[*Documentation from Code*]
 
 === OASP4js Development 
 * link:IDE-agnostic-setup[IDE agnostic setup]
