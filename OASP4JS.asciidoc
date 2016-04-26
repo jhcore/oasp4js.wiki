@@ -20,7 +20,7 @@ include::Client-Architecture[]
 == Application Template
 === Structure
 :leveloffset: 3
-include::Application-Structure[]
+include::Application-Template-Structure[]
 
 :leveloffset: 0
 === Adding Business Modules
