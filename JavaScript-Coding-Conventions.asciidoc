@@ -18,11 +18,11 @@ In addition to the standard code conventions which are defined in the previous s
 . Every business module should be an *angular module*
 . The main js file of a module should be *located directly* under the module's +js+ directory 
 . The main js file of a module should have a name *compliant with the following convention*: +<module>.module.js+ where the +<module>+ is a placeholder for the module's name
-. js files names *are compliant* with the link:application-structure#js-naming-convention[js file naming convention]
+. js files names *are compliant* with the link:Application-Template-Structure#js-naming-convention[js file naming convention]
 . Every controller should be located in a *separate* js file
 . Every service should be located in a *separate* js file
 
-A detailed project structure definition which describes all parts of an application can be found link:application-structure[here]. 
+A detailed project structure definition which describes all parts of an application can be found link:Application-Template-Structure[here]. 
 
 == Tests
 Every Service and Controller should have a corresponding test file. Currently there is no specific folder for test files so they are located in the same folder as files with the corresponding application logic. 
