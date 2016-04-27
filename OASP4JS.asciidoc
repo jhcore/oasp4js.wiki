@@ -113,7 +113,7 @@ include::Tutorial-Environment-Setup[]
 :leveloffset: 0
 === Running the sample application
 :leveloffset: 3
-include::Tutorial-Sample[]
+include::Tutorial-Running-The-Sample-Application[]
 
 :leveloffset: 0
 === Creating a new application
