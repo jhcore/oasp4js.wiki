@@ -90,7 +90,7 @@ include::IntelliJ-13.x-setup[]
 include::Hints-for-using-Eclipse[]
 
 :leveloffset: 0
-=== Netbeans
+=== Netbeans IDE
 :leveloffset: 3
 include::Netbeans-IDE[]
 
