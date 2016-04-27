@@ -28,7 +28,7 @@
 
 === OASP4JS Tutorial
 * link:Tutorial-Introduction[*Introduction*]
-* link:Tutorial-Environment[*Environment Setup*]
+* link:Tutorial-Environment-Setup[*Environment Setup*]
 * link:Tutorial-Sample[*Running the sample application*]
 * link:Tutorial-New-Application[*Creating a new application*]
 * link:Tutorial-CRUD[*Implementing CRUD for an entity*]
