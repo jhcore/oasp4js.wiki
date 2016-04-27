@@ -22,7 +22,7 @@
 * link:IDE-agnostic-setup[IDE agnostic setup]
 * link:IntelliJ-13.x-setup[IDEA IntelliJ 13.x]
 * link:Hints-for-using-Eclipse[Hints for using Eclipse]
-* link:Netbeans-IDE[Netbeans]
+* link:Netbeans-IDE[Netbeans IDE]
 * link:oasp4js-code-contributions[Contribution of code]
 * link:oasp4js-documentation[Contribution to documentation]
 
