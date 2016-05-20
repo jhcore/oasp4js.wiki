@@ -225,4 +225,5 @@ The result of this changes is the next
 
 === Step 4: Configure the WebServiceConfig.class
 
-We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\configuration\
+We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\configuration\WebSecurityConfig and do the next changes include websocket and jsclient.
+
