@@ -1,0 +1,228 @@
+:toc:
+toc::[]
+
+# Packaging the JavaScript application
+
+The application packaging is based on Maven package, including the integration with the web clients. In this chapter only the process involving the Sencha web client is described in detail, but most is applicable to the packaging of the Angular client as well. 
+
+= Software
+
+These will be the software we need in this tutorial
+
+* node version 5.0.0 
+
+* npm version 3.3.6 
+
+* gulp version 3.9.1 
+
+* bower version 1.7.9 
+
+=== Step 1: Clone oasp4j and oasp4js repository
+
+First of all we need to clone the client and server oasp sample github repository. To do this we need to open the console in our workspace and put the next command lines
+
+Server
+[source,console]
+----
+git clone https://github.com/oasp/oasp4j.git
+----
+
+Client
+[source,console]
+----
+git clone https://github.com/oasp/oasp4js.git
+----
+
+=== Step 2: Install the client
+
+Open the console and go to the folder java in oasp4js folder. Now execute the next command line
+
+[source,console]
+----
+npm install
+----
+
+[NOTE]
+====
+We can get some issues with the proxy, there are the configuration of the proxy in npm and bower.
+
+To configure bower proxy you need to open the file .bowerrc, is on oasp4js folder. Then put the next configuration
+
+[source,xml]
+----
+{
+    "directory": "bower_components",
+    "proxy": "http://user:password@proxy:port",
+    "https-proxy":"http://user:password@proxy:port"
+}
+----
+
+To configure npm you need to open the file .npmrc, is on the folder C:\Users\{user}\.npmrc. Then put the next configuration
+
+[source,xml]
+----
+proxy=http://user:password@proxy:port
+https-proxy=http://user:password@proxy:port
+http-proxy=http://user:password@proxy:port
+----
+====
+
+When we have the client installed we need to create the jar, so we need to execute the next command line (in the java folder too).
+
+[source,console]
+----
+mvn install
+----
+
+Now we have the jar of our client application
+
+=== Step 3: Configure the server pom.xml
+
+In oasp4j/samples/server/pom.xml we need to add the dependency of our client jar
+
+[source,xml]
+----
+<!-- CLIENT JAR DEPENDENCY -->
+<dependency>
+  <groupId>io.oasp.js</groupId>
+  <artifactId>oasp4js-sample</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <type>zip</type>
+  <classifier>web</classifier>
+  <scope>runtime</scope>
+</dependency>
+<!-- END CLIENT JAR DEPENDENCY -->
+----
+
+And the plugin to deploy it
+
+[source,xml]
+----
+<!-- CLIENT PLUGIN -->
+<plugin>
+  <groupId>org.apache.maven.plugins</groupId>
+  <artifactId>maven-war-plugin</artifactId>
+  <configuration>
+    <overlays>
+      <overlay>
+        <groupId>io.oasp.js</groupId>
+        <artifactId>oasp4js-sample</artifactId>
+        <type>zip</type>
+        <classifier>web</classifier>
+        <targetPath>jsclient</targetPath>
+      </overlay>
+    </overlays>
+  </configuration>
+</plugin>
+<!-- END CLIENT PLUGIN -->
+----
+
+Also we need to comment/remove the executions of the jsclient profile because we have the client out of our server client folder.
+
+The result of this changes is the next
+
+[source,xml]
+----
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>io.oasp.java.dev</groupId>
+    <artifactId>oasp4j-samples</artifactId>
+    <version>dev-SNAPSHOT</version>
+  </parent>
+  <groupId>io.oasp.java.samples</groupId>
+  <artifactId>oasp4j-sample-server</artifactId>
+  <packaging>war</packaging>
+  <name>${project.artifactId}</name>
+  <description>Server for the restaurant application - a simple example using the Open Application Standard Platform for Java (OASP4J).</description>
+
+  <properties>
+    <java.version>1.7</java.version>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>${project.groupId}</groupId>
+      <artifactId>oasp4j-sample-core</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <!-- CLIENT JAR DEPENDENCY -->
+    <dependency>
+      <groupId>io.oasp.js</groupId>
+      <artifactId>oasp4js-sample</artifactId>
+      <version>1.0.0-SNAPSHOT</version>
+      <type>zip</type>
+      <classifier>web</classifier>
+      <scope>runtime</scope>
+    </dependency>
+    <!-- END CLIENT JAR DEPENDENCY -->
+  </dependencies>
+
+  <profiles>
+    <profile>
+      <id>jsclient</id>
+      <activation>
+        <!--<activeByDefault>true</activeByDefault> -->
+        <activeByDefault>false</activeByDefault>
+      </activation>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>exec-maven-plugin</artifactId>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
+
+  <build>
+    <resources>
+      <resource>
+        <directory>${project.basedir}/src/main/resources</directory>
+      </resource>
+      <resource>
+        <directory>${js.client.dir}/dist</directory>
+        <targetPath>static</targetPath>
+      </resource>
+    </resources>
+    <plugins>
+      <plugin>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-maven-plugin</artifactId>
+        <configuration>
+          <mainClass>io.oasp.gastronomy.restaurant.SpringBootApp</mainClass>
+          <classifier>bootified</classifier>
+          <finalName>${project.artifactId}</finalName>
+          <layout>WAR</layout>
+        </configuration>
+      </plugin>
+
+      <!-- CLIENT PLUGIN -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-war-plugin</artifactId>
+        <configuration>
+          <overlays>
+            <overlay>
+              <groupId>io.oasp.js</groupId>
+              <artifactId>oasp4js-sample</artifactId>
+              <type>zip</type>
+              <classifier>web</classifier>
+              <targetPath>jsclient</targetPath>
+            </overlay>
+          </overlays>
+        </configuration>
+      </plugin>
+      <!-- END CLIENT PLUGIN -->
+
+    </plugins>
+  </build> 
+</project>
+----
+
+=== Step 4: Configure the WebServiceConfig.class
+
+We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\configuration\
