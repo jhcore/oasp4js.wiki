@@ -34,9 +34,7 @@ git clone https://github.com/oasp/oasp4js.git
 ----
 
 [NOTE]
-====
 For this tutorial were use the release/1.1.0 of oasp4js and the release/2.0.0 of oasp4j. 
-====
 
 === Step 2: Install the client
 
