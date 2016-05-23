@@ -225,5 +225,27 @@ The result of this changes is the next
 
 === Step 4: Configure the WebServiceConfig.class
 
-We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\configuration\WebSecurityConfig and do the next changes include websocket and jsclient.
+We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\configuration\WebSecurityConfig and do the next changes. First of all add websocket and jsclient path to the unsecured resources on void configure(HttpSecurity http) method. 
+
+[source,java]
+----
+@Override
+public void configure(HttpSecurity http) throws Exception {
+    String[] unsecuredResources = new String[] { "/login", "/security/**", "/websocket/**", "/jsclient/**",
+    "/services/rest/login", "/services/rest/logout" };
+
+    (...)
+
+}
+----
+
+Now include the path to login rest service as ignoring resource on void configure(final WebSecurity web)
+
+[source,java]
+----
+@Override
+public void configure(final WebSecurity web) throws Exception { 
+  web.ignoring().antMatchers("/login");
+}
+----
 
