@@ -47,9 +47,9 @@ npm install
 
 [NOTE]
 ====
-We can get some issues with the proxy, there are the configuration of the proxy in npm and bower.
+In this step we can get some issues with the proxy. If we are using proxy, we need to configure npm and bower proxy.
 
-To configure bower proxy you need to open the file .bowerrc, is on oasp4js folder. Then put the next configuration
+To configure bower proxy we need to open the file .bowerrc, is on oasp4js folder. Then put the next configuration
 
 [source,xml]
 ----
@@ -60,7 +60,7 @@ To configure bower proxy you need to open the file .bowerrc, is on oasp4js folde
 }
 ----
 
-To configure npm you need to open the file .npmrc, is on the folder C:\Users\{user}\.npmrc. Then put the next configuration
+To configure npm we need to open the file .npmrc, is on the folder C:\Users\{user}\.npmrc. Then put the next configuration
 
 [source,xml]
 ----
