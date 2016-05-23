@@ -249,3 +249,15 @@ public void configure(final WebSecurity web) throws Exception {
 }
 ----
 
+=== Step 5: Change the Maven Profile
+
+In Eclipse right click on oasp4j-sample-server and then Maven > Select Maven profile > select jsclient > press OK
+
+=== Step 6: Deploy server and client
+
+Create a new Tomcat 8 and add the oasp4j-sample-server and press run. When the server is deploy we can see the client on http://localhost:8080/oasp4j-sample-server/jsclient/
+
+[NOTE]
+====
+This sample application has two roles, waiter and cook, be careful because if we do the login with another role, we can get an error because this case is not implemented.
+====
